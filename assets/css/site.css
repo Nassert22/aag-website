@@ -50,3 +50,7 @@ svg { direction: ltr; }
 /* Two-column forms: text inputs must not push past the dialog edge */
 .form-grid > .field { min-width: 0; }
 .field input { width: 100%; min-width: 0; }
+
+/* Homepage solutions list: numbered items */
+.control-links .link-num { font: 600 12px/1 var(--mono); color: var(--red-dark); margin-inline-end: 16px; }
+.control-links .link-label { flex: 1; }
