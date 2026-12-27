@@ -791,9 +791,10 @@
 
   const contactDialog = document.getElementById("contact-dialog");
   const sectorSelect = document.getElementById("inq-sector");
-  function openContact(sectorVal) {
+  function openContact(sectorVal, industryVal) {
     if (!contactDialog) return;
     if (sectorVal && sectorSelect) sectorSelect.value = sectorVal;
+    if (industryVal) document.getElementById("inq-industry").value = industryVal;
     contactDialog.showModal();
   }
 
@@ -816,10 +817,9 @@
   }
 
   document.querySelectorAll(".sector-row").forEach(function (row) {
-    if (row.getAttribute("href") !== "#contact") return; // has its own page
     row.addEventListener("click", function (e) {
       e.preventDefault();
-      openContact(row.getAttribute("data-sector"));
+      openContact(null, row.getAttribute("data-industry"));
     });
   });
 

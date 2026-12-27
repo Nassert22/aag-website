@@ -46,3 +46,7 @@ svg { direction: ltr; }
   .nav { gap: 10px; }
   .navtools { gap: 8px; }
 }
+
+/* Two-column forms: text inputs must not push past the dialog edge */
+.form-grid > .field { min-width: 0; }
+.field input { width: 100%; min-width: 0; }

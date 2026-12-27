@@ -13,7 +13,7 @@
 
   <link rel="icon" href="assets/images/brand/favicon.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="assets/css/index.css" />
-  <link rel="stylesheet" href="assets/css/site.css" />
+  <link rel="stylesheet" href="assets/css/site.css?v=2" />
 </head>
 <body class="preview-mode clean-exported">
 
@@ -53,7 +53,7 @@
       <!-- Navigation Links -->
       <ul class="navlinks" id="primary-nav">
         <li><a href="#about" data-ar="المجموعة" data-en="The Group">المجموعة</a></li>
-        <li><a href="#sectors" data-ar="الخدمات" data-en="Services">الخدمات</a></li>
+        <li><a href="#sectors" data-ar="القطاعات" data-en="Industries">القطاعات</a></li>
         <li><a href="#solutions" data-ar="المنتجات" data-en="Products">المنتجات</a></li>
         <li><a href="#projects" data-ar="المشاريع" data-en="Projects">المشاريع</a></li>
         <li><a href="#partners" data-ar="الشركاء" data-en="Partners">الشركاء</a></li>
@@ -80,7 +80,7 @@
           <p class="hero-copy" data-ar="مجموعة عبدالرحمن الشريف التجارية تجمع الخبرات التجارية والهندسية والتقنية لتلبية احتياجات الجهات الحكومية وقطاع الأعمال." data-en="Abdulrahman Al-Sharif Group brings commercial, engineering and technology capabilities together to serve public and enterprise needs.">مجموعة عبدالرحمن الشريف التجارية تجمع الخبرات التجارية والهندسية والتقنية لتلبية احتياجات الجهات الحكومية وقطاع الأعمال.</p>
 
           <div class="hero-actions">
-            <a href="#sectors" class="button-red" data-ar="استكشف قدرات المجموعة" data-en="Explore our capabilities">استكشف قدرات المجموعة</a>
+            <a href="#solutions" class="button-red" data-ar="استكشف قدرات المجموعة" data-en="Explore our capabilities">استكشف قدرات المجموعة</a>
             <a href="#about" class="text-link">
               <span data-ar="تعرف على المجموعة" data-en="About the group">تعرف على المجموعة</span>
               <span aria-hidden="true">↗</span>
@@ -231,81 +231,57 @@
     </section>
 
     <!-- ======================================================================
-         6. SECTION 02: الخدمات (#sectors) — SINGLE-LINE HEADING
+         6. SECTION 02: القطاعات (#sectors) — SINGLE-LINE HEADING
          ====================================================================== -->
     <section class="section sectors-section" id="sectors">
       <div class="wrap">
         <div class="section-head reveal">
-          <div class="index" data-ar="02 / الخدمات" data-en="02 / SERVICES">02 / الخدمات</div>
-          <h2 data-ar="خدمات وخطوط أعمال المجموعة." data-en="Group services and business lines.">خدمات وخطوط أعمال المجموعة.</h2>
-          <p data-ar="تعرّف على قطاعات المجموعة، من البنية الرقمية إلى الخدمات الهندسية والتجارية." data-en="Explore the group’s sectors, from digital infrastructure to engineering and commercial services.">تعرّف على قطاعات المجموعة، من البنية الرقمية إلى الخدمات الهندسية والتجارية.</p>
+          <div class="index" data-ar="02 / القطاعات" data-en="02 / INDUSTRIES">02 / القطاعات</div>
+          <h2 data-ar="قطاعات نخدم احتياجاتها." data-en="Industries whose needs we serve.">قطاعات نخدم احتياجاتها.</h2>
+          <p data-ar="جهات ومنشآت نقدّم لها حلولاً تقنية وهندسية وتشغيلية تناسب طبيعة عملها." data-en="Organizations and facilities we support with technology, engineering and operations solutions suited to how they work.">جهات ومنشآت نقدّم لها حلولاً تقنية وهندسية وتشغيلية تناسب طبيعة عملها.</p>
         </div>
 
         <div class="sector-list reveal">
-          <a href="talk-ptt.html" class="sector-row" data-sector="telecom">
+          <a href="#contact" class="sector-row" data-industry="gov">
             <span class="sector-num">01</span>
-            <span class="sector-name" data-ar="الاتصالات" data-en="Telecommunications">الاتصالات</span>
-            <small class="sector-tag" data-ar="الاتصالات وتقنية المعلومات" data-en="TELECOM · ICT">الاتصالات وتقنية المعلومات</small>
+            <span class="sector-name" data-ar="الجهات الحكومية" data-en="Government Entities">الجهات الحكومية</span>
+            <small class="sector-tag" data-ar="الوزارات والهيئات والبلديات" data-en="MINISTRIES · AUTHORITIES">الوزارات والهيئات والبلديات</small>
             <span class="sector-arrow" aria-hidden="true">↗</span>
           </a>
-          <a href="thakai-iot.html" class="sector-row" data-sector="iot">
+          <a href="#contact" class="sector-row" data-industry="oil-gas">
             <span class="sector-num">02</span>
-            <span class="sector-name" data-ar="إنترنت الأشياء" data-en="Internet of Things (IoT)">إنترنت الأشياء</span>
-            <small class="sector-tag" data-ar="أنظمة إنترنت الأشياء" data-en="IOT SYSTEMS">أنظمة إنترنت الأشياء</small>
+            <span class="sector-name" data-ar="النفط والغاز والبتروكيماويات" data-en="Oil, Gas & Petrochemicals">النفط والغاز والبتروكيماويات</span>
+            <small class="sector-tag" data-ar="المنشآت والمواقع الميدانية" data-en="PLANTS · FIELD SITES">المنشآت والمواقع الميدانية</small>
             <span class="sector-arrow" aria-hidden="true">↗</span>
           </a>
-          <a href="#contact" class="sector-row" data-sector="ict-elv">
+          <a href="#contact" class="sector-row" data-industry="utilities">
             <span class="sector-num">03</span>
-            <span class="sector-name" data-ar="أنظمة ICT وELV" data-en="ICT & ELV Systems">أنظمة ICT وELV</span>
-            <small class="sector-tag" data-ar="الأنظمة المتكاملة" data-en="INTEGRATED SYSTEMS">الأنظمة المتكاملة</small>
+            <span class="sector-name" data-ar="الطاقة والمياه والتحلية" data-en="Power, Water & Desalination">الطاقة والمياه والتحلية</span>
+            <small class="sector-tag" data-ar="المحطات وشبكات الخدمات" data-en="STATIONS · NETWORKS">المحطات وشبكات الخدمات</small>
             <span class="sector-arrow" aria-hidden="true">↗</span>
           </a>
-          <a href="#control-security" class="sector-row" data-sector="security">
+          <a href="#contact" class="sector-row" data-industry="transport">
             <span class="sector-num">04</span>
-            <span class="sector-name" data-ar="الأمن والسلامة" data-en="Security & Safety">الأمن والسلامة</span>
-            <small class="sector-tag" data-ar="أنظمة الأمن والسلامة" data-en="SECURITY SYSTEMS">أنظمة الأمن والسلامة</small>
+            <span class="sector-name" data-ar="المطارات والموانئ" data-en="Airports & Seaports">المطارات والموانئ</span>
+            <small class="sector-tag" data-ar="منشآت النقل والتشغيل" data-en="TRANSPORT FACILITIES">منشآت النقل والتشغيل</small>
             <span class="sector-arrow" aria-hidden="true">↗</span>
           </a>
-          <a href="#contact" class="sector-row" data-sector="drones">
+          <a href="#contact" class="sector-row" data-industry="industrial">
             <span class="sector-num">05</span>
-            <span class="sector-name" data-ar="الطائرات بدون طيار" data-en="Drones">الطائرات بدون طيار</span>
-            <small class="sector-tag" data-ar="حلول الدرون للمؤسسات" data-en="UAS · ENTERPRISE">حلول الدرون للمؤسسات</small>
+            <span class="sector-name" data-ar="المصانع والمدن الصناعية" data-en="Factories & Industrial Cities">المصانع والمدن الصناعية</span>
+            <small class="sector-tag" data-ar="خطوط الإنتاج والمستودعات" data-en="PRODUCTION · WAREHOUSES">خطوط الإنتاج والمستودعات</small>
             <span class="sector-arrow" aria-hidden="true">↗</span>
           </a>
-          <a href="#contact" class="sector-row" data-sector="contracting">
+          <a href="#contact" class="sector-row" data-industry="health-edu">
             <span class="sector-num">06</span>
-            <span class="sector-name" data-ar="المقاولات والإنشاءات" data-en="General Contracting & Construction">المقاولات والإنشاءات</span>
-            <small class="sector-tag" data-ar="المقاولات العامة" data-en="CONSTRUCTION">المقاولات العامة</small>
+            <span class="sector-name" data-ar="الصحة والتعليم" data-en="Healthcare & Education">الصحة والتعليم</span>
+            <small class="sector-tag" data-ar="المستشفيات والجامعات والمدارس" data-en="HOSPITALS · CAMPUSES">المستشفيات والجامعات والمدارس</small>
             <span class="sector-arrow" aria-hidden="true">↗</span>
           </a>
-          <a href="#contact" class="sector-row" data-sector="om">
+          <a href="#contact" class="sector-row" data-industry="hospitality">
             <span class="sector-num">07</span>
-            <span class="sector-name" data-ar="التشغيل والصيانة" data-en="Operation & Maintenance">التشغيل والصيانة</span>
-            <small class="sector-tag" data-ar="إدارة المرافق والتشغيل" data-en="OPERATIONS · FM">إدارة المرافق والتشغيل</small>
-            <span class="sector-arrow" aria-hidden="true">↗</span>
-          </a>
-          <a href="#contact" class="sector-row" data-sector="flooring">
-            <span class="sector-num">08</span>
-            <span class="sector-name" data-ar="أنظمة الأرضيات السعودية" data-en="Saudi Flooring">أنظمة الأرضيات السعودية</span>
-            <small class="sector-tag" data-ar="حلول الأرضيات المتخصصة" data-en="FLOORING">حلول الأرضيات المتخصصة</small>
-            <span class="sector-arrow" aria-hidden="true">↗</span>
-          </a>
-          <a href="#contact" class="sector-row" data-sector="logistics">
-            <span class="sector-num">09</span>
-            <span class="sector-name" data-ar="الشحن والتخليص الجمركي" data-en="Cargo & Customs Clearance">الشحن والتخليص الجمركي</span>
-            <small class="sector-tag" data-ar="الخدمات اللوجستية" data-en="LOGISTICS">الخدمات اللوجستية</small>
-            <span class="sector-arrow" aria-hidden="true">↗</span>
-          </a>
-          <a href="#contact" class="sector-row" data-sector="travel">
-            <span class="sector-num">10</span>
-            <span class="sector-name" data-ar="السفر والسياحة" data-en="Travel & Tourism">السفر والسياحة</span>
-            <small class="sector-tag" data-ar="خدمات السفر والأعمال" data-en="TRAVEL SERVICES">خدمات السفر والأعمال</small>
-            <span class="sector-arrow" aria-hidden="true">↗</span>
-          </a>
-          <a href="#contact" class="sector-row" data-sector="marine">
-            <span class="sector-num">11</span>
-            <span class="sector-name" data-ar="الوساطة البحرية" data-en="Marine Brokerage">الوساطة البحرية</span>
-            <small class="sector-tag" data-ar="الخدمات البحرية" data-en="MARINE">الخدمات البحرية</small>
+            <span class="sector-name" data-ar="الضيافة والمرافق التجارية" data-en="Hospitality & Commercial Facilities">الضيافة والمرافق التجارية</span>
+            <small class="sector-tag" data-ar="الفنادق والمجمعات والأبراج" data-en="HOTELS · MALLS · TOWERS">الفنادق والمجمعات والأبراج</small>
             <span class="sector-arrow" aria-hidden="true">↗</span>
           </a>
         </div>
@@ -356,7 +332,7 @@
               <a href="cctv.html"><span data-ar="أنظمة المراقبة بالكاميرات" data-en="CCTV & VIDEO SURVEILLANCE">أنظمة المراقبة بالكاميرات</span><span aria-hidden="true">↗</span></a>
               <a href="fire-alarm.html"><span data-ar="أنظمة الإنذار من الحريق" data-en="FIRE ALARM SYSTEMS">أنظمة الإنذار من الحريق</span><span aria-hidden="true">↗</span></a>
               <a href="talk-ptt.html"><span data-ar="الاتصالات" data-en="TELECOMMUNICATIONS">الاتصالات</span><span aria-hidden="true">↗</span></a>
-              <a href="#sectors"><span data-ar="أنظمة ICT وELV" data-en="ICT & ELV">أنظمة ICT وELV</span><span aria-hidden="true">↗</span></a>
+              <a href="#solutions"><span data-ar="أنظمة ICT وELV" data-en="ICT & ELV">أنظمة ICT وELV</span><span aria-hidden="true">↗</span></a>
             </div>
           </div>
         </div>
@@ -602,7 +578,7 @@
           <h4 data-ar="المجموعة" data-en="THE GROUP">المجموعة</h4>
           <ul>
             <li><a href="#about" data-ar="عن المجموعة" data-en="About the Group">عن المجموعة</a></li>
-            <li><a href="#sectors" data-ar="الخدمات" data-en="Services">الخدمات</a></li>
+            <li><a href="#sectors" data-ar="القطاعات" data-en="Industries">القطاعات</a></li>
             <li><a href="#control-security" data-ar="أنظمة التحكم" data-en="Control Systems">أنظمة التحكم</a></li>
             <li><a href="#solutions" data-ar="المنتجات" data-en="Products">المنتجات</a></li>
             <li><a href="#projects" data-ar="المشاريع" data-en="Projects">المشاريع</a></li>
@@ -610,14 +586,14 @@
         </div>
 
         <div class="footer-col">
-          <h4 data-ar="القطاعات" data-en="SECTORS">القطاعات</h4>
+          <h4 data-ar="الحلول" data-en="SOLUTIONS">الحلول</h4>
           <ul>
             <li><a href="talk-ptt.html" data-ar="الاتصالات" data-en="Telecommunications">الاتصالات</a></li>
             <li><a href="thakai-iot.html" data-ar="إنترنت الأشياء" data-en="Internet of Things (IoT)">إنترنت الأشياء</a></li>
-            <li><a href="#sectors" data-ar="أنظمة ICT وELV" data-en="ICT & ELV Systems">أنظمة ICT وELV</a></li>
+            <li><a href="#solutions" data-ar="أنظمة ICT وELV" data-en="ICT & ELV Systems">أنظمة ICT وELV</a></li>
             <li><a href="cctv.html" data-ar="أنظمة المراقبة بالكاميرات" data-en="CCTV & Surveillance">أنظمة المراقبة بالكاميرات</a></li>
             <li><a href="fire-alarm.html" data-ar="أنظمة الإنذار من الحريق" data-en="Fire Alarm Systems">أنظمة الإنذار من الحريق</a></li>
-            <li><a href="#sectors" data-ar="المقاولات والتشغيل" data-en="Contracting & Operations">المقاولات والتشغيل</a></li>
+            <li><a href="#projects" data-ar="المقاولات والتشغيل" data-en="Contracting & Operations">المقاولات والتشغيل</a></li>
           </ul>
         </div>
 
@@ -706,7 +682,7 @@
       </div>
       <div class="form-grid">
         <div class="field">
-          <label for="inq-sector" data-ar="القطاع المعني *" data-en="Relevant Sector *">القطاع المعني *</label>
+          <label for="inq-sector" data-ar="الخدمة المطلوبة *" data-en="Service Needed *">الخدمة المطلوبة *</label>
           <select id="inq-sector" required>
             <option value="telecom" data-ar="الاتصالات" data-en="Telecommunications">الاتصالات</option>
             <option value="iot" data-ar="إنترنت الأشياء" data-en="Internet of Things (IoT)">إنترنت الأشياء</option>
@@ -722,9 +698,22 @@
           </select>
         </div>
         <div class="field">
-          <label for="inq-email" data-ar="البريد الإلكتروني للعمل *" data-en="Work Email *">البريد الإلكتروني للعمل *</label>
-          <input type="email" id="inq-email" required dir="ltr" />
+          <label for="inq-industry" data-ar="قطاع الجهة *" data-en="Your Industry *">قطاع الجهة *</label>
+          <select id="inq-industry" required>
+            <option value="gov" data-ar="الجهات الحكومية" data-en="Government Entities">الجهات الحكومية</option>
+            <option value="oil-gas" data-ar="النفط والغاز والبتروكيماويات" data-en="Oil, Gas & Petrochemicals">النفط والغاز والبتروكيماويات</option>
+            <option value="utilities" data-ar="الطاقة والمياه والتحلية" data-en="Power, Water & Desalination">الطاقة والمياه والتحلية</option>
+            <option value="transport" data-ar="المطارات والموانئ" data-en="Airports & Seaports">المطارات والموانئ</option>
+            <option value="industrial" data-ar="المصانع والمدن الصناعية" data-en="Factories & Industrial Cities">المصانع والمدن الصناعية</option>
+            <option value="health-edu" data-ar="الصحة والتعليم" data-en="Healthcare & Education">الصحة والتعليم</option>
+            <option value="hospitality" data-ar="الضيافة والمرافق التجارية" data-en="Hospitality & Commercial Facilities">الضيافة والمرافق التجارية</option>
+            <option value="other" data-ar="قطاع آخر" data-en="Other">قطاع آخر</option>
+          </select>
         </div>
+      </div>
+      <div class="field">
+        <label for="inq-email" data-ar="البريد الإلكتروني للعمل *" data-en="Work Email *">البريد الإلكتروني للعمل *</label>
+        <input type="email" id="inq-email" required dir="ltr" />
       </div>
       <div class="field">
         <label for="inq-msg" data-ar="ملخص المتطلبات أو الاستفسار *" data-en="Project Scope or Inquiry *">ملخص المتطلبات أو الاستفسار *</label>
@@ -749,6 +738,6 @@
        ======================================================================== -->
   <script src="assets/content.js"></script>
   <script src="assets/js/site.js"></script>
-  <script src="assets/js/index.js"></script>
+  <script src="assets/js/index.js?v=2"></script>
 </body>
 </html>
