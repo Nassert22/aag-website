@@ -35,54 +35,58 @@
   const productsData = [
     {
       slotId: "solution-01",
+      eyebrowAr: "الاتصال الفوري للأعمال",
       eyebrowEn: "TELECOM / CRITICAL COMMS",
       glyph: "TALK-PTT",
       sector: "telecom",
       page: "talk-ptt.html",
       promptAr: "صورة المنتج 01: Talk PTT",
       promptEn: "Product 01 Visual: Talk PTT",
-      titleAr: "الاتصال الفوري للأعمال — Talk PTT",
-      titleEn: "Enterprise Push-to-Talk — Talk PTT",
+      titleAr: "Talk PTT",
+      titleEn: "Talk PTT",
       descAr: "منظومة اتصال لاسلكي فوري عبر الشبكات الخلوية وWi-Fi لربط الفرق الميدانية بغرف العمليات مع إدارة مركزية للمجموعات وتحديد المواقع.",
       descEn: "Instant push-to-talk communications over cellular and Wi-Fi networks, linking field teams with dispatch rooms and live fleet tracking.",
       svg: '<svg class="product-schematic-svg" viewBox="0 0 220 130" fill="none"><rect x="82" y="22" width="56" height="88" stroke="#B9BEBE" stroke-width="1.3" fill="#1E2323"/><rect x="90" y="32" width="40" height="34" stroke="#E30000" stroke-width="1.2"/><line x1="97" y1="8" x2="97" y2="22" stroke="#B9BEBE" stroke-width="2"/><circle cx="110" cy="86" r="9" stroke="#6B7272" stroke-width="1.2"/><circle cx="110" cy="86" r="3" fill="#E30000"/><path d="M58 46c-10 10-10 28 0 38M44 36c-17 17-17 41 0 58" stroke="#E30000" stroke-width="1.2" stroke-dasharray="3 3"/><path d="M162 46c10 10 10 28 0 38M176 36c17 17 17 41 0 58" stroke="#E30000" stroke-width="1.2" stroke-dasharray="3 3"/></svg>'
     },
     {
       slotId: "solution-02",
+      eyebrowAr: "إنترنت الأشياء والتشغيل الذكي",
       eyebrowEn: "IOT / SMART OPERATIONS",
       glyph: "THAKAI IOT",
       sector: "iot",
       page: "thakai-iot.html",
       promptAr: "صورة المنتج 02: ذكائي — Thakai",
       promptEn: "Product 02 Visual: Thakai IoT",
-      titleAr: "منصات إنترنت الأشياء والتشغيل الذكي — ذكائي",
-      titleEn: "IoT & Smart Operations — Thakai",
+      titleAr: "ذكائي IoT",
+      titleEn: "Thakai IoT",
       descAr: "منصات استشعار وربط ذكي لمراقبة الأصول والمرافق والبيئات التشغيلية لحظياً، مع لوحات بيانات تحليلية وتنبيهات استباقية.",
       descEn: "Connected sensor networks and telemetry platforms delivering real-time asset monitoring, facility intelligence, and automated alerts.",
       svg: '<svg class="product-schematic-svg" viewBox="0 0 220 130" fill="none"><polygon points="110,24 152,48 152,88 110,112 68,88 68,48" stroke="#B9BEBE" stroke-width="1.3" fill="#1E2323"/><polygon points="110,44 134,58 134,78 110,92 86,78 86,58" stroke="#E30000" stroke-width="1.3"/><circle cx="110" cy="68" r="5" fill="#E30000"/><line x1="34" y1="36" x2="68" y2="48" stroke="#6B7272" stroke-dasharray="3 3"/><line x1="186" y1="36" x2="152" y2="48" stroke="#6B7272" stroke-dasharray="3 3"/><line x1="34" y1="98" x2="68" y2="88" stroke="#6B7272" stroke-dasharray="3 3"/><line x1="186" y1="98" x2="152" y2="88" stroke="#6B7272" stroke-dasharray="3 3"/><circle cx="34" cy="36" r="3.5" fill="#B9BEBE"/><circle cx="186" cy="36" r="3.5" fill="#B9BEBE"/><circle cx="34" cy="98" r="3.5" fill="#E30000"/><circle cx="186" cy="98" r="3.5" fill="#E30000"/></svg>'
     },
     {
       slotId: "solution-03",
+      eyebrowAr: "الطائرات بدون طيار للمؤسسات",
       eyebrowEn: "UAS / COMMERCIAL & INDUSTRIAL",
       glyph: "DJI ENTERPRISE",
       sector: "drones",
       promptAr: "صورة المنتج 03: DJI Enterprise",
       promptEn: "Product 03 Visual: DJI Enterprise",
-      titleAr: "حلول الطائرات بدون طيار للمؤسسات — DJI Enterprise",
-      titleEn: "Commercial & Industrial UAS — DJI Enterprise",
+      titleAr: "DJI Enterprise",
+      titleEn: "DJI Enterprise",
       descAr: "حلول مسح جوي وفحص فني ومراقبة ميدانية للمشاريع الهندسية وخطوط البنية التحتية والمواقع الواسعة بدقة وأمان عاليين.",
       descEn: "Enterprise unmanned aerial systems equipped for infrastructure inspection, geospatial mapping, and perimeter situational awareness.",
       svg: '<svg class="product-schematic-svg" viewBox="0 0 220 130" fill="none"><line x1="60" y1="35" x2="160" y2="95" stroke="#B9BEBE" stroke-width="1.5"/><line x1="160" y1="35" x2="60" y2="95" stroke="#B9BEBE" stroke-width="1.5"/><rect x="94" y="51" width="32" height="28" fill="#1E2323" stroke="#E30000" stroke-width="1.4"/><circle cx="60" cy="35" r="18" stroke="#6B7272" stroke-dasharray="4 3"/><circle cx="160" cy="35" r="18" stroke="#6B7272" stroke-dasharray="4 3"/><circle cx="60" cy="95" r="18" stroke="#6B7272" stroke-dasharray="4 3"/><circle cx="160" cy="95" r="18" stroke="#6B7272" stroke-dasharray="4 3"/><circle cx="110" cy="65" r="4" fill="#E30000"/></svg>'
     },
     {
       slotId: "solution-04",
+      eyebrowAr: "البنية الرقمية والأنظمة منخفضة الجهد",
       eyebrowEn: "INFRASTRUCTURE / ICT & ELV",
       glyph: "ICT & ELV",
       sector: "ict-elv",
       promptAr: "صورة المنتج 04: أنظمة ICT وELV",
       promptEn: "Product 04 Visual: ICT & ELV Systems",
-      titleAr: "البنية الرقمية والأنظمة منخفضة الجهد — ICT & ELV",
-      titleEn: "Integrated ICT & ELV Systems",
+      titleAr: "أنظمة ICT وELV",
+      titleEn: "ICT & ELV Systems",
       descAr: "تصميم وتنفيذ شبكات البيانات والتيار المنخفض وأنظمة التحكم في الدخول والنداء الصوتي وإدارة المباني ضمن بنية موحدة.",
       descEn: "End-to-end structured cabling, extra-low-voltage systems, access control, public address, and building management backbone.",
       svg: '<svg class="product-schematic-svg" viewBox="0 0 220 130" fill="none"><rect x="38" y="24" width="144" height="22" stroke="#B9BEBE" stroke-width="1.2" fill="#1E2323"/><rect x="38" y="54" width="144" height="22" stroke="#E30000" stroke-width="1.3" fill="#1E2323"/><rect x="38" y="84" width="144" height="22" stroke="#B9BEBE" stroke-width="1.2" fill="#1E2323"/><circle cx="52" cy="35" r="3" fill="#B9BEBE"/><circle cx="64" cy="35" r="3" fill="#6B7272"/><circle cx="52" cy="65" r="3" fill="#E30000"/><circle cx="64" cy="65" r="3" fill="#E30000"/><circle cx="52" cy="95" r="3" fill="#B9BEBE"/><circle cx="64" cy="95" r="3" fill="#6B7272"/><path d="M120 35h48M120 65h48M120 95h48" stroke="#6B7272" stroke-width="2" stroke-dasharray="6 4"/></svg>'
@@ -318,7 +322,7 @@
     const p = productsData[activeProductIdx];
     if (!p) return;
 
-    document.getElementById("prod-eyebrow").textContent = p.eyebrowEn;
+    document.getElementById("prod-eyebrow").textContent = currentLang === "ar" ? p.eyebrowAr : p.eyebrowEn;
     document.getElementById("prod-title").textContent = currentLang === "ar" ? p.titleAr : p.titleEn;
     document.getElementById("prod-desc").textContent = currentLang === "ar" ? p.descAr : p.descEn;
     document.getElementById("prod-glyph").textContent = p.glyph;
