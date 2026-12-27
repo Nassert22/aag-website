@@ -900,7 +900,7 @@ html[lang="en"] .control-links a {
 /* ==========================================================================
    9. SECTION 04: المنتجات (#solutions)
    ========================================================================== */
-.solutions {
+.systems {
   background: var(--ink);
   color: var(--white);
   position: relative;
@@ -908,7 +908,7 @@ html[lang="en"] .control-links a {
   border-block-end: 0;
 }
 
-.solutions::before {
+.systems::before {
   content: "";
   position: absolute;
   inset-block-start: -180px;
@@ -926,16 +926,16 @@ html[lang="en"] .control-links a {
   pointer-events: none;
 }
 
-.solutions .wrap {
+.systems .wrap {
   position: relative;
   z-index: 1;
 }
 
-.solutions .section-head .index {
+.systems .section-head .index {
   color: var(--red-tint);
 }
 
-.solutions .section-head h2 {
+.systems .section-head h2 {
   color: var(--white);
 }
 
@@ -1704,11 +1704,6 @@ body.edit-mode [data-slot-id]:hover {
   pointer-events: none;
 }
 
-.solutions .slot-empty-prompt {
-  background: rgba(22, 26, 26, 0.86);
-  color: var(--white);
-}
-
 body.edit-mode [data-slot-id].show-prompt-empty:not(.has-image) .slot-empty-prompt {
   display: flex;
 }
@@ -1748,10 +1743,6 @@ body.edit-mode [data-slot-id].show-prompt-empty:not(.has-image) .slot-empty-prom
   color: var(--ink);
 }
 
-.solutions .prompt-title {
-  color: var(--white);
-}
-
 .prompt-dims {
   font: 700 12px/1.3 var(--mono);
   letter-spacing: 0.04em;
@@ -1761,13 +1752,6 @@ body.edit-mode [data-slot-id].show-prompt-empty:not(.has-image) .slot-empty-prom
   border-inline-start: 3px solid var(--red);
   padding: 4px 10px;
   direction: ltr;
-}
-
-.solutions .prompt-dims {
-  background: #232929;
-  color: var(--white);
-  border-color: rgba(255, 255, 255, 0.25);
-  border-inline-start-color: var(--red);
 }
 
 /* Corner Pixel Size Pill (Edit Mode Only) */
@@ -2364,4 +2348,51 @@ dialog.aag-modal::backdrop {
   .timepoint { border-inline-start: 1px solid var(--gray300); padding-inline-start: 16px; }
   .timepoint::before { inset-block-start: 4px; inset-inline-start: -4px; }
   .form-grid, .footer-main { grid-template-columns: 1fr; }
+}
+
+/* ==========================================================================
+   SYSTEMS MATRIX (04) + PRODUCTS ON WHITE (05)
+   ========================================================================== */
+.systems .section-head p { color: var(--gray300); }
+
+.systems-matrix {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border-block-start: 1px solid rgba(255, 255, 255, 0.25);
+}
+.system-row {
+  display: grid;
+  grid-template-columns: 34px minmax(0, 1fr) 20px;
+  gap: 12px;
+  align-items: center;
+  min-height: 62px;
+  padding: 12px 8px;
+  border-block-end: 1px solid rgba(255, 255, 255, 0.2);
+  transition: background-color 0.2s ease;
+}
+.system-row:nth-child(odd) { border-inline-end: 1px solid rgba(255, 255, 255, 0.2); }
+.system-row:hover, .system-row:focus-visible { background: rgba(255, 255, 255, 0.06); }
+.system-num { font: 600 12px/1 var(--mono); color: #FF5A5A; }
+.system-name { font-size: 16px; font-weight: 600; }
+.system-arrow { font-size: 14px; color: var(--gray300); text-align: end; }
+.system-row:hover .system-arrow { color: var(--white); }
+
+.products { background: var(--white); }
+.products .product-menu { border-block-start-color: var(--ink); }
+.products .product-tab { color: var(--gray700); border-color: var(--gray150); }
+.products .product-tab:hover { color: var(--ink); background: var(--gray50); }
+.products .product-tab[aria-selected="true"] { color: var(--ink); background: var(--red-tint); }
+.products .product-detail { background: var(--gray50); border-color: var(--gray150); border-inline-start-color: var(--red); }
+.products .product-copy .eyebrow { color: var(--red-dark); }
+.products .product-copy h3 { color: var(--ink); }
+.products .product-copy p { color: var(--gray700); }
+.products .product-inquire { color: var(--ink); }
+.products .product-inquire:hover { color: var(--red); }
+.products .product-pager i { background: var(--gray300); }
+.products .product-pager i.active { background: var(--red); }
+
+@media (max-width: 767px) {
+  .systems-matrix { grid-template-columns: 1fr; }
+  .system-row:nth-child(odd) { border-inline-end: 0; }
+  .products .product-menu { border-inline-start-color: var(--gray150); }
 }
