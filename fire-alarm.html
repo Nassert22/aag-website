@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="js-reveal">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AAG | أنظمة الإنذار من الحريق — مجموعة عبدالرحمن الشريف التجارية</title>
+  <meta name="description" content="أنظمة الإنذار من الحريق المعنونة والتقليدية، الكواشف الذكية، ومنظومات الإخلاء الصوتي والربط الهندسي من مجموعة عبدالرحمن الشريف التجارية." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="icon" href="assets/images/brand/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="assets/css/fire-alarm.css" />
+  <link rel="stylesheet" href="assets/css/site.css" />
+</head>
+<body class="preview-mode clean-exported" id="top">
+
+  <input type="file" id="universal-file-input" accept="image/*,.svg" hidden />
+
+  <!-- 1. UTILITY BAR -->
+  <div class="utility">
+    <div class="wrap utility-inner">
+      <span class="utility-org" data-ar="مجموعة عبدالرحمن الشريف التجارية" data-en="Abdulrahman Al-Sharif Group">مجموعة عبدالرحمن الشريف التجارية</span>
+      <span class="utility-tags" data-ar="تجارية · هندسية · تقنية" data-en="CORPORATE · ENGINEERING · TECHNOLOGY">تجارية · هندسية · تقنية</span>
+    </div>
+  </div>
+
+  <!-- 2. STICKY HEADER -->
+  <header class="header">
+    <nav class="wrap nav" aria-label="التنقل الرئيسي">
+      <!-- Slot 1: Official AAG Horizontal Vector Logo (logo-header · 480 × 100 px) -->
+      <div class="brand-slot" data-slot-id="logo-header" tabindex="0">
+        <a href="index.html" class="brand-link" aria-label="مجموعة عبدالرحمن الشريف التجارية">
+          <img class="brand-svg default-brand-svg" src="assets/images/brand/aag-logo.svg" alt="مجموعة عبدالرحمن الشريف التجارية" />
+        </a>
+        <img class="slot-custom-img" id="custom-logo-header" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Header Logo" />
+        <button type="button" class="logo-reset-x" data-editor-ui data-action="reset" title="استعادة الشعار">×</button>
+        <span class="slot-size-pill" data-editor-ui>480×100 px</span>
+      </div>
+
+      <ul class="navlinks" id="primary-nav">
+        <li><a href="#architecture" data-ar="المعمارية" data-en="Architecture">المعمارية</a></li>
+        <li><a href="#devices" data-ar="اللوحات والكواشف" data-en="Panels & Detectors">اللوحات والكواشف</a></li>
+        <li><a href="#integration" data-ar="الربط والمراقبة" data-en="Integration">الربط والمراقبة</a></li>
+        <li><a href="#evacuation" data-ar="الإخلاء والملحقات" data-en="Evacuation">الإخلاء والملحقات</a></li>
+        <li><a href="#comparison" data-ar="المقارنة" data-en="Comparison">المقارنة</a></li>
+        <li><a href="#sectors" data-ar="القطاعات" data-en="Sectors">القطاعات</a></li>
+      </ul>
+
+      <div class="navtools">
+        <button type="button" class="basket-btn" id="header-basket-btn">
+          <span class="basket-label-txt" data-ar="دراسة المشروع" data-en="Project Study">دراسة المشروع</span>
+          <span class="basket-count" id="header-basket-count">0</span>
+        </button>
+        <button type="button" class="language" id="language-toggle" aria-label="Switch language">EN</button>
+        <button type="button" class="nav-cta" id="header-survey-btn" data-ar="اطلب معاينة وعرض سعر" data-en="Request Survey & Quote">اطلب معاينة وعرض سعر</button>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-label="القائمة">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- 3. BREADCRUMB & COMPLIANCE BAR -->
+  <div class="breadcrumb-bar">
+    <div class="wrap breadcrumb-inner">
+      <nav class="crumbs" aria-label="مسار الصفحة">
+        <a href="index.html" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+        <span>›</span>
+        <a href="index.html#solutions" data-ar="المنتجات والأنظمة" data-en="Products & Systems">المنتجات والأنظمة</a>
+        <span>›</span>
+        <a href="index.html#control-security" data-ar="الأمن والسلامة" data-en="Security & Safety">الأمن والسلامة</a>
+        <span>›</span>
+        <strong data-ar="أنظمة الإنذار من الحريق" data-en="Fire Alarm Systems">أنظمة الإنذار من الحريق</strong>
+      </nav>
+      <span class="status-pill">
+        <i></i>
+        <span data-ar="متوافق مع كود البناء واشتراطات السلامة" data-en="Compliant with Building & Life Safety Codes">متوافق مع كود البناء واشتراطات السلامة</span>
+      </span>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- 4. HERO SECTION (#top) -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-content reveal">
+          <div class="eyebrow" data-ar="الأمن والسلامة · أنظمة الكشف والإنذار المبكر" data-en="Security & Safety · Early Fire Detection & Alarm">الأمن والسلامة · أنظمة الكشف والإنذار المبكر</div>
+
+          <h1 data-html-ar="أنظمة <span>الإنذار من الحريق</span> وحماية الأرواح." data-html-en="Enterprise <span>Fire Alarm</span> &amp; Life Safety Systems.">أنظمة <span>الإنذار من الحريق</span> وحماية الأرواح.</h1>
+
+          <p class="hero-copy" data-ar="منظومات كشف وإنذار مبكر معنونة وتقليدية عالية الاعتمادية، مصممة لحماية المنشآت الحيوية والتجارية والصناعية مع ربط هندسي متكامل بأنظمة الإخلاء الصوتي ومكافحة الحريق وإدارة المباني." data-en="High-reliability addressable and conventional early fire detection systems engineered to protect commercial, industrial, and critical facilities with full voice evacuation, suppression, and BMS interlocks.">منظومات كشف وإنذار مبكر معنونة وتقليدية عالية الاعتمادية، مصممة لحماية المنشآت الحيوية والتجارية والصناعية مع ربط هندسي متكامل بأنظمة الإخلاء الصوتي ومكافحة الحريق وإدارة المباني.</p>
+
+          <div class="hero-actions">
+            <a href="#devices" class="button-red" data-ar="استعرض اللوحات والكواشف" data-en="Explore Panels & Detectors">استعرض اللوحات والكواشف</a>
+            <button type="button" class="text-link-btn" id="hero-survey-btn">
+              <span data-ar="اطلب دراسة ومعاينة هندسية" data-en="Request Engineering Site Survey">اطلب دراسة ومعاينة هندسية</span>
+              <span aria-hidden="true">↗</span>
+            </button>
+          </div>
+
+          <div class="hero-meta">
+            <div>
+              <b>01</b>
+              <span data-ar="أنظمة معنونة وتقليدية معتمدة" data-en="Certified addressable & conventional panels">أنظمة معنونة وتقليدية معتمدة</span>
+            </div>
+            <div>
+              <b>02</b>
+              <span data-ar="كشف مبكر ذكي وتقليل الإنذارات الكاذبة" data-en="Multi-criteria sensing & false-alarm immunity">كشف مبكر ذكي وتقليل الإنذارات الكاذبة</span>
+            </div>
+            <div>
+              <b>03</b>
+              <span data-ar="ربط متكامل مع الإخلاء وBMS والإطفاء" data-en="Voice evacuation, BMS & suppression interlock">ربط متكامل مع الإخلاء وBMS والإطفاء</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slot 2: Hero Visual (hero-fire · 1280 × 1120 px · Ratio 8:7) -->
+        <div class="hero-visual reveal" data-slot-id="hero-fire" tabindex="0">
+          <span class="fig-counter" data-ar="منظومة الإنذار المبكر / 01" data-en="AAG / LIFE SAFETY / 01">منظومة الإنذار المبكر / 01</span>
+          <span class="slot-upload-cue" data-editor-ui data-ar="+ رفع صورة الواجهة" data-en="+ Upload Hero Image">+ رفع صورة الواجهة</span>
+
+          <img class="slot-custom-img" id="custom-hero-fire" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="أنظمة الإنذار من الحريق" />
+
+          <svg class="diagram" viewBox="0 0 640 560" role="img" aria-label="مخطط منظومة الإنذار من الحريق">
+            <defs>
+              <pattern id="fire-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+                <path d="M24 0H0V24" fill="none" stroke="#B9BEBE" stroke-width=".6" opacity=".55"/>
+              </pattern>
+            </defs>
+            <rect x="48" y="40" width="544" height="480" fill="url(#fire-grid)"/>
+            <rect x="116" y="128" width="408" height="284" rx="22" fill="none" stroke="#E30000" stroke-width="2" stroke-dasharray="6 4"/>
+            <rect x="130" y="142" width="380" height="256" rx="16" fill="none" stroke="#B9BEBE" stroke-width="1"/>
+
+            <rect x="242" y="182" width="156" height="176" fill="#1E2323" stroke="#3C4444" stroke-width="2.5"/>
+            <rect x="252" y="192" width="136" height="10" fill="#E30000"/>
+            <rect x="258" y="214" width="124" height="58" fill="#272F2F" stroke="#B9BEBE" stroke-width="1.2"/>
+            <text x="320" y="238" font-family="IBM Plex Sans, monospace" font-size="11" font-weight="700" fill="#FFFFFF" text-anchor="middle">FACP · LOOP A/B</text>
+            <text x="320" y="256" font-family="IBM Plex Sans, monospace" font-size="9.5" font-weight="600" fill="#22C55E" text-anchor="middle">EN54 · UL · NFPA</text>
+            <circle cx="268" cy="292" r="4" fill="#E30000"/>
+            <circle cx="284" cy="292" r="4" fill="#1E8A4C"/>
+            <circle cx="300" cy="292" r="4" fill="#1E8A4C"/>
+            <g fill="#3C4444" stroke="#6B7272">
+              <rect x="258" y="310" width="36" height="28"/>
+              <rect x="302" y="310" width="36" height="28"/>
+              <rect x="346" y="310" width="36" height="28"/>
+            </g>
+
+            <g fill="#FFFFFF" stroke="#1E2323" stroke-width="1.6">
+              <rect x="56" y="96" width="138" height="62"/>
+              <rect x="446" y="96" width="138" height="62"/>
+              <rect x="56" y="382" width="138" height="62"/>
+              <rect x="446" y="382" width="138" height="62"/>
+            </g>
+            <g fill="#E30000">
+              <rect x="56" y="96" width="6" height="62"/>
+              <rect x="446" y="96" width="6" height="62"/>
+              <rect x="56" y="382" width="6" height="62"/>
+              <rect x="446" y="382" width="6" height="62"/>
+            </g>
+            <g font-family="IBM Plex Sans, monospace" font-size="10.5" font-weight="700" fill="#1E2323" text-anchor="middle">
+              <text x="128" y="123">SMOKE &amp; HEAT</text>
+              <text x="128" y="141" font-size="9" fill="#6B7272">MULTI-SENSOR</text>
+              <text x="518" y="123">CALL POINT</text>
+              <text x="518" y="141" font-size="9" fill="#6B7272">ADDRESSABLE MCP</text>
+              <text x="128" y="409">HORN &amp; STROBE</text>
+              <text x="128" y="427" font-size="9" fill="#6B7272">VOICE EVACUATION</text>
+              <text x="518" y="409">BMS &amp; FM-200</text>
+              <text x="518" y="427" font-size="9" fill="#6B7272">HVAC · ELEVATORS</text>
+            </g>
+          </svg>
+
+          <div class="figure-note">
+            <b data-ar="لوحة التحكم وحلقات الإنذار المعنونة" data-en="Addressable FACP & Class-A Loops">لوحة التحكم وحلقات الإنذار المعنونة</b>
+            <span>1280 × 1120 px (8:7)</span>
+          </div>
+
+          <div class="slot-toolbar" data-editor-ui>
+            <button type="button" class="slot-btn" data-action="upload" data-ar="تغيير" data-en="Replace">تغيير</button>
+            <button type="button" class="slot-btn" data-action="fit" data-ar="احتواء / ملء" data-en="Fit">احتواء / ملء</button>
+            <button type="button" class="slot-btn" data-action="reset" data-ar="حذف" data-en="Remove">حذف</button>
+          </div>
+          <span class="slot-size-pill" data-editor-ui>1280 × 1120 px</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. MARQUEE STRIP -->
+    <div class="scrollline" aria-label="قدرات أنظمة الإنذار من الحريق">
+      <div class="marquee-track" id="marquee-track"></div>
+    </div>
+
+    <!-- 6. SECTION 01: معمارية المنظومة (#architecture — 1920×900 px) -->
+    <section class="section arch-section" id="architecture">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="index" data-ar="01 / معمارية المنظومة" data-en="01 / SYSTEM ARCHITECTURE">01 / معمارية المنظومة</div>
+          <h2 data-ar="حلقات حماية متكاملة من الاستشعار إلى الإخلاء." data-en="Integrated protection loops from detection to evacuation.">حلقات حماية متكاملة من الاستشعار إلى الإخلاء.</h2>
+          <p data-ar="هندسة سلامة مترابطة ترصد الخطر في ثوانيه الأولى وتفعّل سيناريوهات الإخلاء والتحكم التلقائي بالمبنى." data-en="A unified life-safety topology detecting early combustion and executing automated building evacuation interlocks.">هندسة سلامة مترابطة ترصد الخطر في ثوانيه الأولى وتفعّل سيناريوهات الإخلاء والتحكم التلقائي بالمبنى.</p>
+        </div>
+
+        <!-- Slot 3: arch-photo (1920 × 900 px) -->
+        <div class="arch-banner-frame reveal" data-slot-id="arch-photo" tabindex="0">
+          <span class="slot-upload-cue" data-editor-ui data-ar="+ رفع صورة معمارية المنظومة" data-en="+ Upload Architecture Visual">+ رفع صورة معمارية المنظومة</span>
+          <img class="slot-custom-img" id="custom-arch-photo" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="معمارية منظومة الإنذار من الحريق" />
+
+          <div class="arch-default-svg">
+            <svg viewBox="0 0 960 420" fill="none">
+              <rect x="20" y="20" width="920" height="380" stroke="#B9BEBE"/>
+              <g fill="#FFFFFF" stroke="#1E2323" stroke-width="1.6">
+                <rect x="54" y="102" width="186" height="216"/>
+                <rect x="280" y="102" width="186" height="216" fill="#1E2323"/>
+                <rect x="506" y="102" width="186" height="216"/>
+                <rect x="732" y="102" width="174" height="216"/>
+              </g>
+              <rect x="54" y="102" width="186" height="6" fill="#E30000"/>
+              <rect x="280" y="102" width="186" height="6" fill="#E30000"/>
+              <rect x="506" y="102" width="186" height="6" fill="#E30000"/>
+              <rect x="732" y="102" width="174" height="6" fill="#E30000"/>
+              <g stroke="#E30000" stroke-width="2">
+                <line x1="240" y1="210" x2="280" y2="210"/>
+                <line x1="466" y1="210" x2="506" y2="210"/>
+                <line x1="692" y1="210" x2="732" y2="210"/>
+              </g>
+              <g font-family="IBM Plex Sans, monospace" font-weight="700" text-anchor="middle">
+                <text x="147" y="144" font-size="11" fill="#B00000">01 · DETECTION</text>
+                <circle cx="147" cy="206" r="24" stroke="#3C4444" stroke-width="1.6"/>
+                <circle cx="147" cy="206" r="8" fill="#E30000"/>
+                <text x="147" y="280" font-size="10" fill="#6B7272">SMOKE · HEAT · BEAM</text>
+
+                <text x="373" y="144" font-size="11" fill="#FDECEC">02 · FACP CONTROL</text>
+                <rect x="331" y="180" width="84" height="52" stroke="#E30000" stroke-width="1.6"/>
+                <line x1="343" y1="200" x2="403" y2="200" stroke="#FFFFFF" stroke-width="2"/>
+                <line x1="343" y1="214" x2="385" y2="214" stroke="#22C55E" stroke-width="2"/>
+                <text x="373" y="280" font-size="10" fill="#B9BEBE">CLASS-A LOOPS · NFPA</text>
+
+                <text x="599" y="144" font-size="11" fill="#B00000">03 · EVACUATION</text>
+                <rect x="569" y="180" width="60" height="52" stroke="#3C4444" stroke-width="1.6"/>
+                <circle cx="599" cy="206" r="12" stroke="#E30000" stroke-width="2"/>
+                <text x="599" y="280" font-size="10" fill="#6B7272">STROBE · VOICE PA</text>
+
+                <text x="819" y="144" font-size="11" fill="#B00000">04 · INTERLOCKS</text>
+                <rect x="775" y="180" width="88" height="52" stroke="#3C4444" stroke-width="1.6"/>
+                <path d="M789 206 H849 M819 190 V222" stroke="#E30000" stroke-width="1.8"/>
+                <text x="819" y="280" font-size="10" fill="#6B7272">HVAC · BMS · FM-200</text>
+              </g>
+            </svg>
+          </div>
+
+          <div class="slot-toolbar" data-editor-ui>
+            <button type="button" class="slot-btn" data-action="upload" data-ar="تغيير" data-en="Replace">تغيير</button>
+            <button type="button" class="slot-btn" data-action="fit" data-ar="احتواء / ملء" data-en="Fit">احتواء / ملء</button>
+            <button type="button" class="slot-btn" data-action="reset" data-ar="حذف" data-en="Remove">حذف</button>
+          </div>
+          <span class="slot-size-pill" data-editor-ui>1920 × 900 px</span>
+        </div>
+
+        <div class="about-drawing reveal">
+          <div class="drawing-step">
+            <span>01</span>
+            <b data-ar="الكشف والاستشعار المبكر" data-en="Early Multi-Criteria Sensing">الكشف والاستشعار المبكر</b>
+            <small data-ar="رصد فوري للدخان والحرارة والغازات مع معالجة ذكية تمنع الإنذارات الكاذبة." data-en="Rapid detection of smoke, thermal rise, and gas with false-alarm filtering.">رصد فوري للدخان والحرارة والغازات مع معالجة ذكية تمنع الإنذارات الكاذبة.</small>
+          </div>
+          <div class="drawing-step">
+            <span>02</span>
+            <b data-ar="لوحات التحكم المعنونة" data-en="Addressable Loop Control">لوحات التحكم المعنونة</b>
+            <small data-ar="تحديد دقيق لنقطة الحدث بالطابق والمنطقة عبر حلقات اتصال مزدوجة المسار." data-en="Pinpoint floor and room identification over redundant Class-A signaling loops.">تحديد دقيق لنقطة الحدث بالطابق والمنطقة عبر حلقات اتصال مزدوجة المسار.</small>
+          </div>
+          <div class="drawing-step">
+            <span>03</span>
+            <b data-ar="التنبيه والإخلاء الموجه" data-en="Phased Voice Evacuation">التنبيه والإخلاء الموجه</b>
+            <small data-ar="صافرات وفلاشات ضوئية وإخلاء صوتي مرحلي يوجه الشاغلين بأمان." data-en="Synchronized horn/strobes and zoned voice announcements guiding safe egress.">صافرات وفلاشات ضوئية وإخلاء صوتي مرحلي يوجه الشاغلين بأمان.</small>
+          </div>
+          <div class="drawing-step">
+            <span>04</span>
+            <b data-ar="التحكم التلقائي والربط" data-en="Automated Building Interlocks">التحكم التلقائي والربط</b>
+            <small data-ar="فصل التكييف HVAC، استدعاء المصاعد، تحرير الأبواب، ومراقبة الإطفاء." data-en="HVAC shutdown, elevator recall, access door release, and suppression monitoring.">فصل التكييف HVAC، استدعاء المصاعد، تحرير الأبواب، ومراقبة الإطفاء.</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. SECTION 02: لوحات وكواشف الإنذار (#devices — 6 SLOTS · 1000×1000 px) -->
+    <section class="section devices-section" id="devices">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="index" data-ar="02 / لوحات وكواشف الإنذار" data-en="02 / PANELS & DETECTORS">02 / لوحات وكواشف الإنذار</div>
+          <h2 data-ar="تجهيزات الكشف والتحكم المعتمدة للمشاريع." data-en="Certified detection and control hardware for projects.">تجهيزات الكشف والتحكم المعتمدة للمشاريع.</h2>
+          <p data-ar="تصفح لوحات التحكم والكواشف الميدانية ووحدات التنبيه أو أضفها مباشرة إلى سلة دراسة المشروع." data-en="Filter control panels, detectors, and notification appliances or add items to your project study.">تصفح لوحات التحكم والكواشف الميدانية ووحدات التنبيه أو أضفها مباشرة إلى سلة دراسة المشروع.</p>
+        </div>
+
+        <div class="devices-toolbar reveal">
+          <div class="filter-tabs" role="tablist" aria-label="تصفية اللوحات والكواشف" id="device-filter-tablist">
+            <button type="button" class="filter-tab" role="tab" aria-selected="true" tabindex="0" data-filter="all">
+              <span data-ar="الكل" data-en="All">الكل</span>
+              <span class="filter-count">6</span>
+            </button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" tabindex="-1" data-filter="panels">
+              <span data-ar="لوحات التحكم" data-en="Control Panels">لوحات التحكم</span>
+              <span class="filter-count">2</span>
+            </button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" tabindex="-1" data-filter="detectors">
+              <span data-ar="الكواشف الميدانية" data-en="Field Detectors">الكواشف الميدانية</span>
+              <span class="filter-count">2</span>
+            </button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" tabindex="-1" data-filter="notification">
+              <span data-ar="نقاط النداء والتنبيه" data-en="Call Points & Strobes">نقاط النداء والتنبيه</span>
+              <span class="filter-count">2</span>
+            </button>
+          </div>
+
+          <div class="searchBox">
+            <input
+              type="search"
+              id="device-search-input"
+              placeholder="ابحث (معنونة، دخان، خطي، فلاش)..."
+              data-placeholder-ar="ابحث (معنونة، دخان، خطي، فلاش)..."
+              data-placeholder-en="Search (addressable, smoke, beam, strobe)..."
+              aria-label="بحث في لوحات وكواشف الإنذار"
+            />
+            <button type="button" class="search-clear" id="device-search-clear" aria-label="مسح البحث">×</button>
+          </div>
+        </div>
+
+        <div class="devices-grid reveal" id="devices-grid"></div>
+      </div>
+    </section>
+
+    <!-- 8. SECTION 03: المراقبة والربط الهندسي (#integration — 4 SLOTS · 1420×1000 px) -->
+    <section class="section integration-section" id="integration">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="index" data-ar="03 / المراقبة والربط الهندسي" data-en="03 / MONITORING & INTEGRATION">03 / المراقبة والربط الهندسي</div>
+          <h2 data-ar="ربط لحظي مع أنظمة المبنى وغرف العمليات." data-en="Real-time interlock with building systems and control rooms.">ربط لحظي مع أنظمة المبنى وغرف العمليات.</h2>
+          <p data-ar="تتكامل لوحات الإنذار مع محطات المراقبة الرسومية وأنظمة التكييف والمصاعد والإطفاء الآلي لاستجابة موحدة." data-en="Fire panels interlock seamlessly with graphical command workstations, HVAC, elevators, and clean-agent suppression.">تتكامل لوحات الإنذار مع محطات المراقبة الرسومية وأنظمة التكييف والمصاعد والإطفاء الآلي لاستجابة موحدة.</p>
+        </div>
+
+        <div class="integration-layout reveal">
+          <div class="integration-tabs" role="tablist" aria-label="وحدات المراقبة والربط الهندسي" id="int-tablist">
+            <button type="button" class="product-tab" role="tab" id="itab-0" aria-selected="true" tabindex="0" data-iindex="0">
+              <span class="pnum">01</span>
+              <span class="plabel" data-ar="برنامج المراقبة الرسومي للخرائط" data-en="Graphical Floorplan Workstation">برنامج المراقبة الرسومي للخرائط</span>
+              <span class="pdot"></span>
+            </button>
+            <button type="button" class="product-tab" role="tab" id="itab-1" aria-selected="false" tabindex="-1" data-iindex="1">
+              <span class="pnum">02</span>
+              <span class="plabel" data-ar="مصفوفة التحكم والربط (HVAC والمصاعد والأبواب)" data-en="HVAC, Elevator & Door Interlock Matrix">مصفوفة التحكم والربط (HVAC والمصاعد والأبواب)</span>
+              <span class="pdot"></span>
+            </button>
+            <button type="button" class="product-tab" role="tab" id="itab-2" aria-selected="false" tabindex="-1" data-iindex="2">
+              <span class="pnum">03</span>
+              <span class="plabel" data-ar="التكامل مع أنظمة الإطفاء ومضخات الحريق" data-en="Suppression & Fire Pump Supervisory">التكامل مع أنظمة الإطفاء ومضخات الحريق</span>
+              <span class="pdot"></span>
+            </button>
+            <button type="button" class="product-tab" role="tab" id="itab-3" aria-selected="false" tabindex="-1" data-iindex="3">
+              <span class="pnum">04</span>
+              <span class="plabel" data-ar="ربط المجمعات متعددة المباني عبر الألياف" data-en="Multi-Building Fiber Campus Ring">ربط المجمعات متعددة المباني عبر الألياف</span>
+              <span class="pdot"></span>
+            </button>
+          </div>
+
+          <div class="product-detail" role="tabpanel" id="int-tabpanel" aria-labelledby="itab-0">
+            <div class="int-copy">
+              <h3 id="int-title">برنامج المراقبة الرسومي للخرائط</h3>
+              <p id="int-desc">استعراض مخططات الطوابق تفاعلياً وتحديد موقع الكاشف المفعّل لحظة بلحظة من غرفة المراقبة المركزية.</p>
+              <button type="button" class="int-cta-link" id="int-quote-btn" data-ar="اطلب دراسة الربط الهندسي للمشروع ↗" data-en="Request Engineering Interlock Design ↗">اطلب دراسة الربط الهندسي للمشروع ↗</button>
+              <div class="int-pager" id="int-pager" aria-hidden="true">
+                <i class="active"></i><i></i><i></i><i></i>
+              </div>
+            </div>
+
+            <!-- Dynamic Integration Screen Slot: fire-int-01 .. fire-int-04 (1420 × 1000 px) -->
+            <div class="int-screen-slot" id="int-screen-slot" data-slot-id="fire-int-01" tabindex="0">
+              <span class="slot-upload-cue" data-editor-ui id="int-upload-cue">+ رفع صورة الوحدة</span>
+              <img class="slot-custom-img" id="custom-int-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="المراقبة والربط الهندسي" />
+              <div class="int-wireframe" id="int-wireframe-holder"></div>
+              <div class="slot-toolbar" data-editor-ui>
+                <button type="button" class="slot-btn" data-action="upload" data-ar="تغيير" data-en="Replace">تغيير</button>
+                <button type="button" class="slot-btn" data-action="fit" data-ar="احتواء / ملء" data-en="Fit">احتواء / ملء</button>
+                <button type="button" class="slot-btn" data-action="reset" data-ar="حذف" data-en="Remove">حذف</button>
+              </div>
+              <span class="slot-size-pill" data-editor-ui>1420 × 1000 px</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. SECTION 04: أنظمة الإخلاء والملحقات (#evacuation — 4 SLOTS · 800×600 px) -->
+    <section class="section evacuation-section" id="evacuation">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="index" data-ar="04 / أنظمة الإخلاء والملحقات" data-en="04 / EVACUATION & ACCESSORIES">04 / أنظمة الإخلاء والملحقات</div>
+          <h2 data-ar="منظومات الإخلاء الصوتي ووحدات الربط والتغذية." data-en="Voice evacuation, interface modules, and power backups.">منظومات الإخلاء الصوتي ووحدات الربط والتغذية.</h2>
+          <p data-ar="التجهيزات المكملة لتوجيه الإخلاء الآمن واستمرارية عمل حلقات الإنذار في كافة الظروف." data-en="Essential life-safety subsystems ensuring clear occupant guidance and uninterrupted signaling continuity.">التجهيزات المكملة لتوجيه الإخلاء الآمن واستمرارية عمل حلقات الإنذار في كافة الظروف.</p>
+        </div>
+
+        <div class="evac-grid reveal" id="evacuation-grid"></div>
+      </div>
+    </section>
+
+    <!-- 10. SECTION 05: المقارنة الفنية (#comparison) -->
+    <section class="section comparison-section" id="comparison">
+      <div class="wrap">
+        <div class="section-head no-sub reveal">
+          <div class="index" data-ar="05 / المقارنة الفنية" data-en="05 / TECHNICAL COMPARISON">05 / المقارنة الفنية</div>
+          <h2 data-ar="مقارنة فئات أنظمة الإنذار من الحريق." data-en="Fire alarm system architecture comparison.">مقارنة فئات أنظمة الإنذار من الحريق.</h2>
+        </div>
+
+        <div class="tableWrap reveal">
+          <table class="spec-table">
+            <thead>
+              <tr>
+                <th data-ar="معيار المقارنة" data-en="Comparison Criteria">معيار المقارنة</th>
+                <th data-ar="النظام التقليدي" data-en="Conventional System">النظام التقليدي</th>
+                <th data-ar="النظام المعنون الذكي" data-en="Intelligent Addressable">النظام المعنون الذكي</th>
+                <th data-ar="النظام اللاسلكي والهجين" data-en="Wireless & Hybrid">النظام اللاسلكي والهجين</th>
+                <th data-ar="منظومة الشبكات والإخلاء الصوتي" data-en="Networked & Voice Evac">منظومة الشبكات والإخلاء الصوتي</th>
+              </tr>
+            </thead>
+            <tbody id="comparison-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. SECTION 06: القطاعات المستفيدة (#sectors) -->
+    <section class="section sectors-section" id="sectors">
+      <div class="wrap">
+        <div class="section-head no-sub reveal">
+          <div class="index" data-ar="06 / القطاعات المستفيدة" data-en="06 / SECTORS SERVED">06 / القطاعات المستفيدة</div>
+          <h2 data-ar="حلول إنذار وسلامة لمختلف القطاعات الحيوية." data-en="Fire detection and life safety across vital sectors.">حلول إنذار وسلامة لمختلف القطاعات الحيوية.</h2>
+        </div>
+
+        <div class="sector-list reveal">
+          <div class="sector-row" tabindex="0" role="button" data-sector-name="الأبراج الإدارية والمراكز التجارية">
+            <span class="sector-num">01</span>
+            <span class="sector-name" data-ar="الأبراج الإدارية والمراكز التجارية" data-en="Commercial Towers & Shopping Centers">الأبراج الإدارية والمراكز التجارية</span>
+            <small class="sector-tag" data-ar="لوحات معنونة متعددة الحلقات وإخلاء صوتي مرحلي وربط المصاعد" data-en="Multi-loop addressable panels, phased voice evac & elevator recall">لوحات معنونة متعددة الحلقات وإخلاء صوتي مرحلي وربط المصاعد</small>
+            <span class="sector-arrow" aria-hidden="true">↗</span>
+          </div>
+          <div class="sector-row" tabindex="0" role="button" data-sector-name="المصانع والمستودعات والمدن اللوجستية">
+            <span class="sector-num">02</span>
+            <span class="sector-name" data-ar="المصانع والمستودعات والمدن اللوجستية" data-en="Industrial Plants, Warehouses & Logistics Hubs">المصانع والمستودعات والمدن اللوجستية</span>
+            <small class="sector-tag" data-ar="كواشف دخان خطية للأسقف العالية وكواشف لهب وغازات صناعية" data-en="High-ceiling beam detectors, flame sensors & suppression interlock">كواشف دخان خطية للأسقف العالية وكواشف لهب وغازات صناعية</small>
+            <span class="sector-arrow" aria-hidden="true">↗</span>
+          </div>
+          <div class="sector-row" tabindex="0" role="button" data-sector-name="المستشفيات والجامعات والمرافق التعليمية">
+            <span class="sector-num">03</span>
+            <span class="sector-name" data-ar="المستشفيات والجامعات والمرافق التعليمية" data-en="Hospitals, Universities & Educational Campuses">المستشفيات والجامعات والمرافق التعليمية</span>
+            <small class="sector-tag" data-ar="شبكات إنذار مترابطة بالألياف وإخلاء موجه يحمي المرضى والطلاب" data-en="Fiber-networked campus FACPs & zoned hospital evacuation">شبكات إنذار مترابطة بالألياف وإخلاء موجه يحمي المرضى والطلاب</small>
+            <span class="sector-arrow" aria-hidden="true">↗</span>
+          </div>
+          <div class="sector-row" tabindex="0" role="button" data-sector-name="الفنادق ومشاريع الضيافة والإسكان">
+            <span class="sector-num">04</span>
+            <span class="sector-name" data-ar="الفنادق ومشاريع الضيافة والإسكان" data-en="Hotels, Hospitality & Residential Developments">الفنادق ومشاريع الضيافة والإسكان</span>
+            <small class="sector-tag" data-ar="كواشف ذكية عالية الدقة تمنع الإنذارات الكاذبة وترتبط بـ BMS" data-en="Multi-sensor room detectors with false-alarm immunity & BMS sync">كواشف ذكية عالية الدقة تمنع الإنذارات الكاذبة وترتبط بـ BMS</small>
+            <span class="sector-arrow" aria-hidden="true">↗</span>
+          </div>
+          <div class="sector-row" tabindex="0" role="button" data-sector-name="مراكز البيانات ومحطات الطاقة">
+            <span class="sector-num">05</span>
+            <span class="sector-name" data-ar="مراكز البيانات ومحطات الطاقة" data-en="Data Centers & Power Substations">مراكز البيانات ومحطات الطاقة</span>
+            <small class="sector-tag" data-ar="استشعار فائق الحساسية وتكامل مباشر مع أنظمة الإطفاء بالغاز FM-200" data-en="High-sensitivity early detection interlocked with FM-200">استشعار فائق الحساسية وتكامل مباشر مع أنظمة الإطفاء بالغاز FM-200</small>
+            <span class="sector-arrow" aria-hidden="true">↗</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. RED CONTACT CTA BAND (#contact) -->
+    <section class="contact" id="contact">
+      <div class="wrap contact-inner reveal">
+        <div class="contact-copy">
+          <div class="eyebrow" data-ar="الأمن والسلامة · التوريد والتركيب والاعتماد" data-en="SECURITY & SAFETY · TURNKEY LIFE SAFETY">الأمن والسلامة · التوريد والتركيب والاعتماد</div>
+          <h2 data-ar="اعتمد منظومة الإنذار وحماية الأرواح لمشروعك." data-en="Deploy certified fire alarm and life safety for your facility.">اعتمد منظومة الإنذار وحماية الأرواح لمشروعك.</h2>
+          <p data-ar="يقدم مهندسو مجموعة عبدالرحمن الشريف التجارية دراسة المخططات، توريد اللوحات والكواشف المعتمدة، التركيب والبرمجة، والربط الكامل مع أنظمة المبنى." data-en="Abdulrahman Al-Sharif Group engineers deliver drawing review, certified hardware supply, loop programming, building interlocks, and maintenance.">يقدم مهندسو مجموعة عبدالرحمن الشريف التجارية دراسة المخططات، توريد اللوحات والكواشف المعتمدة، التركيب والبرمجة، والربط الكامل مع أنظمة المبنى.</p>
+        </div>
+        <button type="button" class="button-light" id="cta-survey-btn" data-ar="اطلب معاينة هندسية وعرض سعر ↗" data-en="Request Engineering Survey & Quote ↗">اطلب معاينة هندسية وعرض سعر ↗</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- 13. DARK CORPORATE FOOTER -->
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-main">
+        <div>
+          <!-- Slot 18: Official White AAG Vector Logo (logo-footer · 480 × 100 px) -->
+          <div class="footer-logo-slot" data-slot-id="logo-footer" tabindex="0">
+            <img class="brand-svg default-brand-svg" src="assets/images/brand/aag-logo-white.svg" alt="مجموعة عبدالرحمن الشريف التجارية" />
+            <img class="slot-custom-img" id="custom-logo-footer" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Footer Logo" />
+            <button type="button" class="logo-reset-x" data-editor-ui data-action="reset" title="استعادة الشعار">×</button>
+            <span class="slot-size-pill" data-editor-ui>480×100 px</span>
+          </div>
+          <p class="footer-about" data-ar="مجموعة عبدالرحمن الشريف التجارية — حلول الأمن والسلامة، أنظمة الإنذار من الحريق، والأنظمة الهندسية المتكاملة." data-en="Abdulrahman Al-Sharif Group — fire alarm & life safety, security systems, and integrated engineering solutions.">مجموعة عبدالرحمن الشريف التجارية — حلول الأمن والسلامة، أنظمة الإنذار من الحريق، والأنظمة الهندسية المتكاملة.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-ar="أقسام المنظومة" data-en="SYSTEM SECTIONS">أقسام المنظومة</h4>
+          <ul>
+            <li><a href="#architecture" data-ar="معمارية المنظومة" data-en="System Architecture">معمارية المنظومة</a></li>
+            <li><a href="#devices" data-ar="لوحات وكواشف الإنذار" data-en="Panels & Detectors">لوحات وكواشف الإنذار</a></li>
+            <li><a href="#integration" data-ar="المراقبة والربط الهندسي" data-en="Monitoring & Integration">المراقبة والربط الهندسي</a></li>
+            <li><a href="#evacuation" data-ar="أنظمة الإخلاء والملحقات" data-en="Evacuation & Accessories">أنظمة الإخلاء والملحقات</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-ar="تجهيزات السلامة" data-en="LIFE SAFETY LINEUP">تجهيزات السلامة</h4>
+          <ul>
+            <li><a href="#devices" data-ar="اللوحات المعنونة والتقليدية" data-en="Addressable & Conventional FACPs">اللوحات المعنونة والتقليدية</a></li>
+            <li><a href="#devices" data-ar="كواشف الدخان والحرارة والخطية" data-en="Multi-Sensor & Beam Detectors">كواشف الدخان والحرارة والخطية</a></li>
+            <li><a href="#evacuation" data-ar="أنظمة الإخلاء الصوتي الطارئ" data-en="Voice Evacuation & Fire Phones">أنظمة الإخلاء الصوتي الطارئ</a></li>
+            <li><a href="#evacuation" data-ar="وحدات الربط والكوابل المقاومة" data-en="I/O Modules & Fire-Rated Cables">وحدات الربط والكوابل المقاومة</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-ar="المشاريع والدعم" data-en="PROJECTS & SUPPORT">المشاريع والدعم</h4>
+          <ul>
+            <li><button type="button" class="footer-link-btn" id="footer-survey-btn" data-ar="طلب معاينة وتسعير مشروع" data-en="Request Project Survey & Quote">طلب معاينة وتسعير مشروع</button></li>
+            <li><a href="#comparison" data-ar="جدول المقارنة الفنية" data-en="Technical Comparison">جدول المقارنة الفنية</a></li>
+            <li><a href="#top" data-ar="العودة لأعلى الصفحة" data-en="Back to Top">العودة لأعلى الصفحة</a></li>
+            <li><a href="cctv.html" data-ar="أنظمة المراقبة بالكاميرات" data-en="CCTV Systems">أنظمة المراقبة بالكاميرات</a></li>
+            <li><a href="index.html" data-ar="موقع المجموعة" data-en="Group Website">موقع المجموعة</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-meta">
+        <span>© 2026 ABDULRAHMAN AL-SHARIF GROUP (AAG) · FIRE ALARM &amp; LIFE SAFETY</span>
+        <span>AAG DESIGN SYSTEM V1.1.3</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- 14. BOTTOM IMAGE PLACEMENT STUDIO BAR & ALL-SLOTS DRAWER -->
+  <aside class="studio-bar" id="studio-bar" data-editor-ui aria-label="شريط وضع الصور">
+    <div class="wrap studio-inner">
+      <div class="studio-status">
+        <div class="studio-mode-switch">
+          <button type="button" class="mode-btn active" id="btn-mode-edit" data-ar="✎ وضع وضع الصور" data-en="✎ Image Placement Mode">✎ وضع وضع الصور</button>
+          <button type="button" class="mode-btn" id="btn-mode-preview" data-ar="👁 معاينة الموقع النهائي" data-en="👁 Preview Final Site">👁 معاينة الموقع النهائي</button>
+        </div>
+        <span class="studio-hint" data-ar="اضغط على أي إطار صورة أو اسحب الصورة إليه مباشرة — الحفظ تلقائي" data-en="Click or drag an image onto any highlighted frame — auto-saved">اضغط على أي إطار صورة أو اسحب الصورة إليه مباشرة — الحفظ تلقائي</span>
+      </div>
+      <div class="studio-actions">
+        <button type="button" class="studio-btn" id="btn-open-drawer">
+          <span data-ar="أماكن الصور" data-en="Image Slots">أماكن الصور</span>
+          <span class="studio-count-pill" id="studio-progress-pill">0 / 18</span>
+        </button>
+        <button type="button" class="studio-btn primary" id="btn-export-html" data-ar="⬆ نشر الصور على الموقع" data-en="⬆ Publish Images">⬆ نشر الصور على الموقع</button>
+        <button type="button" class="studio-btn" id="btn-reset-all" data-ar="إعادة ضبط" data-en="Reset All">إعادة ضبط</button>
+      </div>
+    </div>
+  </aside>
+
+  <div class="drawer-backdrop" id="drawer-backdrop" data-editor-ui></div>
+  <aside class="aag-drawer" id="aag-drawer" data-editor-ui aria-labelledby="drawer-title">
+    <div class="drawer-head">
+      <h3 id="drawer-title" data-ar="أماكن صور أنظمة الإنذار (18 موضعاً)" data-en="Fire Alarm Image Slots (18 Slots)">أماكن صور أنظمة الإنذار (18 موضعاً)</h3>
+      <button type="button" class="drawer-close" id="btn-close-drawer" aria-label="إغلاق">✕</button>
+    </div>
+    <div class="drawer-body" id="drawer-slots-container"></div>
+  </aside>
+
+  <!-- Hardware Technical Specs Modal -->
+  <dialog class="aag-modal" id="hw-spec-dialog" aria-labelledby="hw-modal-title">
+    <div class="modal-head">
+      <h3 id="hw-modal-title">المواصفات الفنية</h3>
+      <button type="button" class="modal-close" id="close-hw-dialog" aria-label="إغلاق">✕</button>
+    </div>
+    <div class="modal-body">
+      <div class="spec-modal-top">
+        <div class="spec-modal-preview" id="hw-modal-preview"></div>
+        <div>
+          <span class="device-cat-pill" id="hw-modal-cat"></span>
+          <h4 id="hw-modal-name" style="margin:10px 0 6px;font-size:18px;color:var(--ink);"></h4>
+          <p id="hw-modal-desc" style="margin:0;font-size:13.5px;color:var(--gray700);line-height:1.65;"></p>
+        </div>
+      </div>
+      <div class="spec-detail-grid" id="hw-modal-grid"></div>
+      <div class="modal-actions">
+        <button type="button" class="button-ghost" id="cancel-hw-btn" data-ar="إغلاق" data-en="Close">إغلاق</button>
+        <button type="button" class="button-red" id="hw-modal-survey-btn" data-ar="أضف واطلب دراسة للمشروع ↗" data-en="Add & Request Engineering Survey ↗">أضف واطلب دراسة للمشروع ↗</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Engineering Site Survey & Quote Modal -->
+  <dialog class="aag-modal" id="survey-dialog" aria-labelledby="survey-dialog-title">
+    <div class="modal-head">
+      <h3 id="survey-dialog-title" data-ar="طلب معاينة هندسية وعرض سعر — أنظمة الإنذار من الحريق" data-en="Engineering Survey & Quote — Fire Alarm Systems">طلب معاينة هندسية وعرض سعر — أنظمة الإنذار من الحريق</h3>
+      <button type="button" class="modal-close" id="close-survey-dialog" aria-label="إغلاق">✕</button>
+    </div>
+    <form class="modal-body" id="survey-form">
+      <div class="form-grid">
+        <div class="field">
+          <label for="s-name" data-ar="الاسم الكامل *" data-en="Full Name *">الاسم الكامل *</label>
+          <input type="text" id="s-name" required />
+        </div>
+        <div class="field">
+          <label for="s-org" data-ar="الجهة / الشركة *" data-en="Organization / Company *">الجهة / الشركة *</label>
+          <input type="text" id="s-org" required />
+        </div>
+      </div>
+      <div class="form-grid">
+        <div class="field">
+          <label for="s-contact" data-ar="البريد الإلكتروني أو الجوال *" data-en="Work Email or Mobile *">البريد الإلكتروني أو الجوال *</label>
+          <input type="text" id="s-contact" required dir="ltr" />
+        </div>
+        <div class="field">
+          <label for="s-facility" data-ar="قطاع أو نوع المنشأة *" data-en="Facility Sector / Type *">قطاع أو نوع المنشأة *</label>
+          <input type="text" id="s-facility" required />
+        </div>
+      </div>
+      <div class="form-grid">
+        <div class="field">
+          <label for="s-sys-type" data-ar="فئة النظام المطلوبة *" data-en="Required System Class *">فئة النظام المطلوبة *</label>
+          <select id="s-sys-type" required>
+            <option value="addressable" data-ar="نظام معنون ذكي" data-en="Intelligent Addressable System">نظام معنون ذكي</option>
+            <option value="network-evac" data-ar="شبكة لوحات مترابطة + إخلاء صوتي" data-en="Networked FACPs + Voice Evacuation">شبكة لوحات مترابطة + إخلاء صوتي</option>
+            <option value="conventional" data-ar="نظام تقليدي للمساحات الصغيرة والمتوسطة" data-en="Conventional System">نظام تقليدي للمساحات الصغيرة والمتوسطة</option>
+            <option value="upgrade-maint" data-ar="تحديث منظومة قائمة أو عقد صيانة" data-en="System Upgrade or AMC Maintenance">تحديث منظومة قائمة أو عقد صيانة</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="s-scale" data-ar="حجم المشروع التقديري *" data-en="Estimated Project Scale *">حجم المشروع التقديري *</label>
+          <select id="s-scale" required>
+            <option value="1-loop" data-ar="مبنى مفرد (1 – 2 حلقة إنذار)" data-en="Single Building (1 – 2 Loops)">مبنى مفرد (1 – 2 حلقة إنذار)</option>
+            <option value="multi-loop" data-ar="برج أو منشأة متوسطة (3 – 8 حلقات)" data-en="Mid/High-Rise Facility (3 – 8 Loops)">برج أو منشأة متوسطة (3 – 8 حلقات)</option>
+            <option value="campus" data-ar="مجمع متعدد المباني / مستودعات كبرى" data-en="Multi-Building Campus / Mega Warehouse">مجمع متعدد المباني / مستودعات كبرى</option>
+          </select>
+        </div>
+      </div>
+      <div class="field">
+        <label for="s-items" data-ar="اللوحات والتجهيزات المحددة لدراسة المشروع" data-en="Selected Panels & Devices">اللوحات والتجهيزات المحددة لدراسة المشروع</label>
+        <input type="text" id="s-items" />
+      </div>
+      <div class="field">
+        <label for="s-notes" data-ar="تفاصيل الموقع أو متطلبات الربط (BMS / الإطفاء)" data-en="Site Details or Interlocks (BMS / Suppression)">تفاصيل الموقع أو متطلبات الربط (BMS / الإطفاء)</label>
+        <textarea id="s-notes"></textarea>
+      </div>
+      <div class="modal-actions">
+        <button type="button" class="button-ghost" id="cancel-survey-btn" data-ar="إلغاء" data-en="Cancel">إلغاء</button>
+        <button type="submit" class="button-red" data-ar="إرسال طلب المعاينة ↗" data-en="Submit Survey Request ↗">إرسال طلب المعاينة ↗</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Reset Confirmation Modal -->
+  <dialog class="aag-modal" id="reset-dialog" data-editor-ui aria-labelledby="reset-dialog-title">
+    <div class="modal-head">
+      <h3 id="reset-dialog-title" data-ar="إعادة ضبط جميع الصور المرفوعة؟" data-en="Reset all uploaded images?">إعادة ضبط جميع الصور المرفوعة؟</h3>
+      <button type="button" class="modal-close" id="close-reset-dialog" aria-label="إغلاق">✕</button>
+    </div>
+    <div class="modal-body">
+      <p style="margin:0;font-size:14.5px;color:var(--gray700);" data-ar="سيتم مسح الصور المرفوعة واستعادة المخططات الهندسية الافتراضية لصفحة أنظمة الإنذار من الحريق." data-en="All uploaded images will be cleared and default schematics restored.">سيتم مسح الصور المرفوعة واستعادة المخططات الهندسية الافتراضية لصفحة أنظمة الإنذار من الحريق.</p>
+      <div class="modal-actions">
+        <button type="button" class="button-ghost" id="cancel-reset-btn" data-ar="إلغاء" data-en="Cancel">إلغاء</button>
+        <button type="button" class="button-red" id="confirm-reset-btn" data-ar="نعم، إعادة الضبط" data-en="Yes, Reset All">نعم، إعادة الضبط</button>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="aag-toast" id="aag-toast" role="status" aria-live="polite">
+    <strong id="toast-title">تم الحفظ</strong>
+    <span id="toast-body">تم حفظ التعديلات تلقائياً.</span>
+  </div>
+
+
+  <!-- 15. MODULAR APPLICATION JAVASCRIPT -->
+  <script src="assets/content.js"></script>
+  <script src="assets/js/site.js"></script>
+  <script src="assets/js/fire-alarm.js"></script>
+</body>
+</html>

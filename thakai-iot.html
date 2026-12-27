@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="js-reveal"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AAG | ذكائي IoT — مجموعة عبدالرحمن الشريف التجارية</title>
+  <meta name="description" content="منصة ذكائي IoT من مجموعة عبدالرحمن الشريف التجارية — حلول إنترنت الأشياء، ربط الأصول، إدارة الطاقة والمباني، وسلاسل التبريد.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+
+  <link rel="icon" href="assets/images/brand/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="assets/css/thakai-iot.css" />
+  <link rel="stylesheet" href="assets/css/site.css" />
+</head>
+<body class="preview-mode clean-exported" id="top">
+  <input type="file" id="universal-file-input" accept="image/*,.svg" hidden data-editor-ui />
+
+  <!-- 1. UTILITY BAR -->
+  <div class="utility">
+    <div class="wrap utility-inner">
+      <span class="utility-org" data-ar="مجموعة عبدالرحمن الشريف التجارية" data-en="Abdulrahman Al-Sharif Group">مجموعة عبدالرحمن الشريف التجارية</span>
+      <span class="utility-tags" data-ar="تجارية · هندسية · تقنية" data-en="CORPORATE · ENGINEERING · TECHNOLOGY">تجارية · هندسية · تقنية</span>
+    </div>
+  </div>
+
+  <!-- 2. STICKY HEADER -->
+  <header class="header">
+    <nav class="wrap nav" aria-label="التنقل الرئيسي">
+      <!-- Slot 1: logo-header (480 × 100 px) -->
+      <div class="brand-slot" data-slot-id="logo-header" tabindex="0">
+        <a href="index.html" class="brand-link" aria-label="مجموعة عبدالرحمن الشريف التجارية">
+          <img class="brand-svg default-brand-svg" src="assets/images/brand/aag-logo.svg" alt="مجموعة عبدالرحمن الشريف التجارية" />
+        </a>
+        <img class="slot-custom-img" id="custom-logo-header" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Header Logo">
+        <button type="button" class="logo-reset-x" data-editor-ui data-action="reset" title="استعادة الشعار">×</button>
+        <span class="slot-size-pill" data-editor-ui>480×100 px</span>
+
+      </div>
+
+      <ul class="navlinks" id="primary-nav">
+        <li><a href="index.html" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
+        <li><a href="#pillars" data-ar="منظومة ذكائي" data-en="Architecture">منظومة ذكائي</a></li>
+        <li><a href="#solutions" data-ar="الحلول الذكية" data-en="Solutions">الحلول الذكية</a></li>
+        <li><a href="#platform" data-ar="منصة التحكم" data-en="Command Platform">منصة التحكم</a></li>
+        <li><a href="#hardware" data-ar="الأجهزة والمستشعرات" data-en="Hardware">الأجهزة والمستشعرات</a></li>
+        <li><a href="#specs" data-ar="المواصفات" data-en="Specifications">المواصفات</a></li>
+      </ul>
+
+      <div class="navtools">
+        <button type="button" class="language" id="language-toggle" aria-label="Switch language">EN</button>
+        <button type="button" class="nav-cta" id="header-demo-btn" data-ar="اطلب عرضاً توضيحياً" data-en="Request Demo">اطلب عرضاً توضيحياً</button>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-label="القائمة">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- 3. BREADCRUMB BAR -->
+  <div class="breadcrumb-bar">
+    <div class="wrap breadcrumb-inner">
+      <nav class="crumbs" aria-label="مسار الصفحة">
+        <a href="index.html" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+        <span>›</span>
+        <a href="index.html#solutions" data-ar="المنتجات" data-en="Products">المنتجات</a>
+        <span>›</span>
+        <strong data-ar="ذكائي IoT — إنترنت الأشياء" data-en="Thakai IoT">ذكائي IoT — إنترنت الأشياء</strong>
+      </nav>
+      <span class="status-pill">
+        <i></i>
+        <span data-ar="منظومة إنترنت الأشياء والتشغيل الذكي" data-en="Enterprise IoT &amp; Smart Operations">منظومة إنترنت الأشياء والتشغيل الذكي</span>
+      </span>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- 4. HERO SECTION -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-content reveal">
+          <div class="eyebrow" data-ar="ذكائي · منظومة إنترنت الأشياء للمؤسسات" data-en="Thakai · Enterprise IoT Ecosystem">ذكائي · منظومة إنترنت الأشياء للمؤسسات</div>
+
+          <h1 data-editable-key="hero-title" data-html-ar="منصة &lt;span&gt;ذكائي&lt;/span&gt; لربط الأصول والتشغيل الذكي." data-html-en="&lt;span&gt;Thakai&lt;/span&gt; IoT Platform for Connected Assets &amp; Smart Operations." spellcheck="false">منصة <span>ذكائي</span> لربط الأصول والتشغيل الذكي.</h1>
+
+          <p class="hero-copy" data-editable-key="hero-copy" data-ar="منظومة متكاملة تربط المستشعرات الميدانية وبوابات الاتصال بلوحات تحليل لحظية، لتحويل بيانات المباني والطاقة والأساطيل وسلاسل التبريد إلى قرارات تشغيلية دقيقة على مدار الساعة." data-en="An integrated ecosystem connecting field sensors and multi-network gateways to live analytical dashboards—turning building, energy, fleet, and cold-chain telemetry into precise 24/7 operational decisions." spellcheck="false">منظومة متكاملة تربط المستشعرات الميدانية وبوابات الاتصال بلوحات تحليل لحظية، لتحويل بيانات المباني والطاقة والأساطيل وسلاسل التبريد إلى قرارات تشغيلية دقيقة على مدار الساعة.</p>
+
+          <div class="hero-actions">
+            <a href="#solutions" class="button-red" data-ar="استكشف حلول ذكائي" data-en="Explore Thakai Solutions">استكشف حلول ذكائي</a>
+            <a href="#hardware" class="text-link">
+              <span data-ar="استعرض البوابات والمستشعرات" data-en="View Gateways &amp; Sensors">استعرض البوابات والمستشعرات</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+
+          <div class="hero-meta">
+            <div>
+              <b>01</b>
+              <span data-ar="استشعار وقياس لحظي للأصول" data-en="Real-time asset telemetry">استشعار وقياس لحظي للأصول</span>
+            </div>
+            <div>
+              <b>02</b>
+              <span data-ar="تنبيهات استباقية وصيانة تنبؤية" data-en="Proactive alerts &amp; predictive maintenance">تنبيهات استباقية وصيانة تنبؤية</span>
+            </div>
+            <div>
+              <b>03</b>
+              <span data-ar="استضافة سحابية أو محلية داخل المنشأة" data-en="Cloud or on-premise enterprise hosting">استضافة سحابية أو محلية داخل المنشأة</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slot 2: hero-thakai (1280 × 1120 px · 8:7) -->
+        <div class="hero-visual reveal" data-slot-id="hero-thakai" tabindex="0">
+              <span class="slot-upload-cue" data-editor-ui data-ar="+ رفع صورة" data-en="+ Upload Image">+ رفع صورة</span>
+              <div class="slot-toolbar" data-editor-ui>
+                <button type="button" class="slot-btn" data-action="upload" data-ar="تغيير" data-en="Replace">تغيير</button>
+                <button type="button" class="slot-btn" data-action="fit" data-ar="احتواء / ملء" data-en="Fit">احتواء / ملء</button>
+                <button type="button" class="slot-btn" data-action="reset" data-ar="حذف" data-en="Remove">حذف</button>
+              </div>
+              <span class="slot-size-pill" data-editor-ui>1280 × 1120 px</span>
+          <span class="fig-counter" data-ar="منظومة ذكائي / 01" data-en="THAKAI IOT CORE / 01">منظومة ذكائي / 01</span>
+
+          <img class="slot-custom-img" id="custom-hero-thakai" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="منصة ذكائي IoT">
+
+          <!-- Isometric Engineering Schematic: Thakai Core + 4 Satellite Telemetry Nodes -->
+          <svg class="diagram" viewBox="0 0 640 560" role="img" aria-label="مخطط منظومة ذكائي لإنترنت الأشياء">
+            <defs>
+              <pattern id="iot-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+                <path d="M24 0H0V24" fill="none" stroke="#B9BEBE" stroke-width=".6" opacity=".55"></path>
+              </pattern>
+            </defs>
+            <rect x="52" y="42" width="536" height="476" fill="url(#iot-grid)"></rect>
+
+            <!-- Isometric Base Platform -->
+            <polygon points="320,170 495,270 320,370 145,270" fill="#E4E7E7" stroke="#6B7272" stroke-width="1.3"></polygon>
+            <polygon points="320,198 446,270 320,342 194,270" fill="#1E2323"></polygon>
+
+            <!-- Central Red Thakai Core Cube -->
+            <polygon points="320,180 384,217 320,254 256,217" fill="#E30000"></polygon>
+            <polygon points="256,217 320,254 320,318 256,281" fill="#B00000"></polygon>
+            <polygon points="384,217 320,254 320,318 384,281" fill="#8F0F0F"></polygon>
+            <polyline points="256,217 320,180 384,217 384,281 320,318 256,281 256,217" fill="none" stroke="#FFFFFF" stroke-width="1"></polyline>
+            <circle cx="320" cy="217" r="5" fill="#FFFFFF"></circle>
+
+            <!-- CAD Data Pathways to 4 Satellite Modules -->
+            <g stroke="#E30000" stroke-width="1.6" stroke-dasharray="5 4" fill="none">
+              <path d="M256 217 L136 145"></path>
+              <path d="M384 217 L504 145"></path>
+              <path d="M256 281 L136 392"></path>
+              <path d="M384 281 L504 392"></path>
+            </g>
+
+            <!-- 4 Satellite Telemetry Nodes -->
+            <g fill="#FFFFFF" stroke="#1E2323" stroke-width="1.5">
+              <rect x="64" y="108" width="128" height="58"></rect>
+              <rect x="448" y="108" width="128" height="58"></rect>
+              <rect x="64" y="372" width="128" height="58"></rect>
+              <rect x="448" y="372" width="128" height="58"></rect>
+            </g>
+            <g fill="#E30000">
+              <rect x="64" y="108" width="5" height="58"></rect>
+              <rect x="448" y="108" width="5" height="58"></rect>
+              <rect x="64" y="372" width="5" height="58"></rect>
+              <rect x="448" y="372" width="5" height="58"></rect>
+            </g>
+            <g font-family="IBM Plex Sans, monospace" font-size="10.5" font-weight="700" fill="#1E2323" text-anchor="middle">
+              <text x="130" y="135">ENERGY &amp; BMS</text>
+              <text x="130" y="151" font-size="9" fill="#6B7272">MODBUS · LORA</text>
+              <text x="514" y="135">FLEET &amp; ASSETS</text>
+              <text x="514" y="151" font-size="9" fill="#6B7272">GPS · BLE · 5G</text>
+              <text x="130" y="399">ENV &amp; SAFETY</text>
+              <text x="130" y="415" font-size="9" fill="#6B7272">IP67 SENSORS</text>
+              <text x="514" y="399">CLOUD &amp; EDGE</text>
+              <text x="514" y="415" font-size="9" fill="#6B7272">MQTT · REST API</text>
+            </g>
+          </svg>
+
+          <div class="figure-note">
+            <b data-ar="نواة الربط والتحليل اللحظي — ذكائي" data-en="Thakai Telemetry &amp; Analytics Core">نواة الربط والتحليل اللحظي — ذكائي</b>
+            <span>1280 × 1120 px (8:7)</span>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. CAPABILITIES MARQUEE -->
+    <div class="scrollline" aria-label="قدرات منظومة ذكائي">
+      <div class="marquee-track" id="marquee-track"><div class="marquee-group"><span>استشعار عن بُعد ومراقبة حية</span><i></i><span>إدارة الطاقة والمباني الذكية</span><i></i><span>تتبع الأصول وسلاسل التبريد</span><i></i><span>شبكات LoRaWAN و NB-IoT و 4G/5G</span><i></i><span>تنبيهات فورية وصيانة تنبؤية</span><i></i><span>تكامل مرن عبر MQTT و REST API</span><i></i></div><div class="marquee-group"><span>استشعار عن بُعد ومراقبة حية</span><i></i><span>إدارة الطاقة والمباني الذكية</span><i></i><span>تتبع الأصول وسلاسل التبريد</span><i></i><span>شبكات LoRaWAN و NB-IoT و 4G/5G</span><i></i><span>تنبيهات فورية وصيانة تنبؤية</span><i></i><span>تكامل مرن عبر MQTT و REST API</span><i></i></div></div>
+    </div>
+
+    <!-- 6. SECTION 01: منظومة ذكائي (#pillars) -->
+    <section class="section pillars-section" id="pillars">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="index" data-ar="01 / منظومة ذكائي" data-en="01 / THAKAI ARCHITECTURE">01 / منظومة ذكائي</div>
+          <h2 data-ar="أربع طبقات مترابطة من الميدان إلى القرار." data-en="Four connected layers from field edge to decision.">أربع طبقات مترابطة من الميدان إلى القرار.</h2>
+          <p data-ar="بنية هندسية متكاملة تجمع بيانات المستشعرات الطرفية وتنقلها بأمان لمعالجتها وعرضها لحظياً." data-en="An end-to-end architecture collecting edge telemetry securely for real-time processing and executive action.">بنية هندسية متكاملة تجمع بيانات المستشعرات الطرفية وتنقلها بأمان لمعالجتها وعرضها لحظياً.</p>
+        </div>
+
+        <!-- Slot 3: arch-overview (1920 × 900 px · 21:10) -->
+        <div class="arch-banner-frame reveal" data-slot-id="arch-overview" tabindex="0">
+              <span class="slot-upload-cue" data-editor-ui data-ar="+ رفع صورة" data-en="+ Upload Image">+ رفع صورة</span>
+              <div class="slot-toolbar" data-editor-ui>
+                <button type="button" class="slot-btn" data-action="upload" data-ar="تغيير" data-en="Replace">تغيير</button>
+                <button type="button" class="slot-btn" data-action="fit" data-ar="احتواء / ملء" data-en="Fit">احتواء / ملء</button>
+                <button type="button" class="slot-btn" data-action="reset" data-ar="حذف" data-en="Remove">حذف</button>
+              </div>
+              <span class="slot-size-pill" data-editor-ui>1920 × 900 px</span>
+          
+          <img class="slot-custom-img" id="custom-arch-overview" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="معمارية منظومة ذكائي">
+
+          <div class="arch-default-svg">
+            <svg viewBox="0 0 960 420" fill="none">
+              <rect x="20" y="20" width="920" height="380" stroke="#B9BEBE"></rect>
+              <!-- 4 Horizontal Architectural Stage Blocks -->
+              <g fill="#FFFFFF" stroke="#1E2323" stroke-width="1.6">
+                <rect x="56" y="106" width="184" height="208"></rect>
+                <rect x="280" y="106" width="184" height="208"></rect>
+                <rect x="504" y="106" width="184" height="208" fill="#1E2323"></rect>
+                <rect x="728" y="106" width="176" height="208"></rect>
+              </g>
+              <rect x="56" y="106" width="184" height="6" fill="#E30000"></rect>
+              <rect x="280" y="106" width="184" height="6" fill="#E30000"></rect>
+              <rect x="504" y="106" width="184" height="6" fill="#E30000"></rect>
+              <rect x="728" y="106" width="176" height="6" fill="#E30000"></rect>
+
+              <!-- Connecting Data Arrows -->
+              <g stroke="#E30000" stroke-width="2">
+                <line x1="240" y1="210" x2="280" y2="210"></line>
+                <line x1="464" y1="210" x2="504" y2="210"></line>
+                <line x1="688" y1="210" x2="728" y2="210"></line>
+              </g>
+              <g fill="#E30000">
+                <circle cx="260" cy="210" r="4"></circle>
+                <circle cx="484" cy="210" r="4"></circle>
+                <circle cx="708" cy="210" r="4"></circle>
+              </g>
+
+              <!-- Stage Labels & Icons -->
+              <g font-family="IBM Plex Sans, monospace" font-weight="700" text-anchor="middle">
+                <text x="148" y="146" font-size="11" fill="#B00000">01 · EDGE SENSORS</text>
+                <circle cx="148" cy="205" r="28" stroke="#3C4444" stroke-width="1.5"></circle>
+                <circle cx="148" cy="205" r="7" fill="#E30000"></circle>
+                <text x="148" y="274" font-size="10" fill="#6B7272">TEMP · POWER · GPS</text>
+
+                <text x="372" y="146" font-size="11" fill="#B00000">02 · IOT GATEWAYS</text>
+                <rect x="338" y="183" width="68" height="44" stroke="#3C4444" stroke-width="1.5"></rect>
+                <line x1="354" y1="168" x2="354" y2="183" stroke="#1E2323" stroke-width="2"></line>
+                <line x1="390" y1="168" x2="390" y2="183" stroke="#E30000" stroke-width="2"></line>
+                <text x="372" y="274" font-size="10" fill="#6B7272">LORAWAN · NB-IOT · 5G</text>
+
+                <text x="596" y="146" font-size="11" fill="#FDECEC">03 · THAKAI ENGINE</text>
+                <polygon points="596,175 628,193 628,225 596,243 564,225 564,193" stroke="#E30000" stroke-width="1.8"></polygon>
+                <circle cx="596" cy="209" r="6" fill="#FFFFFF"></circle>
+                <text x="596" y="274" font-size="10" fill="#B9BEBE">RULES · AI ALERTS</text>
+
+                <text x="816" y="146" font-size="11" fill="#B00000">04 · DASHBOARDS &amp; API</text>
+                <rect x="774" y="180" width="84" height="52" stroke="#3C4444" stroke-width="1.5"></rect>
+                <path d="M784 218 L802 198 L818 210 L846 188" stroke="#E30000" stroke-width="2"></path>
+                <text x="816" y="274" font-size="10" fill="#6B7272">BMS · ERP · COMMAND</text>
+              </g>
+            </svg>
+          </div>
+
+        </div>
+
+        <div class="about-drawing reveal">
+          <div class="drawing-step">
+            <span>01</span>
+            <b data-ar="طبقة الاستشعار الطرفي" data-en="Edge Sensing Layer">طبقة الاستشعار الطرفي</b>
+            <small data-ar="حساسات صناعية لقياس الحرارة، الرطوبة، الطاقة، الاهتزاز، الحركة، ومستوى الخزانات." data-en="Industrial sensors measuring temperature, humidity, power loads, vibration, motion, and tank levels.">حساسات صناعية لقياس الحرارة، الرطوبة، الطاقة، الاهتزاز، الحركة، ومستوى الخزانات.</small>
+          </div>
+          <div class="drawing-step">
+            <span>02</span>
+            <b data-ar="بوابات الربط والشبكات" data-en="Multi-Network Gateways">بوابات الربط والشبكات</b>
+            <small data-ar="اتصال موثوق ومشفر عبر LoRaWAN و NB-IoT و 4G/5G و Ethernet لمختلف المواقع." data-en="Encrypted connectivity via LoRaWAN, NB-IoT, 4G/5G, and Ethernet across indoor and outdoor sites.">اتصال موثوق ومشفر عبر LoRaWAN و NB-IoT و 4G/5G و Ethernet لمختلف المواقع.</small>
+          </div>
+          <div class="drawing-step">
+            <span>03</span>
+            <b data-ar="محرك القواعد والتحليل" data-en="Rules &amp; Analytics Engine">محرك القواعد والتحليل</b>
+            <small data-ar="معالجة فورية للقراءات، اكتشاف الحالات الحرجة، وأتمتة أوامر التشغيل الاستباقية." data-en="Real-time telemetry processing, anomaly detection, and automated operational workflows.">معالجة فورية للقراءات، اكتشاف الحالات الحرجة، وأتمتة أوامر التشغيل الاستباقية.</small>
+          </div>
+          <div class="drawing-step">
+            <span>04</span>
+            <b data-ar="لوحات القيادة والتكامل" data-en="Dashboards &amp; Enterprise API">لوحات القيادة والتكامل</b>
+            <small data-ar="مؤشرات أداء لحظية وتكامل سلس مع أنظمة BMS و ERP وغرف العمليات المركزية." data-en="Live KPI visualizations and seamless API integration with BMS, ERP, and central command rooms.">مؤشرات أداء لحظية وتكامل سلس مع أنظمة BMS و ERP وغرف العمليات المركزية.</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. SECTION 02: الحلول الذكية (#solutions — 6 SLOTS · 1200×800 px) -->
+    <section class="section solutions-grid-section" id="solutions">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="index" data-ar="02 / الحلول الذكية" data-en="02 / SMART IOT SOLUTIONS">02 / الحلول الذكية</div>
+          <h2 data-ar="حلول تشغيل ذكية مصممة لاحتياج المنشآت." data-en="Smart operational solutions engineered for enterprise facilities.">حلول تشغيل ذكية مصممة لاحتياج المنشآت.</h2>
+          <p data-ar="اختر مجال التشغيل أو ابحث مباشرة لاستعراض حزم الاستشعار والتحكم الجاهزة للنشر." data-en="Filter by operational domain or search directly to explore ready-to-deploy IoT modules.">اختر مجال التشغيل أو ابحث مباشرة لاستعراض حزم الاستشعار والتحكم الجاهزة للنشر.</p>
+        </div>
+
+        <div class="solutions-toolbar reveal">
+          <div class="filter-tabs" role="tablist" aria-label="تصفية الحلول الذكية" id="sol-filter-tablist">
+            <button type="button" class="filter-tab" role="tab" aria-selected="true" tabindex="0" data-filter="all">
+              <span data-ar="الكل" data-en="All">الكل</span>
+              <span class="filter-count">6</span>
+            </button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" tabindex="-1" data-filter="energy">
+              <span data-ar="المباني والطاقة" data-en="Buildings &amp; Energy">المباني والطاقة</span>
+              <span class="filter-count">2</span>
+            </button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" tabindex="-1" data-filter="assets">
+              <span data-ar="الأصول واللوجستيات" data-en="Assets &amp; Logistics">الأصول واللوجستيات</span>
+              <span class="filter-count">2</span>
+            </button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" tabindex="-1" data-filter="safety">
+              <span data-ar="السلامة والبيئة" data-en="Safety &amp; Environment">السلامة والبيئة</span>
+              <span class="filter-count">2</span>
+            </button>
+          </div>
+
+          <div class="search-box">
+            <input type="search" id="sol-search-input" placeholder="ابحث عن حل (طاقة، تبريد، أصول)..." data-placeholder-ar="ابحث عن حل (طاقة، تبريد، أصول)..." data-placeholder-en="Search solution (energy, cold chain, assets)..." aria-label="بحث في الحلول الذكية">
+            <button type="button" class="search-clear" id="sol-search-clear" aria-label="مسح البحث">×</button>
+          </div>
+        </div>
+
+        <div class="solutions-cards reveal" id="solutions-cards-grid"></div>
+      </div>
+    </section>
+
+    <!-- 8. SECTION 03: منصة التحكم اللحظي (#platform — 4 SLOTS · 1420×1000 px) -->
+    <section class="section platform-section" id="platform">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="index" data-ar="03 / منصة التحكم اللحظي" data-en="03 / THAKAI COMMAND PLATFORM">03 / منصة التحكم اللحظي</div>
+          <h2 data-ar="رؤية تشغيلية شاملة عبر لوحة تحكم ذكائي." data-en="Complete operational visibility through the Thakai Dashboard.">رؤية تشغيلية شاملة عبر لوحة تحكم ذكائي.</h2>
+          <p data-ar="واجهة قيادة موحدة تمنح فرق التشغيل والصيانة والإدارة قراءة حية وتنبيهات فورية لكل موقع." data-en="A unified command interface giving operations, maintenance, and executive teams live visibility across all sites.">واجهة قيادة موحدة تمنح فرق التشغيل والصيانة والإدارة قراءة حية وتنبيهات فورية لكل موقع.</p>
+        </div>
+
+        <div class="platform-layout reveal">
+          <div class="platform-tabs" role="tablist" aria-label="وحدات منصة ذكائي" id="platform-tablist">
+            <button type="button" class="product-tab" role="tab" id="ptab-0" aria-selected="true" tabindex="0" data-pindex="0">
+              <span class="pnum">01</span>
+              <span class="plabel" data-ar="الخرائط الحية وتوأمة المواقع" data-en="Live GIS Maps &amp; Site Twins">الخرائط الحية وتوأمة المواقع</span>
+              <span class="pdot"></span>
+            </button>
+            <button type="button" class="product-tab" role="tab" id="ptab-1" aria-selected="false" tabindex="-1" data-pindex="1">
+              <span class="pnum">02</span>
+              <span class="plabel" data-ar="محرك التنبيهات والأتمتة الذكية" data-en="Smart Alerts &amp; Rule Automation">محرك التنبيهات والأتمتة الذكية</span>
+              <span class="pdot"></span>
+            </button>
+            <button type="button" class="product-tab" role="tab" id="ptab-2" aria-selected="false" tabindex="-1" data-pindex="2">
+              <span class="pnum">03</span>
+              <span class="plabel" data-ar="تحليلات الأداء وتقارير الامتثال" data-en="KPI Analytics &amp; Compliance Reports">تحليلات الأداء وتقارير الامتثال</span>
+              <span class="pdot"></span>
+            </button>
+            <button type="button" class="product-tab" role="tab" id="ptab-3" aria-selected="false" tabindex="-1" data-pindex="3">
+              <span class="pnum">04</span>
+              <span class="plabel" data-ar="إدارة الصلاحيات وتعدد المنشآت" data-en="Multi-Site &amp; Role Governance">إدارة الصلاحيات وتعدد المنشآت</span>
+              <span class="pdot"></span>
+            </button>
+          </div>
+
+          <div class="product-detail" role="tabpanel" id="platform-tabpanel" aria-labelledby="ptab-0">
+            <div class="platform-copy">
+              <h3 id="plat-title">الخرائط الحية وتوأمة المواقع</h3>
+              <p id="plat-desc">متابعة كافة الفروع والمباني ونقاط الاستشعار على خرائط تفاعلية ومخططات هندسية مباشرة مع مؤشرات الحالة اللحظية لكل أصل.</p>
+              <button type="button" class="platform-cta-link" id="plat-demo-btn" data-ar="اطلب تجربة حية للمنصة ↗" data-en="Request Live Platform Demo ↗">اطلب تجربة حية للمنصة ↗</button>
+              <div class="platform-pager" id="plat-pager" aria-hidden="true">
+                <i class="active"></i><i></i><i></i><i></i>
+              </div>
+            </div>
+
+            <!-- Dynamic Platform Screen Slot: plat-01 .. plat-04 (1420 × 1000 px) -->
+            <div class="platform-screen-slot" id="platform-screen-slot" data-slot-id="plat-01" tabindex="0">
+              <span class="slot-upload-cue" data-editor-ui id="plat-upload-cue">+ رفع شاشة المنصة</span>
+              <div class="slot-toolbar" data-editor-ui>
+                <button type="button" class="slot-btn" data-action="upload" data-ar="تغيير" data-en="Replace">تغيير</button>
+                <button type="button" class="slot-btn" data-action="fit" data-ar="احتواء / ملء" data-en="Fit">احتواء / ملء</button>
+                <button type="button" class="slot-btn" data-action="reset" data-ar="حذف" data-en="Remove">حذف</button>
+              </div>
+              <span class="slot-size-pill" data-editor-ui>1420 × 1000 px</span>
+              
+              <img class="slot-custom-img" id="custom-plat-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="لوحة تحكم ذكائي">
+              <div class="platform-wireframe" id="plat-wireframe-holder"><svg viewBox="0 0 620 420" fill="none"><rect x="14" y="14" width="160" height="392" fill="#1B2020" stroke="#3C4444"></rect><rect x="26" y="28" width="136" height="30" fill="#E30000"></rect><text x="94" y="47" font-family="IBM Plex Sans, monospace" font-size="10" font-weight="700" fill="#FFF" text-anchor="middle">THAKAI · SITES</text><rect x="26" y="72" width="136" height="26" fill="#272F2F"></rect><rect x="26" y="106" width="136" height="26" fill="#272F2F"></rect><rect x="26" y="140" width="136" height="26" fill="#272F2F"></rect><rect x="188" y="14" width="418" height="392" fill="#181D1D" stroke="#3C4444"></rect><g stroke="#283030"><line x1="188" y1="112" x2="606" y2="112"></line><line x1="188" y1="210" x2="606" y2="210"></line><line x1="188" y1="308" x2="606" y2="308"></line><line x1="326" y1="14" x2="326" y2="406"></line><line x1="466" y1="14" x2="466" y2="406"></line></g><polygon points="245,86 540,72 566,320 232,338" fill="rgba(227,0,0,0.08)" stroke="#E30000" stroke-dasharray="6 4"></polygon><circle cx="310" cy="160" r="8" fill="#1E8A4C"></circle><circle cx="435" cy="145" r="8" fill="#1E8A4C"></circle><circle cx="485" cy="255" r="10" fill="#E30000"></circle></svg></div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. SECTION 04: الأجهزة والمستشعرات (#hardware — 4 SLOTS · 1000×1000 px) -->
+    <section class="section hardware-section" id="hardware">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="index" data-ar="04 / الأجهزة والمستشعرات" data-en="04 / IOT GATEWAYS &amp; SENSORS">04 / الأجهزة والمستشعرات</div>
+          <h2 data-ar="بوابات ربط ومستشعرات بمعايير صناعية." data-en="Industrial-grade connectivity gateways and edge sensors.">بوابات ربط ومستشعرات بمعايير صناعية.</h2>
+          <p data-ar="أضف وحدات الاستشعار والبوابات المطلوبة مباشرة إلى طلب العرض الفني والتسعير." data-en="Bundle gateways and industrial sensors directly into your enterprise quote request.">أضف وحدات الاستشعار والبوابات المطلوبة مباشرة إلى طلب العرض الفني والتسعير.</p>
+        </div>
+
+        <div class="hw-grid reveal" id="hardware-grid"></div>
+      </div>
+    </section>
+
+    <!-- 10. SECTION 05: المواصفات والمعمارية (#specs) -->
+    <section class="section specs-section" id="specs">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="index" data-ar="05 / المواصفات والمعمارية" data-en="05 / TECHNICAL SPECIFICATIONS">05 / المواصفات والمعمارية</div>
+          <h2 data-ar="المواصفات التقنية وخيارات الاستضافة." data-en="Technical Specifications &amp; Hosting Options.">المواصفات التقنية وخيارات الاستضافة.</h2>
+          <p data-ar="تُضبط بروتوكولات الربط وبنية الاستضافة وفق متطلبات كل منشأة وسياسات أمن البيانات المعتمدة." data-en="Connectivity protocols and hosting architecture are tailored to each facility’s security governance.">تُضبط بروتوكولات الربط وبنية الاستضافة وفق متطلبات كل منشأة وسياسات أمن البيانات المعتمدة.</p>
+        </div>
+
+        <div class="tableWrap reveal">
+          <table class="spec-table">
+            <thead>
+              <tr>
+                <th data-ar="النطاق التقني" data-en="Technical Domain">النطاق التقني</th>
+                <th data-ar="المواصفات المعتمدة في منظومة ذكائي" data-en="Thakai Supported Architecture">المواصفات المعتمدة في منظومة ذكائي</th>
+                <th data-ar="مزايا التشغيل للمنشأة" data-en="Operational Advantage">مزايا التشغيل للمنشأة</th>
+              </tr>
+            </thead>
+            <tbody id="specs-tbody"><tr><th scope="row">شبكات وبروتوكولات الاستشعار</th><td data-editable-key="sp-1_v">LoRaWAN، NB-IoT، 4G LTE / 5G، BLE 5.2، Wi-Fi، وربط صناعي سلكي عبر Modbus RTU/TCP و BACnet.</td><td data-editable-key="sp-1_a">تغطية مرنة للمسافات البعيدة والأقبية والمواقع الصناعية بأقل استهلاك للطاقة.</td></tr><tr><th scope="row">واجهات التكامل والربط البرمجي</th><td data-editable-key="sp-2_v">واجهات RESTful API، MQTT Broker، Webhooks، وموصلات جاهزة لأنظمة ERP و BMS و SCADA.</td><td data-editable-key="sp-2_a">تبادل لحظي للبيانات وأوامر العمل مع الأنظمة القائمة في المنشأة دون ازدواجية.</td></tr><tr><th scope="row">خيارات الاستضافة والنشر</th><td data-editable-key="sp-3_v">استضافة سحابية وطنية، أو استضافة محلية كاملة داخل خوادم المنشأة (On-Premise)، أو بنية هجينة.</td><td data-editable-key="sp-3_a">امتثال كامل لمتطلبات حوكمة وسيادة البيانات في الجهات الحكومية والمنشآت الحيوية.</td></tr><tr><th scope="row">أمن وتشفير البيانات</th><td data-editable-key="sp-4_v">تشفير AES-128 / TLS 1.3 من المستشعر حتى المنصة، مع تحكم بالصلاحيات وسجل تدقيق كامل.</td><td data-editable-key="sp-4_a">حماية موثوقة لقنوات القياس وأوامر التحكم عن بُعد.</td></tr><tr><th scope="row">إدارة وتحديث الأجهزة عن بُعد</th><td data-editable-key="sp-5_v">مراقبة صحة البطاريات، جودة الإشارة، وتحديث الإعدادات عن بُعد (OTA) لآلاف الوحدات.</td><td data-editable-key="sp-5_a">استدامة تشغيلية عالية وتقليل الزيارات الميدانية للصيانة.</td></tr></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. SECTION 06: القطاعات المستفيدة (#sectors) -->
+    <section class="section sectors-section" id="sectors">
+      <div class="wrap">
+        <div class="section-head no-sub reveal">
+          <div class="index" data-ar="06 / القطاعات المستفيدة" data-en="06 / ENTERPRISE SECTORS">06 / القطاعات المستفيدة</div>
+          <h2 data-ar="تطبيقات ميدانية عبر القطاعات الحيوية." data-en="Field deployments across vital enterprise sectors.">تطبيقات ميدانية عبر القطاعات الحيوية.</h2>
+        </div>
+
+        <div class="sector-list reveal">
+          <div class="sector-row" tabindex="0" role="button" data-sector-quote="المرافق والمباني التجارية والإدارية">
+            <span class="sector-num">01</span>
+            <span class="sector-name" data-ar="المرافق والمباني التجارية والإدارية" data-en="Commercial Buildings &amp; Facility Management">المرافق والمباني التجارية والإدارية</span>
+            <small class="sector-tag" data-ar="كفاءة الطاقة، التكييف، وجودة البيئة الداخلية" data-en="Energy optimization, HVAC &amp; indoor air quality">كفاءة الطاقة، التكييف، وجودة البيئة الداخلية</small>
+            <span class="sector-arrow" aria-hidden="true">↗</span>
+          </div>
+          <div class="sector-row" tabindex="0" role="button" data-sector-quote="المصانع والمدن الصناعية">
+            <span class="sector-num">02</span>
+            <span class="sector-name" data-ar="المصانع والمدن الصناعية" data-en="Industrial Plants &amp; Manufacturing">المصانع والمدن الصناعية</span>
+            <small class="sector-tag" data-ar="الصيانة التنبؤية للمعدات واستشعار السلامة الصناعية" data-en="Predictive machine maintenance &amp; industrial safety">الصيانة التنبؤية للمعدات واستشعار السلامة الصناعية</small>
+            <span class="sector-arrow" aria-hidden="true">↗</span>
+          </div>
+          <div class="sector-row" tabindex="0" role="button" data-sector-quote="المستودعات وسلاسل التبريد واللوجستيات">
+            <span class="sector-num">03</span>
+            <span class="sector-name" data-ar="المستودعات وسلاسل التبريد واللوجستيات" data-en="Warehousing, Cold Chain &amp; Logistics">المستودعات وسلاسل التبريد واللوجستيات</span>
+            <small class="sector-tag" data-ar="مراقبة الحرارة والرطوبة وتتبع الأصول والشحنات" data-en="Continuous thermal compliance &amp; live asset tracking">مراقبة الحرارة والرطوبة وتتبع الأصول والشحنات</small>
+            <span class="sector-arrow" aria-hidden="true">↗</span>
+          </div>
+          <div class="sector-row" tabindex="0" role="button" data-sector-quote="الطاقة والمياه والبنية التحتية">
+            <span class="sector-num">04</span>
+            <span class="sector-name" data-ar="الطاقة والمياه والبنية التحتية" data-en="Energy, Water &amp; Critical Infrastructure">الطاقة والمياه والبنية التحتية</span>
+            <small class="sector-tag" data-ar="مراقبة المولدات، الخزانات، المحطات، وكشف التسربات" data-en="Generators, tank telemetry &amp; leak detection">مراقبة المولدات، الخزانات، المحطات، وكشف التسربات</small>
+            <span class="sector-arrow" aria-hidden="true">↗</span>
+          </div>
+          <div class="sector-row" tabindex="0" role="button" data-sector-quote="الرعاية الصحية والمجمعات الذكية">
+            <span class="sector-num">05</span>
+            <span class="sector-name" data-ar="الرعاية الصحية والمجمعات الذكية" data-en="Healthcare Campuses &amp; Smart Complexes">الرعاية الصحية والمجمعات الذكية</span>
+            <small class="sector-tag" data-ar="حماية المخزون الدوائي، تتبع المعدات، والمواقف الذكية" data-en="Medical storage compliance, asset location &amp; smart parking">حماية المخزون الدوائي، تتبع المعدات، والمواقف الذكية</small>
+            <span class="sector-arrow" aria-hidden="true">↗</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12. RED CONTACT CTA BAND (#contact) -->
+    <section class="contact" id="contact">
+      <div class="wrap contact-inner reveal">
+        <div class="contact-copy">
+          <div class="eyebrow" data-ar="ذكائي · التحول الرقمي والتشغيل الذكي" data-en="THAKAI · ENTERPRISE IOT DEPLOYMENT">ذكائي · التحول الرقمي والتشغيل الذكي</div>
+          <h2 data-ar="حوّل بيانات منشأتك إلى تشغيل ذكي مع ذكائي." data-en="Turn your facility data into smart operations with Thakai.">حوّل بيانات منشأتك إلى تشغيل ذكي مع ذكائي.</h2>
+          <p data-ar="تواصل مع مهندسي حلول إنترنت الأشياء في مجموعة عبدالرحمن الشريف التجارية لطلب عرض توضيحي للمنصة أو دراسة احتياج موقعكم." data-en="Connect with IoT solutions engineers at Abdulrahman Al-Sharif Group to schedule a live demo or site assessment.">تواصل مع مهندسي حلول إنترنت الأشياء في مجموعة عبدالرحمن الشريف التجارية لطلب عرض توضيحي للمنصة أو دراسة احتياج موقعكم.</p>
+        </div>
+        <button type="button" class="button-light" id="cta-demo-btn" data-ar="اطلب عرضاً توضيحياً أو عرض سعر ↗" data-en="Request Demo or Enterprise Quote ↗">اطلب عرضاً توضيحياً أو عرض سعر ↗</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- 13. DARK CORPORATE FOOTER -->
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-main">
+        <div>
+          <!-- Slot 18: logo-footer (480 × 100 px) -->
+          <div class="footer-logo-slot" data-slot-id="logo-footer" tabindex="0">
+            <img class="brand-svg default-brand-svg" src="assets/images/brand/aag-logo-white.svg" alt="مجموعة عبدالرحمن الشريف التجارية" />
+            <img class="slot-custom-img" id="custom-logo-footer" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Footer Logo">
+        <button type="button" class="logo-reset-x" data-editor-ui data-action="reset" title="استعادة الشعار">×</button>
+        <span class="slot-size-pill" data-editor-ui>480×100 px</span>
+
+          </div>
+          <p class="footer-about" data-ar="مجموعة عبدالرحمن الشريف التجارية — حلول إنترنت الأشياء، الاتصالات الحرجة، والأنظمة الهندسية المتكاملة." data-en="Abdulrahman Al-Sharif Group — enterprise IoT, critical communications, and integrated engineering systems.">مجموعة عبدالرحمن الشريف التجارية — حلول إنترنت الأشياء، الاتصالات الحرجة، والأنظمة الهندسية المتكاملة.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-ar="منظومة ذكائي" data-en="THAKAI IOT">منظومة ذكائي</h4>
+          <ul>
+            <li><a href="#pillars" data-ar="معمارية المنظومة" data-en="System Architecture">معمارية المنظومة</a></li>
+            <li><a href="#solutions" data-ar="الحلول الذكية" data-en="Smart Solutions">الحلول الذكية</a></li>
+            <li><a href="#platform" data-ar="منصة التحكم اللحظي" data-en="Command Platform">منصة التحكم اللحظي</a></li>
+            <li><a href="#hardware" data-ar="البوابات والمستشعرات" data-en="Gateways &amp; Sensors">البوابات والمستشعرات</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-ar="مجالات التطبيق" data-en="APPLICATIONS">مجالات التطبيق</h4>
+          <ul>
+            <li><a href="#solutions" data-ar="إدارة المباني والطاقة" data-en="Smart Buildings &amp; Energy">إدارة المباني والطاقة</a></li>
+            <li><a href="#solutions" data-ar="تتبع الأصول والمستودعات" data-en="Asset &amp; Warehouse Tracking">تتبع الأصول والمستودعات</a></li>
+            <li><a href="#solutions" data-ar="مراقبة سلاسل التبريد" data-en="Cold-Chain Compliance">مراقبة سلاسل التبريد</a></li>
+            <li><a href="#solutions" data-ar="الصيانة التنبؤية" data-en="Predictive Maintenance">الصيانة التنبؤية</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-ar="التواصل والتوريد" data-en="ENGAGEMENT">التواصل والتوريد</h4>
+          <ul>
+            <li><button type="button" class="footer-link-btn" id="footer-demo-btn" data-ar="طلب عرض توضيحي للمنصة" data-en="Schedule Platform Demo">طلب عرض توضيحي للمنصة</button></li>
+            <li><a href="#specs" data-ar="المواصفات وخيارات الاستضافة" data-en="Specs &amp; Hosting">المواصفات وخيارات الاستضافة</a></li>
+            <li><a href="#top" data-ar="العودة لأعلى الصفحة" data-en="Back to Top">العودة لأعلى الصفحة</a></li>
+            <li><a href="index.html" data-ar="موقع المجموعة" data-en="Group Website">موقع المجموعة</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-meta">
+        <span>© 2026 ABDULRAHMAN AL-SHARIF GROUP (AAG) · THAKAI IOT</span>
+        <span>AAG DESIGN SYSTEM V1.1.3</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Image placement studio (editor only) -->
+  <aside class="studio-bar" id="studio-bar" data-editor-ui aria-label="شريط وضع الصور وتخصيص الصفحة">
+    <div class="wrap studio-inner">
+      <div class="studio-status">
+        <div class="studio-mode-switch">
+          <button type="button" class="mode-btn active" id="btn-mode-edit" data-ar="✎ وضع وضع الصور" data-en="✎ Image Placement Mode">✎ وضع وضع الصور</button>
+          <button type="button" class="mode-btn" id="btn-mode-preview" data-ar="👁 معاينة الصفحة النهائية" data-en="👁 Preview Final Page">👁 معاينة الصفحة النهائية</button>
+        </div>
+        <span class="studio-hint" data-ar="اضغط على أي إطار صورة أو اسحب الصورة إليه مباشرة — الحفظ تلقائي" data-en="Click or drag an image onto any highlighted frame — auto-saved">اضغط على أي إطار صورة أو اسحب الصورة إليه مباشرة — الحفظ تلقائي</span>
+      </div>
+      <div class="studio-actions">
+        <button type="button" class="studio-btn" id="btn-open-drawer">
+          <span data-ar="أماكن الصور" data-en="Image Slots">أماكن الصور</span>
+          <span class="studio-count-pill" id="studio-progress-pill">0 / 18</span>
+        </button>
+        <button type="button" class="studio-btn primary" id="btn-export-html" data-ar="⬆ نشر الصور على الموقع" data-en="⬆ Publish Images">⬆ نشر الصور على الموقع</button>
+        <button type="button" class="studio-btn" id="btn-reset-all" data-ar="إعادة ضبط" data-en="Reset All">إعادة ضبط</button>
+      </div>
+    </div>
+  </aside>
+
+  <div class="drawer-backdrop" id="drawer-backdrop" data-editor-ui></div>
+  <aside class="aag-drawer" id="aag-drawer" data-editor-ui aria-labelledby="drawer-title">
+    <div class="drawer-head">
+      <h3 id="drawer-title" data-ar="أماكن صور ذكائي (18 موضعاً)" data-en="Thakai Page Image Slots (18 Slots)">أماكن صور ذكائي (18 موضعاً)</h3>
+      <button type="button" class="drawer-close" id="btn-close-drawer" aria-label="إغلاق">✕</button>
+    </div>
+    <div class="drawer-body" id="drawer-slots-container"></div>
+  </aside>
+
+  <!-- 14. BOTTOM IMAGE PLACEMENT STUDIO BAR & ALL-SLOTS DRAWER -->
+
+  <!-- Solution Technical Detail Modal -->
+  <dialog class="aag-modal" id="sol-detail-dialog" aria-labelledby="sol-modal-title">
+    <div class="modal-head">
+      <h3 id="sol-modal-title">التفاصيل الفنية للحل</h3>
+      <button type="button" class="modal-close" id="close-sol-dialog" aria-label="إغلاق">✕</button>
+    </div>
+    <div class="modal-body">
+      <div>
+        <span class="sol-cat-pill" id="sol-modal-cat"></span>
+        <h4 id="sol-modal-name" style="margin:10px 0 6px;font-size:18.5px;color:var(--ink);"></h4>
+        <p id="sol-modal-desc" style="margin:0;font-size:14px;color:var(--gray700);line-height:1.65;"></p>
+      </div>
+      <div class="sol-modal-grid" id="sol-modal-specs"></div>
+      <div class="modal-actions">
+        <button type="button" class="button-ghost" id="cancel-sol-btn" data-ar="إغلاق" data-en="Close">إغلاق</button>
+        <button type="button" class="button-red" id="sol-modal-quote-btn" data-ar="اطلب هذا الحل لمنشأتك ↗" data-en="Request This Solution ↗">اطلب هذا الحل لمنشأتك ↗</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Quote & Demo Request Modal -->
+  <dialog class="aag-modal" id="quote-dialog" aria-labelledby="quote-dialog-title">
+    <div class="modal-head">
+      <h3 id="quote-dialog-title" data-ar="طلب عرض توضيحي أو تسعير — ذكائي IoT" data-en="Request Demo or Quote — Thakai IoT">طلب عرض توضيحي أو تسعير — ذكائي IoT</h3>
+      <button type="button" class="modal-close" id="close-quote-dialog" aria-label="إغلاق">✕</button>
+    </div>
+    <form class="modal-body" id="quote-form">
+      <div class="form-grid">
+        <div class="field">
+          <label for="q-name" data-ar="الاسم الكامل *" data-en="Full Name *">الاسم الكامل *</label>
+          <input type="text" id="q-name" required="">
+        </div>
+        <div class="field">
+          <label for="q-org" data-ar="الجهة / المنشأة *" data-en="Organization *">الجهة / المنشأة *</label>
+          <input type="text" id="q-org" required="">
+        </div>
+      </div>
+      <div class="form-grid">
+        <div class="field">
+          <label for="q-contact" data-ar="البريد الإلكتروني أو الجوال *" data-en="Work Email or Mobile *">البريد الإلكتروني أو الجوال *</label>
+          <input type="text" id="q-contact" required="" dir="ltr">
+        </div>
+        <div class="field">
+          <label for="q-hosting" data-ar="خيار الاستضافة المفضل *" data-en="Preferred Hosting *">خيار الاستضافة المفضل *</label>
+          <select id="q-hosting" required="">
+            <option value="cloud" data-ar="استضافة سحابية مُدارة" data-en="Managed Cloud Hosting">استضافة سحابية مُدارة</option>
+            <option value="onprem" data-ar="استضافة محلية داخل المنشأة (On-Premise)" data-en="On-Premise Enterprise Hosting">استضافة محلية داخل المنشأة (On-Premise)</option>
+            <option value="hybrid" data-ar="بنية هجينة متعددة المواقع" data-en="Hybrid Multi-Site Architecture">بنية هجينة متعددة المواقع</option>
+          </select>
+        </div>
+      </div>
+      <div class="field">
+        <label for="q-solution" data-ar="الحل أو القطاع المطلوب *" data-en="Selected Solution or Sector *">الحل أو القطاع المطلوب *</label>
+        <input type="text" id="q-solution" required="">
+      </div>
+      <div class="field">
+        <label for="q-hw" data-ar="البوابات والمستشعرات المضافة" data-en="Bundled Gateways &amp; Sensors">البوابات والمستشعرات المضافة</label>
+        <input type="text" id="q-hw">
+      </div>
+      <div class="field">
+        <label for="q-notes" data-ar="تفاصيل الموقع أو نطاق المشروع" data-en="Site Details or Project Scope">تفاصيل الموقع أو نطاق المشروع</label>
+        <textarea id="q-notes"></textarea>
+      </div>
+      <div class="modal-actions">
+        <button type="button" class="button-ghost" id="cancel-quote-btn" data-ar="إلغاء" data-en="Cancel">إلغاء</button>
+        <button type="submit" class="button-red" data-ar="إرسال الطلب ↗" data-en="Submit Request ↗">إرسال الطلب ↗</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Reset Confirmation Modal -->
+
+  <!-- Reset Confirmation Modal -->
+  <dialog class="aag-modal" id="reset-dialog" data-editor-ui aria-labelledby="reset-dialog-title">
+    <div class="modal-head">
+      <h3 id="reset-dialog-title" data-ar="إعادة ضبط جميع الصور والنصوص؟" data-en="Reset all uploaded images and text edits?">إعادة ضبط جميع الصور والنصوص؟</h3>
+      <button type="button" class="modal-close" id="close-reset-dialog" aria-label="إغلاق">✕</button>
+    </div>
+    <div class="modal-body">
+      <p style="margin:0;font-size:14.5px;color:var(--gray700);" data-ar="سيتم مسح الصور المرفوعة والتعديلات النصية واستعادة المخططات الهندسية الافتراضية." data-en="All uploaded images and text edits will be cleared and default schematics restored.">سيتم مسح الصور المرفوعة والتعديلات النصية واستعادة المخططات الهندسية الافتراضية.</p>
+      <div class="modal-actions">
+        <button type="button" class="button-ghost" id="cancel-reset-btn" data-ar="إلغاء" data-en="Cancel">إلغاء</button>
+        <button type="button" class="button-red" id="confirm-reset-btn" data-ar="نعم، إعادة الضبط" data-en="Yes, Reset All">نعم، إعادة الضبط</button>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="aag-toast" id="aag-toast" role="status" aria-live="polite">
+    <strong id="toast-title">تم الحفظ</strong>
+    <span id="toast-body">تم حفظ التعديلات تلقائياً.</span>
+  </div>
+
+
+  <script src="assets/content.js"></script>
+  <script src="assets/js/site.js"></script>
+  <script src="assets/js/thakai-iot.js"></script>
+
+</body></html>

@@ -1,0 +1,48 @@
+/* Shared additions on top of each page's own stylesheet. */
+
+img.brand-svg { object-fit: contain; }
+
+/* Pixel sizes are notes for whoever places the images, not for visitors. */
+body:not(.edit-mode) .figure-note span,
+body:not(.edit-mode) .slot-standby-frame .micro,
+body:not(.edit-mode) .gallery-angle-caption span { display: none; }
+
+/* Homepage: product page + inquiry links side by side */
+.product-links { display: flex; flex-wrap: wrap; gap: 10px 24px; }
+.product-links [hidden] { display: none; }
+
+/* Talk PTT: link to the TP-X1 Pro page */
+.featured-device {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 24px;
+  margin-block-start: 24px;
+  padding: 18px 20px;
+  background: var(--white);
+  border: var(--line);
+  border-inline-start: 2px solid var(--red);
+}
+.featured-device strong { font-size: 16px; }
+.featured-device span { font-size: 13.5px; font-weight: 700; color: var(--red-dark); }
+.featured-device:hover { border-color: var(--red); }
+
+/* Publish steps */
+.publish-dialog p { margin: 0; }
+.publish-dialog ol { margin: 0; padding-inline-start: 22px; display: grid; gap: 8px; }
+.publish-dialog .button-red { text-decoration: none; }
+
+/* Visitors never get the image drawer, even off-screen */
+body.clean-exported .aag-drawer { display: none; }
+
+/* Latin labels inside drawings must not flip in the Arabic layout */
+svg { direction: ltr; }
+
+/* Keep the homepage product image inside its panel */
+#product-art-slot { align-self: center; width: 100%; }
+
+@media (max-width: 420px) {
+  .nav { gap: 10px; }
+  .navtools { gap: 8px; }
+}

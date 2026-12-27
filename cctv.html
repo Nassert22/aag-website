@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="js-reveal">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AAG | أنظمة المراقبة بالكاميرات — مجموعة عبدالرحمن الشريف التجارية</title>
+  <meta name="description" content="أنظمة المراقبة بالكاميرات الشبكية وحلول الإدارة المرئية المركزية VMS وقراءة اللوحات ANPR من مجموعة عبدالرحمن الشريف التجارية." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="icon" href="assets/images/brand/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="assets/css/cctv.css" />
+  <link rel="stylesheet" href="assets/css/site.css" />
+</head>
+<body class="preview-mode clean-exported" id="top">
+
+  <!-- Hidden Universal File Input -->
+  <input type="file" id="universal-file-input" accept="image/*,.svg" hidden />
+
+  <!-- ========================================================================
+       1. UTILITY BAR
+       ======================================================================== -->
+  <div class="utility">
+    <div class="wrap utility-inner">
+      <span class="utility-org" data-ar="مجموعة عبدالرحمن الشريف التجارية" data-en="Abdulrahman Al-Sharif Group">مجموعة عبدالرحمن الشريف التجارية</span>
+      <span class="utility-tags" data-ar="تجارية · هندسية · تقنية" data-en="CORPORATE · ENGINEERING · TECHNOLOGY">تجارية · هندسية · تقنية</span>
+    </div>
+  </div>
+
+  <!-- ========================================================================
+       2. STICKY HEADER
+       ======================================================================== -->
+  <header class="header">
+    <nav class="wrap nav" aria-label="التنقل الرئيسي">
+      <!-- Slot 1: Official AAG Horizontal Vector Logo (logo-header · 480 × 100 px) -->
+      <div class="brand-slot" data-slot-id="logo-header" tabindex="0">
+        <a href="index.html" class="brand-link" aria-label="مجموعة عبدالرحمن الشريف التجارية">
+          <img class="brand-svg default-brand-svg" src="assets/images/brand/aag-logo.svg" alt="مجموعة عبدالرحمن الشريف التجارية" />
+        </a>
+        <img class="slot-custom-img" id="custom-logo-header" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Header Logo" />
+        <button type="button" class="logo-reset-x" data-editor-ui data-action="reset" title="استعادة الشعار">×</button>
+        <span class="slot-size-pill" data-editor-ui>480×100 px</span>
+      </div>
+
+      <ul class="navlinks" id="primary-nav">
+        <li><a href="#architecture" data-ar="معمارية المنظومة" data-en="Architecture">معمارية المنظومة</a></li>
+        <li><a href="#cameras" data-ar="الكاميرات والأجهزة" data-en="Cameras & Hardware">الكاميرات والأجهزة</a></li>
+        <li><a href="#vms" data-ar="التحليلات وغرف التحكم" data-en="Analytics & VMS">التحليلات وغرف التحكم</a></li>
+        <li><a href="#infrastructure" data-ar="البنية والتخزين" data-en="Infrastructure">البنية والتخزين</a></li>
+        <li><a href="#specs" data-ar="المقارنة الفنية" data-en="Comparison">المقارنة الفنية</a></li>
+        <li><a href="#sectors" data-ar="القطاعات" data-en="Sectors">القطاعات</a></li>
+      </ul>
+
+      <div class="navtools">
+        <button type="button" class="language" id="language-toggle" aria-label="Switch language">EN</button>
+        <button type="button" class="nav-cta" id="header-survey-btn">
+          <span data-ar="اطلب معاينة وعرض سعر" data-en="Request Survey & Quote">اطلب معاينة وعرض سعر</span>
+          <span class="cart-count-badge" id="header-cart-count">0</span>
+        </button>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-label="القائمة">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ========================================================================
+       3. BREADCRUMB & STATUS BAR
+       ======================================================================== -->
+  <div class="breadcrumb-bar">
+    <div class="wrap breadcrumb-inner">
+      <nav class="crumbs" aria-label="مسار الصفحة">
+        <a href="index.html" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
+        <span>›</span>
+        <a href="index.html#control-security" data-ar="الأمن والسلامة" data-en="Security & Safety">الأمن والسلامة</a>
+        <span>›</span>
+        <strong data-ar="أنظمة المراقبة بالكاميرات" data-en="CCTV & Video Surveillance">أنظمة المراقبة بالكاميرات</strong>
+      </nav>
+      <span class="status-pill">
+        <i></i>
+        <span data-ar="منظومات مراقبة شبكية للمؤسسات" data-en="Enterprise IP Video Security">منظومات مراقبة شبكية للمؤسسات</span>
+      </span>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- ======================================================================
+         4. HERO SECTION (#top)
+         ====================================================================== -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-content reveal">
+          <div class="eyebrow" data-ar="الأمن والسلامة · الأنظمة المرئية المتكاملة" data-en="Security & Safety · Integrated Video Systems">الأمن والسلامة · الأنظمة المرئية المتكاملة</div>
+
+          <h1 data-editable-key="hero-title" data-html-ar="أنظمة <span>المراقبة بالكاميرات</span> لحماية المنشآت الحيوية." data-html-en="Enterprise <span>Video Surveillance</span> for Critical Facilities.">أنظمة <span>المراقبة بالكاميرات</span> لحماية المنشآت الحيوية.</h1>
+
+          <p class="hero-copy" data-editable-key="hero-copy" data-ar="حلول مراقبة مرئية متكاملة تجمع الكاميرات الشبكية عالية الدقة والأنظمة الحرارية وقراءة اللوحات مع منصات الإدارة المركزية (VMS) والتخزين الموثوق، لتأمين المنشآت والمشاريع على مدار الساعة." data-en="Integrated IP surveillance solutions uniting 4K optical, PTZ, thermal, and ANPR cameras with unified Video Management Platforms (VMS) and redundant RAID storage to safeguard critical sites 24/7.">حلول مراقبة مرئية متكاملة تجمع الكاميرات الشبكية عالية الدقة والأنظمة الحرارية وقراءة اللوحات مع منصات الإدارة المركزية (VMS) والتخزين الموثوق، لتأمين المنشآت والمشاريع على مدار الساعة.</p>
+
+          <div class="hero-actions">
+            <a href="#cameras" class="button-red" data-ar="استعرض فئات الكاميرات" data-en="Explore Camera Lineup">استعرض فئات الكاميرات</a>
+            <button type="button" class="text-link-btn" id="hero-survey-btn">
+              <span data-ar="اطلب مسحاً ميدانياً للموقع" data-en="Request Engineering Site Survey">اطلب مسحاً ميدانياً للموقع</span>
+              <span aria-hidden="true">↗</span>
+            </button>
+          </div>
+
+          <div class="hero-meta">
+            <div>
+              <b>01</b>
+              <span data-ar="تصوير شبكي بدقة تصل إلى 4K" data-en="Ultra-HD IP imaging up to 4K">تصوير شبكي بدقة تصل إلى 4K</span>
+            </div>
+            <div>
+              <b>02</b>
+              <span data-ar="تحليلات ذكية وقراءة لوحات ANPR" data-en="Smart analytics & ANPR gates">تحليلات ذكية وقراءة لوحات ANPR</span>
+            </div>
+            <div>
+              <b>03</b>
+              <span data-ar="ربط مركزي بغرف العمليات 24/7" data-en="24/7 central command room VMS">ربط مركزي بغرف العمليات 24/7</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slot 2: Hero Visual (hero-cctv · 1280 × 1120 px · Ratio 8:7) -->
+        <div class="hero-visual reveal" data-slot-id="hero-cctv" tabindex="0">
+          <span class="fig-counter" data-ar="منظومة المراقبة المرئية / 01" data-en="AAG / VIDEO SECURITY / 01">منظومة المراقبة المرئية / 01</span>
+          <span class="slot-upload-cue" data-editor-ui data-ar="+ رفع صورة الواجهة" data-en="+ Upload Hero Image">+ رفع صورة الواجهة</span>
+
+          <img class="slot-custom-img" id="custom-hero-cctv" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="أنظمة المراقبة بالكاميرات" />
+
+          <!-- Architectural Isometric CCTV Network Schematic -->
+          <svg class="diagram" viewBox="0 0 640 560" role="img" aria-label="مخطط منظومة المراقبة بالكاميرات">
+            <defs>
+              <pattern id="cctv-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+                <path d="M24 0H0V24" fill="none" stroke="#B9BEBE" stroke-width=".6" opacity=".55"/>
+              </pattern>
+            </defs>
+            <rect x="48" y="40" width="544" height="480" fill="url(#cctv-grid)"/>
+
+            <!-- Central VMS & NVR Core Platform -->
+            <polygon points="320,185 486,280 320,375 154,280" fill="#E4E7E7" stroke="#6B7272" stroke-width="1.2"/>
+            <polygon points="320,210 438,278 320,346 202,278" fill="#1E2323"/>
+
+            <!-- Central VMS Video Wall Screen & NVR Rack -->
+            <rect x="262" y="190" width="116" height="74" fill="#1E2323" stroke="#FFFFFF" stroke-width="1.4"/>
+            <line x1="320" y1="190" x2="320" y2="264" stroke="#6B7272"/>
+            <line x1="262" y1="227" x2="378" y2="227" stroke="#6B7272"/>
+            <rect x="268" y="196" width="46" height="25" fill="#E30000" opacity=".88"/>
+            <circle cx="348" cy="210" r="6" stroke="#E30000" stroke-width="1.5" fill="none"/>
+            <rect x="278" y="274" width="84" height="24" fill="#3C4444" stroke="#B9BEBE"/>
+            <circle cx="290" cy="286" r="2.5" fill="#1E8A4C"/>
+            <circle cx="300" cy="286" r="2.5" fill="#1E8A4C"/>
+            <circle cx="310" cy="286" r="2.5" fill="#E30000"/>
+
+            <!-- Red Fiber / PoE Signal Links -->
+            <g stroke="#E30000" stroke-width="1.7" stroke-dasharray="5 4" fill="none">
+              <path d="M262 220 L146 144"/>
+              <path d="M378 220 L494 144"/>
+              <path d="M262 288 L146 394"/>
+              <path d="M378 288 L494 394"/>
+            </g>
+
+            <!-- 4 Peripheral CCTV Node Cards -->
+            <g fill="#FFFFFF" stroke="#1E2323" stroke-width="1.5">
+              <rect x="58" y="102" width="132" height="62"/>
+              <rect x="450" y="102" width="132" height="62"/>
+              <rect x="58" y="376" width="132" height="62"/>
+              <rect x="450" y="376" width="132" height="62"/>
+            </g>
+            <g fill="#E30000">
+              <rect x="58" y="102" width="5" height="62"/>
+              <rect x="450" y="102" width="5" height="62"/>
+              <rect x="58" y="376" width="5" height="62"/>
+              <rect x="450" y="376" width="5" height="62"/>
+            </g>
+            <g font-family="IBM Plex Sans, monospace" font-size="10.5" font-weight="700" fill="#1E2323" text-anchor="middle">
+              <text x="126" y="129">4K IP BULLET</text>
+              <text x="126" y="147" font-size="9" fill="#6B7272">PERIMETER · IP67</text>
+              <text x="518" y="129">PTZ 360° DOME</text>
+              <text x="518" y="147" font-size="9" fill="#6B7272">OPTICAL ZOOM</text>
+              <text x="126" y="403">ANPR &amp; GATES</text>
+              <text x="126" y="421" font-size="9" fill="#6B7272">PLATE ACCESS</text>
+              <text x="518" y="403">NVR &amp; RAID SAN</text>
+              <text x="518" y="421" font-size="9" fill="#6B7272">FIBER POE · VMS</text>
+            </g>
+          </svg>
+
+          <div class="figure-note">
+            <b data-ar="تكامل الكاميرات وغرف التحكم VMS" data-en="Unified IP Cameras & VMS Command">تكامل الكاميرات وغرف التحكم VMS</b>
+            <span>1280 × 1120 px (8:7)</span>
+          </div>
+
+          <div class="slot-toolbar" data-editor-ui>
+            <button type="button" class="slot-btn" data-action="upload" data-ar="تغيير" data-en="Replace">تغيير</button>
+            <button type="button" class="slot-btn" data-action="fit" data-ar="احتواء / ملء" data-en="Fit">احتواء / ملء</button>
+            <button type="button" class="slot-btn" data-action="pos" data-ar="الموضع" data-en="Align">الموضع</button>
+            <button type="button" class="slot-btn" data-action="reset" data-ar="حذف" data-en="Remove">حذف</button>
+          </div>
+          <span class="slot-size-pill" data-editor-ui>1280 × 1120 px</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         5. CAPABILITIES MARQUEE (.scrollline)
+         ====================================================================== -->
+    <div class="scrollline" aria-label="قدرات منظومات المراقبة">
+      <div class="marquee-track" id="marquee-track"></div>
+    </div>
+
+    <!-- ======================================================================
+         6. SECTION 01: معمارية المنظومة (#architecture — 1920×900 px)
+         ====================================================================== -->
+    <section class="section arch-section" id="architecture">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="index" data-ar="01 / معمارية المنظومة" data-en="01 / SYSTEM ARCHITECTURE">01 / معمارية المنظومة</div>
+          <h2 data-ar="منظومة مترابطة من الكاميرا إلى غرفة التحكم." data-en="End-to-end security from edge lens to control room.">منظومة مترابطة من الكاميرا إلى غرفة التحكم.</h2>
+          <p data-ar="بنية هندسية متكاملة تضمن وضوح الصورة، استقرار النقل الشبكي، وسلامة الأرشفة على مدار الساعة." data-en="A resilient 4-tier architecture ensuring optical clarity, encrypted transport, and high-availability video retention.">بنية هندسية متكاملة تضمن وضوح الصورة، استقرار النقل الشبكي، وسلامة الأرشفة على مدار الساعة.</p>
+        </div>
+
+        <!-- Slot 3: arch-photo (1920 × 900 px · Ratio 2.13:1) -->
+        <div class="arch-banner-frame reveal" data-slot-id="arch-photo" tabindex="0">
+          <span class="slot-upload-cue" data-editor-ui data-ar="+ رفع صورة معمارية المراقبة" data-en="+ Upload Architecture Visual">+ رفع صورة معمارية المراقبة</span>
+          <img class="slot-custom-img" id="custom-arch-photo" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="معمارية منظومة المراقبة بالكاميرات" />
+
+          <div class="arch-default-svg">
+            <svg viewBox="0 0 960 420" fill="none">
+              <rect x="20" y="20" width="920" height="380" stroke="#B9BEBE"/>
+              <g fill="#FFFFFF" stroke="#1E2323" stroke-width="1.6">
+                <rect x="54" y="102" width="186" height="216"/>
+                <rect x="280" y="102" width="186" height="216"/>
+                <rect x="506" y="102" width="186" height="216" fill="#1E2323"/>
+                <rect x="732" y="102" width="174" height="216"/>
+              </g>
+              <rect x="54" y="102" width="186" height="6" fill="#E30000"/>
+              <rect x="280" y="102" width="186" height="6" fill="#E30000"/>
+              <rect x="506" y="102" width="186" height="6" fill="#E30000"/>
+              <rect x="732" y="102" width="174" height="6" fill="#E30000"/>
+
+              <g stroke="#E30000" stroke-width="2">
+                <line x1="240" y1="210" x2="280" y2="210"/>
+                <line x1="466" y1="210" x2="506" y2="210"/>
+                <line x1="692" y1="210" x2="732" y2="210"/>
+              </g>
+              <g fill="#E30000">
+                <circle cx="260" cy="210" r="4"/>
+                <circle cx="486" cy="210" r="4"/>
+                <circle cx="712" cy="210" r="4"/>
+              </g>
+
+              <g font-family="IBM Plex Sans, monospace" font-weight="700" text-anchor="middle">
+                <text x="147" y="144" font-size="11" fill="#B00000">01 · EDGE CAMERAS</text>
+                <circle cx="147" cy="206" r="26" stroke="#3C4444" stroke-width="1.6"/>
+                <circle cx="147" cy="206" r="10" stroke="#E30000" stroke-width="1.8"/>
+                <text x="147" y="280" font-size="10" fill="#6B7272">4K · PTZ · THERMAL</text>
+
+                <text x="373" y="144" font-size="11" fill="#B00000">02 · FIBER &amp; POE</text>
+                <rect x="333" y="186" width="80" height="38" stroke="#3C4444" stroke-width="1.6"/>
+                <circle cx="349" cy="205" r="3" fill="#1E8A4C"/>
+                <circle cx="363" cy="205" r="3" fill="#1E8A4C"/>
+                <circle cx="377" cy="205" r="3" fill="#E30000"/>
+                <text x="373" y="280" font-size="10" fill="#6B7272">POE+ · SFP FIBER</text>
+
+                <text x="599" y="144" font-size="11" fill="#FDECEC">03 · NVR &amp; RAID SAN</text>
+                <rect x="553" y="180" width="92" height="22" stroke="#E30000" stroke-width="1.5"/>
+                <rect x="553" y="210" width="92" height="22" stroke="#B9BEBE" stroke-width="1.3"/>
+                <text x="599" y="280" font-size="10" fill="#B9BEBE">H.265+ · FAILOVER</text>
+
+                <text x="819" y="144" font-size="11" fill="#B00000">04 · VMS CONTROL</text>
+                <rect x="773" y="178" width="92" height="56" stroke="#3C4444" stroke-width="1.6"/>
+                <line x1="819" y1="178" x2="819" y2="234" stroke="#B9BEBE"/>
+                <line x1="773" y1="206" x2="865" y2="206" stroke="#B9BEBE"/>
+                <rect x="777" y="182" width="38" height="20" fill="#E30000"/>
+                <text x="819" y="280" font-size="10" fill="#6B7272">VIDEO WALL · AI</text>
+              </g>
+            </svg>
+          </div>
+
+          <div class="slot-toolbar" data-editor-ui>
+            <button type="button" class="slot-btn" data-action="upload" data-ar="تغيير" data-en="Replace">تغيير</button>
+            <button type="button" class="slot-btn" data-action="fit" data-ar="احتواء / ملء" data-en="Fit">احتواء / ملء</button>
+            <button type="button" class="slot-btn" data-action="pos" data-ar="الموضع" data-en="Align">الموضع</button>
+            <button type="button" class="slot-btn" data-action="reset" data-ar="حذف" data-en="Remove">حذف</button>
+          </div>
+          <span class="slot-size-pill" data-editor-ui>1920 × 900 px</span>
+        </div>
+
+        <div class="about-drawing reveal">
+          <div class="drawing-step">
+            <span>01</span>
+            <b data-ar="التقاط بصري واضح" data-en="High-Clarity Optical Capture">التقاط بصري واضح</b>
+            <small data-ar="عدسات عالية الحساسية ومعالجة تباين الإضاءة WDR للعمل نهاراً وليلاً." data-en="Low-light sensors and True WDR imaging delivering crisp evidence day and night.">عدسات عالية الحساسية ومعالجة تباين الإضاءة WDR للعمل نهاراً وليلاً.</small>
+          </div>
+          <div class="drawing-step">
+            <span>02</span>
+            <b data-ar="شبكة نقل مؤمّنة" data-en="Hardened PoE & Fiber Backbone">شبكة نقل مؤمّنة</b>
+            <small data-ar="ربط عبر مبدلات PoE الصناعية وشبكات الألياف الضوئية المشفرة." data-en="Industrial PoE+ switching and encrypted fiber-optic rings across wide facilities.">ربط عبر مبدلات PoE الصناعية وشبكات الألياف الضوئية المشفرة.</small>
+          </div>
+          <div class="drawing-step">
+            <span>03</span>
+            <b data-ar="أرشفة عالية التوافر" data-en="Redundant RAID Archiving">أرشفة عالية التوافر</b>
+            <small data-ar="خوادم تسجيل NVR ووحدات تخزين RAID تمنع فقدان البيانات المرئية." data-en="Enterprise NVR servers and RAID SAN arrays preventing video frame loss.">خوادم تسجيل NVR ووحدات تخزين RAID تمنع فقدان البيانات المرئية.</small>
+          </div>
+          <div class="drawing-step">
+            <span>04</span>
+            <b data-ar="رصد واستجابة لحظية" data-en="Proactive Command & Alerts">رصد واستجابة لحظية</b>
+            <small data-ar="تنبيهات تلقائية وجدران عرض موحدة لرفع كفاءة فرق الأمن." data-en="Automated intrusion alerts and unified video walls empowering security teams.">تنبيهات تلقائية وجدران عرض موحدة لرفع كفاءة فرق الأمن.</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         7. SECTION 02: فئات الكاميرات والأجهزة (#cameras — 6 SLOTS · 1000×1000 px)
+         ====================================================================== -->
+    <section class="section cameras-section" id="cameras">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="index" data-ar="02 / فئات الكاميرات والأجهزة" data-en="02 / CAMERA & HARDWARE LINEUP">02 / فئات الكاميرات والأجهزة</div>
+          <h2 data-ar="كاميرات وأجهزة تسجيل لمختلف بيئات التشغيل." data-en="Cameras and recorders tailored to every environment.">كاميرات وأجهزة تسجيل لمختلف بيئات التشغيل.</h2>
+          <p data-ar="تصفح فئات الكاميرات ووحدات التسجيل أو أضفها مباشرة إلى قائمة دراسة المشروع." data-en="Filter by hardware class or add items directly to your project site survey list.">تصفح فئات الكاميرات ووحدات التسجيل أو أضفها مباشرة إلى قائمة دراسة المشروع.</p>
+        </div>
+
+        <div class="devices-toolbar reveal">
+          <div class="filter-tabs" role="tablist" aria-label="تصفية الكاميرات والأجهزة" id="camera-filter-tablist">
+            <button type="button" class="filter-tab" role="tab" aria-selected="true" tabindex="0" data-filter="all">
+              <span data-ar="الكل" data-en="All">الكل</span>
+              <span class="filter-count">6</span>
+            </button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" tabindex="-1" data-filter="fixed">
+              <span data-ar="الكاميرات الثابتة" data-en="Fixed IP Cameras">الكاميرات الثابتة</span>
+              <span class="filter-count">2</span>
+            </button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" tabindex="-1" data-filter="ptz-thermal">
+              <span data-ar="المتحركة والحرارية" data-en="PTZ & Thermal">المتحركة والحرارية</span>
+              <span class="filter-count">2</span>
+            </button>
+            <button type="button" class="filter-tab" role="tab" aria-selected="false" tabindex="-1" data-filter="gates-nvr">
+              <span data-ar="البوابات والتسجيل" data-en="ANPR & Recording">البوابات والتسجيل</span>
+              <span class="filter-count">2</span>
+            </button>
+          </div>
+
+          <div class="searchBox">
+            <input
+              type="search"
+              id="camera-search-input"
+              placeholder="ابحث (مثل 4K، PTZ، ANPR، NVR)..."
+              data-placeholder-ar="ابحث (مثل 4K، PTZ، ANPR، NVR)..."
+              data-placeholder-en="Search (e.g. 4K, PTZ, ANPR, NVR)..."
+              aria-label="بحث في الكاميرات والأجهزة"
+            />
+            <button type="button" class="search-clear" id="camera-search-clear" aria-label="مسح البحث">×</button>
+          </div>
+        </div>
+
+        <div class="devices-grid reveal" id="cameras-grid"></div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         8. SECTION 03: التحليلات وغرف التحكم (#vms — 4 SLOTS · 1420×1000 px)
+         ====================================================================== -->
+    <section class="section vms-section" id="vms">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="index" data-ar="03 / التحليلات وغرف التحكم" data-en="03 / VIDEO ANALYTICS & VMS">03 / التحليلات وغرف التحكم</div>
+          <h2 data-ar="إدارة مرئية موحدة وتحليلات استباقية." data-en="Unified video management and proactive analytics.">إدارة مرئية موحدة وتحليلات استباقية.</h2>
+          <p data-ar="تحول منصات الإدارة المرئية (VMS) البث الحي إلى وعي ظرفي فوري يربط الفروع بغرفة العمليات المركزية." data-en="Enterprise VMS transforms raw camera streams into real-time situational awareness across all branches.">تحول منصات الإدارة المرئية (VMS) البث الحي إلى وعي ظرفي فوري يربط الفروع بغرفة العمليات المركزية.</p>
+        </div>
+
+        <div class="vms-layout reveal">
+          <div class="vms-tabs" role="tablist" aria-label="وحدات التحليلات والإدارة المرئية" id="vms-tablist">
+            <button type="button" class="product-tab" role="tab" id="vtab-0" aria-selected="true" tabindex="0" data-vindex="0">
+              <span class="pnum">01</span>
+              <span class="plabel" data-ar="منصة الإدارة المرئية المركزية (VMS)" data-en="Unified Video Management (VMS)">منصة الإدارة المرئية المركزية (VMS)</span>
+              <span class="pdot"></span>
+            </button>
+            <button type="button" class="product-tab" role="tab" id="vtab-1" aria-selected="false" tabindex="-1" data-vindex="1">
+              <span class="pnum">02</span>
+              <span class="plabel" data-ar="حماية المحيط وكشف التسلل" data-en="Perimeter & Intrusion Detection">حماية المحيط وكشف التسلل</span>
+              <span class="pdot"></span>
+            </button>
+            <button type="button" class="product-tab" role="tab" id="vtab-2" aria-selected="false" tabindex="-1" data-vindex="2">
+              <span class="pnum">03</span>
+              <span class="plabel" data-ar="سجل المركبات وتصاريح الدخول (ANPR)" data-en="Vehicle Logs & Gate Access (ANPR)">سجل المركبات وتصاريح الدخول (ANPR)</span>
+              <span class="pdot"></span>
+            </button>
+            <button type="button" class="product-tab" role="tab" id="vtab-3" aria-selected="false" tabindex="-1" data-vindex="3">
+              <span class="pnum">04</span>
+              <span class="plabel" data-ar="البحث الذكي وتوثيق الوقائع" data-en="Forensic Smart Search & Audit">البحث الذكي وتوثيق الوقائع</span>
+              <span class="pdot"></span>
+            </button>
+          </div>
+
+          <div class="product-detail" role="tabpanel" id="vms-tabpanel" aria-labelledby="vtab-0">
+            <div class="vms-copy">
+              <h3 id="vms-title">منصة الإدارة المرئية المركزية (VMS)</h3>
+              <p id="vms-desc">ربط الفروع والمواقع المتعددة في شاشة تحكم موحدة مع إدارة دقيقة لصلاحيات المشغلين وجدران الفيديو.</p>
+              <button type="button" class="vms-cta-link" id="vms-quote-btn" data-ar="اطلب تجهيز غرفة مراقبة متكاملة ↗" data-en="Request Control Room Design ↗">اطلب تجهيز غرفة مراقبة متكاملة ↗</button>
+              <div class="vms-pager" id="vms-pager" aria-hidden="true">
+                <i class="active"></i><i></i><i></i><i></i>
+              </div>
+            </div>
+
+            <!-- Dynamic VMS Screen Slot: vms-01 .. vms-04 (1420 × 1000 px) -->
+            <div class="vms-screen-slot" id="vms-screen-slot" data-slot-id="vms-01" tabindex="0">
+              <span class="slot-upload-cue" data-editor-ui id="vms-upload-cue">+ رفع شاشة النظام</span>
+              <img class="slot-custom-img" id="custom-vms-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="شاشة الإدارة المرئية VMS" />
+              <div class="vms-wireframe" id="vms-wireframe-holder"></div>
+              <div class="slot-toolbar" data-editor-ui>
+                <button type="button" class="slot-btn" data-action="upload" data-ar="تغيير" data-en="Replace">تغيير</button>
+                <button type="button" class="slot-btn" data-action="fit" data-ar="احتواء / ملء" data-en="Fit">احتواء / ملء</button>
+                <button type="button" class="slot-btn" data-action="pos" data-ar="الموضع" data-en="Align">الموضع</button>
+                <button type="button" class="slot-btn" data-action="reset" data-ar="حذف" data-en="Remove">حذف</button>
+              </div>
+              <span class="slot-size-pill" data-editor-ui>1420 × 1000 px</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         9. SECTION 04: البنية التحتية والتخزين (#infrastructure — 4 SLOTS · 800×600 px)
+         ====================================================================== -->
+    <section class="section infra-section" id="infrastructure">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="index" data-ar="04 / البنية التحتية والتخزين" data-en="04 / INFRASTRUCTURE & STORAGE">04 / البنية التحتية والتخزين</div>
+          <h2 data-ar="البنية الشبكية وتجهيزات غرف المراقبة." data-en="Network backbone and control room equipment.">البنية الشبكية وتجهيزات غرف المراقبة.</h2>
+          <p data-ar="عناصر البنية التحتية المكملة لضمان استمرارية التسجيل والعرض دون انقطاع." data-en="Core backbone components engineered for uninterrupted 24/7 video retention and display.">عناصر البنية التحتية المكملة لضمان استمرارية التسجيل والعرض دون انقطاع.</p>
+        </div>
+
+        <div class="infra-grid reveal" id="infra-grid"></div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         10. SECTION 05: المقارنة الفنية (#specs)
+         ====================================================================== -->
+    <section class="section specs-section" id="specs">
+      <div class="wrap">
+        <div class="section-head no-sub reveal">
+          <div class="index" data-ar="05 / المقارنة الفنية" data-en="05 / TECHNICAL COMPARISON">05 / المقارنة الفنية</div>
+          <h2 data-ar="مقارنة استرشادية لفئات الكاميرات." data-en="Reference Comparison Across Camera Classes.">مقارنة استرشادية لفئات الكاميرات.</h2>
+        </div>
+
+        <p class="specs-note reveal" data-ar="تُعتمد المواصفات النهائية وفترات التخزين بعد المعاينة الهندسية لطبيعة الموقع ومتطلبات الجهة." data-en="Final camera specifications and storage retention capacities are sized following an engineering site survey.">تُعتمد المواصفات النهائية وفترات التخزين بعد المعاينة الهندسية لطبيعة الموقع ومتطلبات الجهة.</p>
+
+        <div class="tableWrap reveal">
+          <table class="spec-table">
+            <thead>
+              <tr>
+                <th data-ar="المعيار الفني" data-en="Parameter">المعيار الفني</th>
+                <th data-ar="كاميرات القبة IP Dome" data-en="IP Dome Cameras">كاميرات القبة IP Dome</th>
+                <th data-ar="الكاميرات الخارجية IP Bullet" data-en="IP Bullet Cameras">الكاميرات الخارجية IP Bullet</th>
+                <th data-ar="الكاميرات المتحركة PTZ" data-en="PTZ Speed Domes">الكاميرات المتحركة PTZ</th>
+                <th data-ar="الحرارية وقراءة اللوحات ANPR" data-en="Thermal & ANPR">الحرارية وقراءة اللوحات ANPR</th>
+              </tr>
+            </thead>
+            <tbody id="specs-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         11. SECTION 06: القطاعات المستفيدة (#sectors)
+         ====================================================================== -->
+    <section class="section sectors-section" id="sectors">
+      <div class="wrap">
+        <div class="section-head no-sub reveal">
+          <div class="index" data-ar="06 / القطاعات المستفيدة" data-en="06 / SECTORS SERVED">06 / القطاعات المستفيدة</div>
+          <h2 data-ar="تغطية أمنية مصممة لمتطلبات كل قطاع." data-en="Security coverage engineered for vital sectors.">تغطية أمنية مصممة لمتطلبات كل قطاع.</h2>
+        </div>
+
+        <div class="sector-list reveal">
+          <div class="sector-row" tabindex="0" role="button" data-sector-name="المصانع والمستودعات والمدن الصناعية">
+            <span class="sector-num">01</span>
+            <span class="sector-name" data-ar="المصانع والمستودعات والمدن الصناعية" data-en="Industrial Plants, Warehouses & Industrial Cities">المصانع والمستودعات والمدن الصناعية</span>
+            <small class="sector-tag" data-ar="تأمين الأسوار المحيطية، خطوط الإنتاج، وبوابات الشحن" data-en="Perimeter intrusion, production lines & loading bays">تأمين الأسوار المحيطية، خطوط الإنتاج، وبوابات الشحن</small>
+            <span class="sector-arrow" aria-hidden="true">↗</span>
+          </div>
+          <div class="sector-row" tabindex="0" role="button" data-sector-name="المقرات الإدارية والمجمعات التجارية">
+            <span class="sector-num">02</span>
+            <span class="sector-name" data-ar="المقرات الإدارية والمجمعات التجارية" data-en="Corporate Headquarters & Commercial Complexes">المقرات الإدارية والمجمعات التجارية</span>
+            <small class="sector-tag" data-ar="مراقبة الصالات، المداخل، المواقف، والربط بأنظمة الدخول" data-en="Lobbies, parking ANPR & unified access control">مراقبة الصالات، المداخل، المواقف، والربط بأنظمة الدخول</small>
+            <span class="sector-arrow" aria-hidden="true">↗</span>
+          </div>
+          <div class="sector-row" tabindex="0" role="button" data-sector-name="المشاريع الإنشائية والبنية التحتية">
+            <span class="sector-num">03</span>
+            <span class="sector-name" data-ar="المشاريع الإنشائية والبنية التحتية" data-en="Construction Sites & Critical Infrastructure">المشاريع الإنشائية والبنية التحتية</span>
+            <small class="sector-tag" data-ar="كاميرات خارجية IP67 وحرارية ومتابعة تقدم الأعمال" data-en="Rugged IP67 & thermal perimeter security">كاميرات خارجية IP67 وحرارية ومتابعة تقدم الأعمال</small>
+            <span class="sector-arrow" aria-hidden="true">↗</span>
+          </div>
+          <div class="sector-row" tabindex="0" role="button" data-sector-name="المرافق اللوجستية والساحات والأساطيل">
+            <span class="sector-num">04</span>
+            <span class="sector-name" data-ar="المرافق اللوجستية والساحات والأساطيل" data-en="Logistics Hubs, Yards & Fleet Terminals">المرافق اللوجستية والساحات والأساطيل</span>
+            <small class="sector-tag" data-ar="توثيق لوحات الشاحنات ANPR ومراقبة ساحات المناولة" data-en="Automated truck ANPR logging & yard PTZ coverage">توثيق لوحات الشاحنات ANPR ومراقبة ساحات المناولة</small>
+            <span class="sector-arrow" aria-hidden="true">↗</span>
+          </div>
+          <div class="sector-row" tabindex="0" role="button" data-sector-name="المنشآت التعليمية والصحية والضيافة">
+            <span class="sector-num">05</span>
+            <span class="sector-name" data-ar="المنشآت التعليمية والصحية والضيافة" data-en="Education, Healthcare & Hospitality Campuses">المنشآت التعليمية والصحية والضيافة</span>
+            <small class="sector-tag" data-ar="حماية الممرات والمرافق الحيوية وإدارة غرف المراقبة المركزية" data-en="Campus safety, corridor coverage & central VMS rooms">حماية الممرات والمرافق الحيوية وإدارة غرف المراقبة المركزية</small>
+            <span class="sector-arrow" aria-hidden="true">↗</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         12. RED CONTACT CTA BAND (#contact)
+         ====================================================================== -->
+    <section class="contact" id="contact">
+      <div class="wrap contact-inner reveal">
+        <div class="contact-copy">
+          <div class="eyebrow" data-ar="الأمن والسلامة · التوريد والتركيب المتكامل" data-en="SECURITY & SAFETY · TURNKEY DEPLOYMENT">الأمن والسلامة · التوريد والتركيب المتكامل</div>
+          <h2 data-ar="صمّم منظومة المراقبة الأمنية لمنشأتك." data-en="Design the video surveillance system for your facility.">صمّم منظومة المراقبة الأمنية لمنشأتك.</h2>
+          <p data-ar="يتولى فريق مجموعة عبدالرحمن الشريف التجارية المعاينة الميدانية، تصميم التغطية وحساب سعات التخزين، والتوريد والتركيب والربط بغرف التحكم." data-en="Abdulrahman Al-Sharif Group engineers handle site surveys, optical coverage design, storage sizing, installation, and VMS commissioning.">يتولى فريق مجموعة عبدالرحمن الشريف التجارية المعاينة الميدانية، تصميم التغطية وحساب سعات التخزين، والتوريد والتركيب والربط بغرف التحكم.</p>
+        </div>
+        <button type="button" class="button-light" id="cta-survey-btn" data-ar="اطلب معاينة هندسية وعرض سعر ↗" data-en="Request Engineering Survey & Quote ↗">اطلب معاينة هندسية وعرض سعر ↗</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================================================================
+       13. DARK CORPORATE FOOTER
+       ======================================================================== -->
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-main">
+        <div>
+          <!-- Slot 18: Official White AAG Vector Logo (logo-footer · 480 × 100 px) -->
+          <div class="footer-logo-slot" data-slot-id="logo-footer" tabindex="0">
+            <img class="brand-svg default-brand-svg" src="assets/images/brand/aag-logo-white.svg" alt="مجموعة عبدالرحمن الشريف التجارية" />
+            <img class="slot-custom-img" id="custom-logo-footer" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Footer Logo" />
+            <button type="button" class="logo-reset-x" data-editor-ui data-action="reset" title="استعادة الشعار">×</button>
+            <span class="slot-size-pill" data-editor-ui>480×100 px</span>
+          </div>
+          <p class="footer-about" data-ar="مجموعة عبدالرحمن الشريف التجارية — حلول الأمن والسلامة، الاتصالات، وأنظمة ICT وELV المتكاملة." data-en="Abdulrahman Al-Sharif Group — integrated security & safety, telecommunications, and ICT & ELV systems.">مجموعة عبدالرحمن الشريف التجارية — حلول الأمن والسلامة، الاتصالات، وأنظمة ICT وELV المتكاملة.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-ar="أقسام المنظومة" data-en="SYSTEM SECTIONS">أقسام المنظومة</h4>
+          <ul>
+            <li><a href="#architecture" data-ar="معمارية المنظومة" data-en="System Architecture">معمارية المنظومة</a></li>
+            <li><a href="#cameras" data-ar="فئات الكاميرات والأجهزة" data-en="Camera & Hardware Lineup">فئات الكاميرات والأجهزة</a></li>
+            <li><a href="#vms" data-ar="التحليلات وغرف التحكم" data-en="Video Analytics & VMS">التحليلات وغرف التحكم</a></li>
+            <li><a href="#infrastructure" data-ar="البنية التحتية والتخزين" data-en="Infrastructure & Storage">البنية التحتية والتخزين</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-ar="حلول المراقبة" data-en="SURVEILLANCE">حلول المراقبة</h4>
+          <ul>
+            <li><a href="#cameras" data-ar="كاميرات القبة والخارجية 4K" data-en="4K Dome & Bullet Cameras">كاميرات القبة والخارجية 4K</a></li>
+            <li><a href="#cameras" data-ar="كاميرات PTZ والحرارية" data-en="PTZ & Thermal Cameras">كاميرات PTZ والحرارية</a></li>
+            <li><a href="#cameras" data-ar="قراءة اللوحات وبوابات ANPR" data-en="ANPR Gate Systems">قراءة اللوحات وبوابات ANPR</a></li>
+            <li><a href="#cameras" data-ar="وحدات التسجيل الشبكي NVR" data-en="Enterprise NVR & RAID">وحدات التسجيل الشبكي NVR</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-ar="المشاريع والدعم" data-en="PROJECTS & SUPPORT">المشاريع والدعم</h4>
+          <ul>
+            <li><button type="button" class="footer-link-btn" id="footer-survey-btn" data-ar="طلب معاينة هندسية للموقع" data-en="Request Engineering Site Survey">طلب معاينة هندسية للموقع</button></li>
+            <li><a href="#specs" data-ar="جدول المقارنة الفنية" data-en="Technical Comparison">جدول المقارنة الفنية</a></li>
+            <li><a href="#top" data-ar="العودة لأعلى الصفحة" data-en="Back to Top">العودة لأعلى الصفحة</a></li>
+            <li><a href="fire-alarm.html" data-ar="أنظمة الإنذار من الحريق" data-en="Fire Alarm Systems">أنظمة الإنذار من الحريق</a></li>
+            <li><a href="index.html" data-ar="موقع المجموعة" data-en="Group Website">موقع المجموعة</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-meta">
+        <span>© 2026 ABDULRAHMAN AL-SHARIF GROUP (AAG) · CCTV &amp; VIDEO SECURITY</span>
+        <span>AAG DESIGN SYSTEM V1.1.3</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================================
+       14. IN-PLACE IMAGE & TEXT STUDIO BAR + SLIDE-OVER DRAWER
+       ======================================================================== -->
+  <aside class="studio-bar" id="studio-bar" data-editor-ui aria-label="شريط وضع الصور وتخصيص الصفحة">
+    <div class="wrap studio-inner">
+      <div class="studio-status">
+        <div class="studio-mode-switch">
+          <button type="button" class="mode-btn active" id="btn-mode-edit" data-ar="✎ وضع وضع الصور" data-en="✎ Image Placement Mode">✎ وضع وضع الصور</button>
+          <button type="button" class="mode-btn" id="btn-mode-preview" data-ar="👁 معاينة الصفحة النهائية" data-en="👁 Preview Final Page">👁 معاينة الصفحة النهائية</button>
+        </div>
+        <span class="studio-hint" data-ar="اضغط على أي إطار صورة أو اسحب الصورة إليه مباشرة — الحفظ تلقائي" data-en="Click or drag an image onto any highlighted frame — auto-saved">اضغط على أي إطار صورة أو اسحب الصورة إليه مباشرة — الحفظ تلقائي</span>
+      </div>
+      <div class="studio-actions">
+        <button type="button" class="studio-btn" id="btn-open-drawer">
+          <span data-ar="أماكن الصور" data-en="Image Slots">أماكن الصور</span>
+          <span class="studio-count-pill" id="studio-progress-pill">0 / 18</span>
+        </button>
+        <button type="button" class="studio-btn primary" id="btn-export-html" data-ar="⬆ نشر الصور على الموقع" data-en="⬆ Publish Images">⬆ نشر الصور على الموقع</button>
+        <button type="button" class="studio-btn" id="btn-reset-all" data-ar="إعادة ضبط" data-en="Reset All">إعادة ضبط</button>
+      </div>
+    </div>
+  </aside>
+
+  <div class="drawer-backdrop" id="drawer-backdrop" data-editor-ui></div>
+  <aside class="aag-drawer" id="aag-drawer" data-editor-ui aria-labelledby="drawer-title">
+    <div class="drawer-head">
+      <h3 id="drawer-title" data-ar="أماكن صور أنظمة المراقبة (18 موضعاً)" data-en="CCTV Page Image Slots (18 Slots)">أماكن صور أنظمة المراقبة (18 موضعاً)</h3>
+      <button type="button" class="drawer-close" id="btn-close-drawer" aria-label="إغلاق">✕</button>
+    </div>
+    <div class="drawer-body" id="drawer-slots-container"></div>
+  </aside>
+
+  <!-- Hardware Detailed Specifications Modal -->
+  <dialog class="aag-modal" id="hw-spec-dialog" aria-labelledby="hw-modal-title">
+    <div class="modal-head">
+      <h3 id="hw-modal-title">المواصفات التفصيلية</h3>
+      <button type="button" class="modal-close" id="close-hw-dialog" aria-label="إغلاق">✕</button>
+    </div>
+    <div class="modal-body">
+      <div class="spec-modal-top">
+        <div class="spec-modal-preview" id="hw-modal-preview"></div>
+        <div>
+          <span class="device-cat-pill" id="hw-modal-cat"></span>
+          <h4 id="hw-modal-name" style="margin:10px 0 6px;font-size:18px;color:var(--ink);"></h4>
+          <p id="hw-modal-desc" style="margin:0;font-size:13.5px;color:var(--gray700);line-height:1.65;"></p>
+        </div>
+      </div>
+      <div class="spec-detail-grid" id="hw-modal-grid"></div>
+      <div class="modal-actions">
+        <button type="button" class="button-ghost" id="cancel-hw-btn" data-ar="إغلاق" data-en="Close">إغلاق</button>
+        <button type="button" class="button-red" id="hw-modal-survey-btn" data-ar="أضف واطلب معاينة للمشروع ↗" data-en="Select & Request Site Survey ↗">أضف واطلب معاينة للمشروع ↗</button>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Site Survey & Enterprise Quote Modal -->
+  <dialog class="aag-modal" id="survey-dialog" aria-labelledby="survey-dialog-title">
+    <div class="modal-head">
+      <h3 id="survey-dialog-title" data-ar="طلب معاينة هندسية وعرض سعر — أنظمة المراقبة" data-en="Engineering Site Survey & Quote — CCTV Systems">طلب معاينة هندسية وعرض سعر — أنظمة المراقبة</h3>
+      <button type="button" class="modal-close" id="close-survey-dialog" aria-label="إغلاق">✕</button>
+    </div>
+    <form class="modal-body" id="survey-form">
+      <div class="form-grid">
+        <div class="field">
+          <label for="s-name" data-ar="الاسم الكامل *" data-en="Full Name *">الاسم الكامل *</label>
+          <input type="text" id="s-name" required />
+        </div>
+        <div class="field">
+          <label for="s-org" data-ar="الجهة / الشركة *" data-en="Organization / Company *">الجهة / الشركة *</label>
+          <input type="text" id="s-org" required />
+        </div>
+      </div>
+      <div class="form-grid">
+        <div class="field">
+          <label for="s-contact" data-ar="البريد الإلكتروني أو الجوال *" data-en="Work Email or Mobile *">البريد الإلكتروني أو الجوال *</label>
+          <input type="text" id="s-contact" required dir="ltr" />
+        </div>
+        <div class="field">
+          <label for="s-facility" data-ar="نوع المنشأة *" data-en="Facility Type *">نوع المنشأة *</label>
+          <input type="text" id="s-facility" required />
+        </div>
+      </div>
+      <div class="form-grid">
+        <div class="field">
+          <label for="s-cam-count" data-ar="العدد التقديري للكاميرات *" data-en="Estimated Camera Count *">العدد التقديري للكاميرات *</label>
+          <select id="s-cam-count" required>
+            <option value="1-16" data-ar="من 1 إلى 16 كاميرا" data-en="1 – 16 Cameras">من 1 إلى 16 كاميرا</option>
+            <option value="17-64" data-ar="من 17 إلى 64 كاميرا" data-en="17 – 64 Cameras">من 17 إلى 64 كاميرا</option>
+            <option value="65-200" data-ar="من 65 إلى 200 كاميرا" data-en="65 – 200 Cameras">من 65 إلى 200 كاميرا</option>
+            <option value="200+" data-ar="أكثر من 200 كاميرا + غرفة تحكم VMS" data-en="200+ Cameras + Central VMS Room">أكثر من 200 كاميرا + غرفة تحكم VMS</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="s-retention" data-ar="فترة حفظ التسجيلات المطلوبة *" data-en="Required Video Retention *">فترة حفظ التسجيلات المطلوبة *</label>
+          <select id="s-retention" required>
+            <option value="30d" data-ar="30 يوماً" data-en="30 Days">30 يوماً</option>
+            <option value="90d" data-ar="90 يوماً" data-en="90 Days">90 يوماً</option>
+            <option value="180d" data-ar="180 يوماً (6 أشهر)" data-en="180 Days (6 Months)">180 يوماً (6 أشهر)</option>
+            <option value="365d" data-ar="365 يوماً أو حسب الاشتراط التنظيمي" data-en="365 Days / Regulatory Custom">365 يوماً أو حسب الاشتراط التنظيمي</option>
+          </select>
+        </div>
+      </div>
+      <div class="field">
+        <label for="s-items" data-ar="الكاميرات والتجهيزات المحددة لدراسة المشروع" data-en="Selected Cameras & Equipment">الكاميرات والتجهيزات المحددة لدراسة المشروع</label>
+        <input type="text" id="s-items" />
+      </div>
+      <div class="field">
+        <label for="s-notes" data-ar="موقع المشروع أو متطلبات إضافية" data-en="Project Location or Additional Notes">موقع المشروع أو متطلبات إضافية</label>
+        <textarea id="s-notes"></textarea>
+      </div>
+      <div class="modal-actions">
+        <button type="button" class="button-ghost" id="cancel-survey-btn" data-ar="إلغاء" data-en="Cancel">إلغاء</button>
+        <button type="submit" class="button-red" data-ar="إرسال طلب المعاينة ↗" data-en="Submit Survey Request ↗">إرسال طلب المعاينة ↗</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Reset Confirmation Modal -->
+  <dialog class="aag-modal" id="reset-dialog" data-editor-ui aria-labelledby="reset-dialog-title">
+    <div class="modal-head">
+      <h3 id="reset-dialog-title" data-ar="إعادة ضبط جميع الصور والنصوص؟" data-en="Reset all uploaded images and text edits?">إعادة ضبط جميع الصور والنصوص؟</h3>
+      <button type="button" class="modal-close" id="close-reset-dialog" aria-label="إغلاق">✕</button>
+    </div>
+    <div class="modal-body">
+      <p style="margin:0;font-size:14.5px;color:var(--gray700);" data-ar="سيتم مسح الصور المرفوعة والتعديلات النصية واستعادة المخططات الهندسية الافتراضية لصفحة أنظمة المراقبة." data-en="All uploaded images and text edits will be cleared and default schematics restored.">سيتم مسح الصور المرفوعة والتعديلات النصية واستعادة المخططات الهندسية الافتراضية لصفحة أنظمة المراقبة.</p>
+      <div class="modal-actions">
+        <button type="button" class="button-ghost" id="cancel-reset-btn" data-ar="إلغاء" data-en="Cancel">إلغاء</button>
+        <button type="button" class="button-red" id="confirm-reset-btn" data-ar="نعم، إعادة الضبط" data-en="Yes, Reset All">نعم، إعادة الضبط</button>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="aag-toast" id="aag-toast" role="status" aria-live="polite">
+    <strong id="toast-title">تم الحفظ</strong>
+    <span id="toast-body">تم حفظ التعديلات تلقائياً.</span>
+  </div>
+
+
+  <!-- ========================================================================
+       15. APPLICATION JAVASCRIPT
+       ======================================================================== -->
+  <script src="assets/content.js"></script>
+  <script src="assets/js/site.js"></script>
+  <script src="assets/js/cctv.js"></script>
+</body>
+</html>
