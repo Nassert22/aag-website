@@ -203,8 +203,8 @@
     projectsData.forEach(function (pr, idx) {
       list.push({
         id: pr.slotId,
-        groupAr: "صور المشاريع الثلاثة (06)",
-        groupEn: "3 Project Slots (06)",
+        groupAr: "صور المشاريع الثلاثة (07)",
+        groupEn: "3 Project Slots (07)",
         nameAr: pr.promptAr,
         nameEn: pr.promptEn,
         dims: "1840 × 1000 px",
@@ -394,14 +394,14 @@
         '<div class="drawer-dims-row"><span>صورة الواجهة الرئيسية (Hero)</span><code>1280 × 1120 px</code></div>' +
         '<div class="drawer-dims-row"><span>صورة المجموعة (01) + مركز العمليات (03)</span><code>1920 × 1000 px</code></div>' +
         '<div class="drawer-dims-row"><span>صور المنتجات الأربعة (05)</span><code>1420 × 1000 px</code></div>' +
-        '<div class="drawer-dims-row"><span>صور المشاريع الثلاثة (06)</span><code>1840 × 1000 px</code></div>' +
+        '<div class="drawer-dims-row"><span>صور المشاريع الثلاثة (07)</span><code>1840 × 1000 px</code></div>' +
         '<div class="drawer-dims-row"><span>شعارات الشركاء (PNG/SVG شفاف)</span><code>400 × 160 px</code></div>'
       : '<strong>Exact Image Dimensions Guide:</strong>' +
         '<div class="drawer-dims-row"><span>Header & Footer Logos (PNG/SVG)</span><code>480 × 100 px</code></div>' +
         '<div class="drawer-dims-row"><span>Hero Main Visual</span><code>1280 × 1120 px</code></div>' +
         '<div class="drawer-dims-row"><span>Group (01) & Control Room (03)</span><code>1920 × 1000 px</code></div>' +
         '<div class="drawer-dims-row"><span>4 Product Visuals (05)</span><code>1420 × 1000 px</code></div>' +
-        '<div class="drawer-dims-row"><span>3 Project Photos (06)</span><code>1840 × 1000 px</code></div>' +
+        '<div class="drawer-dims-row"><span>3 Project Photos (07)</span><code>1840 × 1000 px</code></div>' +
         '<div class="drawer-dims-row"><span>Partner Logos (PNG/SVG)</span><code>400 × 160 px</code></div>';
     container.appendChild(guide);
 
