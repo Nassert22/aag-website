@@ -2442,3 +2442,28 @@ dialog.aag-modal::backdrop {
   .service-row { padding-inline: 4px; }
   .service-row:nth-child(odd) { border-inline-end: 0; }
 }
+
+/* Sensor names under the smart building photo (03) */
+.sensor-legend {
+  list-style: none;
+  margin: 14px 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px 16px;
+}
+.sensor-legend li { display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; color: var(--gray700); }
+.sensor-legend svg {
+  width: 26px;
+  height: 26px;
+  flex-shrink: 0;
+  color: var(--red);
+  fill: none;
+  stroke: var(--red);
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+@media (max-width: 767px) {
+  .sensor-legend { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
