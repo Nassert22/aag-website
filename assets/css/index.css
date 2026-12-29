@@ -2454,15 +2454,16 @@ dialog.aag-modal::backdrop {
 }
 .sensor-legend li { display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; color: var(--gray700); }
 .sensor-legend i {
-  width: 34px;
-  height: 34px;
+  width: 40px;
+  height: 40px;
   flex-shrink: 0;
   display: grid;
   place-items: center;
+  border: 1.5px solid var(--ink);
   border-radius: 50%;
-  background: var(--red);
+  background: var(--white);
 }
-.sensor-legend svg { width: 21px; height: 21px; fill: var(--white); }
+.sensor-legend svg { width: 23px; height: 23px; fill: var(--ink); }
 @media (max-width: 767px) {
   .sensor-legend { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
