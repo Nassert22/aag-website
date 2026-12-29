@@ -30,7 +30,7 @@ window.AAG_CONTENT = {
           "posIndex": 0
         },
         "control-photo": {
-          "dataUrl": "assets/images/uploads/home/control-photo.webp?v=1798378419917",
+          "dataUrl": "assets/images/uploads/home/control-photo.webp?v=1798566900000",
           "fit": "cover",
           "posIndex": 2
         },
