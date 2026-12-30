@@ -31,37 +31,10 @@
     ]
   };
 
-  /* 3. Products (04) & Projects (06) Data */
-  const productsData = [
-    {
-      slotId: "solution-01",
-      eyebrowAr: "الاتصال الفوري للأعمال",
-      eyebrowEn: "TELECOM / CRITICAL COMMS",
-      glyph: "TALK-PTT",
-      sector: "telecom",
-      page: "talk-ptt.html",
-      promptAr: "صورة المنتج 01: Talk PTT",
-      promptEn: "Product 01 Visual: Talk PTT",
-      titleAr: "Talk PTT",
-      titleEn: "Talk PTT",
-      descAr: "منظومة اتصال لاسلكي فوري عبر الشبكات الخلوية وWi-Fi لربط الفرق الميدانية بغرف العمليات مع إدارة مركزية للمجموعات وتحديد المواقع.",
-      descEn: "Instant push-to-talk communications over cellular and Wi-Fi networks, linking field teams with dispatch rooms and live fleet tracking.",
-      svg: '<svg class="product-schematic-svg" viewBox="0 0 220 130" fill="none"><rect x="82" y="22" width="56" height="88" stroke="#B9BEBE" stroke-width="1.3" fill="#1E2323"/><rect x="90" y="32" width="40" height="34" stroke="#E30000" stroke-width="1.2"/><line x1="97" y1="8" x2="97" y2="22" stroke="#B9BEBE" stroke-width="2"/><circle cx="110" cy="86" r="9" stroke="#6B7272" stroke-width="1.2"/><circle cx="110" cy="86" r="3" fill="#E30000"/><path d="M58 46c-10 10-10 28 0 38M44 36c-17 17-17 41 0 58" stroke="#E30000" stroke-width="1.2" stroke-dasharray="3 3"/><path d="M162 46c10 10 10 28 0 38M176 36c17 17 17 41 0 58" stroke="#E30000" stroke-width="1.2" stroke-dasharray="3 3"/></svg>'
-    },
-    {
-      slotId: "solution-03",
-      eyebrowAr: "الطائرات بدون طيار للمؤسسات",
-      eyebrowEn: "UAS / COMMERCIAL & INDUSTRIAL",
-      glyph: "DJI ENTERPRISE",
-      sector: "drones",
-      promptAr: "صورة المنتج 02: DJI Enterprise",
-      promptEn: "Product 02 Visual: DJI Enterprise",
-      titleAr: "DJI Enterprise",
-      titleEn: "DJI Enterprise",
-      descAr: "حلول مسح جوي وفحص فني ومراقبة ميدانية للمشاريع الهندسية وخطوط البنية التحتية والمواقع الواسعة بدقة وأمان عاليين.",
-      descEn: "Enterprise unmanned aerial systems equipped for infrastructure inspection, geospatial mapping, and perimeter situational awareness.",
-      svg: '<svg class="product-schematic-svg" viewBox="0 0 220 130" fill="none"><line x1="60" y1="35" x2="160" y2="95" stroke="#B9BEBE" stroke-width="1.5"/><line x1="160" y1="35" x2="60" y2="95" stroke="#B9BEBE" stroke-width="1.5"/><rect x="94" y="51" width="32" height="28" fill="#1E2323" stroke="#E30000" stroke-width="1.4"/><circle cx="60" cy="35" r="18" stroke="#6B7272" stroke-dasharray="4 3"/><circle cx="160" cy="35" r="18" stroke="#6B7272" stroke-dasharray="4 3"/><circle cx="60" cy="95" r="18" stroke="#6B7272" stroke-dasharray="4 3"/><circle cx="160" cy="95" r="18" stroke="#6B7272" stroke-dasharray="4 3"/><circle cx="110" cy="65" r="4" fill="#E30000"/></svg>'
-    }
+  /* 3. Product image places (04) & Projects (06) data */
+  const productSlots = [
+    { id: "solution-01", ar: "Talk PTT", en: "Talk PTT" },
+    { id: "solution-03", ar: "DJI Enterprise", en: "DJI Enterprise" }
   ];
 
   const projectsData = [
@@ -118,7 +91,6 @@
 
   let currentLang = "ar";
   let isEditMode = AAG.editor;
-  let activeProductIdx = 0;
   let activeProjectIdx = 0;
   let pendingSlotId = null;
 
@@ -156,17 +128,10 @@
       { id: "thakai-building", groupAr: "الواجهة والمجموعة والتحكم", groupEn: "Hero, Group & Control", nameAr: "مبنى قسم ذكائي (02)", nameEn: "Thakai Building (02)", dims: "1500 × 1390 px", defaultFit: "contain", selector: "#control-security" }
     ];
 
-    productsData.forEach(function (p, idx) {
+    productSlots.forEach(function (p) {
       list.push({
-        id: p.slotId,
-        groupAr: "صور المنتجات الأربعة (05)",
-        groupEn: "4 Product Slots (05)",
-        nameAr: p.promptAr,
-        nameEn: p.promptEn,
-        dims: "1420 × 1000 px",
-        defaultFit: "cover",
-        selector: "#solutions",
-        productIndex: idx
+        id: p.id, groupAr: "صور المنتجات (04)", groupEn: "Product Slots (04)", nameAr: "صورة المنتج: " + p.ar, nameEn: "Product: " + p.en,
+        dims: "1420 × 1000 px", defaultFit: "cover", selector: "#solutions"
       });
     });
 
@@ -288,38 +253,10 @@
     }
   }
 
-  function renderActiveProduct() {
-    const p = productsData[activeProductIdx];
-    if (!p) return;
-
-    document.getElementById("prod-eyebrow").textContent = currentLang === "ar" ? p.eyebrowAr : p.eyebrowEn;
-    document.getElementById("prod-title").textContent = currentLang === "ar" ? p.titleAr : p.titleEn;
-    document.getElementById("prod-desc").textContent = currentLang === "ar" ? p.descAr : p.descEn;
-    document.getElementById("prod-glyph").textContent = p.glyph;
-    const pageLink = document.getElementById("prod-page");
-    pageLink.hidden = !p.page;
-    if (p.page) pageLink.setAttribute("href", p.page);
-    document.getElementById("prod-svg-holder").innerHTML = p.svg;
-    document.getElementById("prod-prompt-title").textContent = currentLang === "ar" ? p.promptAr : p.promptEn;
-
-    document.querySelectorAll(".product-tab").forEach(function (tab, idx) {
-      const selected = idx === activeProductIdx;
-      tab.setAttribute("aria-selected", selected ? "true" : "false");
-      tab.setAttribute("tabindex", selected ? "0" : "-1");
-      tab.classList.toggle("slot-filled", Boolean(appState.images[productsData[idx].slotId]));
+  function renderProducts() {
+    productSlots.forEach(function (p) {
+      applyImageToSlotElement(document.querySelector('[data-slot-id="' + p.id + '"]'), document.getElementById("custom-" + p.id), appState.images[p.id], "cover");
     });
-
-    const panel = document.getElementById("product-panel");
-    if (panel) panel.setAttribute("aria-labelledby", "ptab-" + activeProductIdx);
-
-    document.querySelectorAll("#prod-pager i").forEach(function (bar, idx) {
-      bar.classList.toggle("active", idx === activeProductIdx);
-    });
-
-    const artSlot = document.getElementById("product-art-slot");
-    const imgEl = document.getElementById("custom-solution-img");
-    artSlot.setAttribute("data-slot-id", p.slotId);
-    applyImageToSlotElement(artSlot, imgEl, appState.images[p.slotId], "cover");
   }
 
   function renderActiveProject() {
@@ -453,7 +390,7 @@
 
     renderMarquee();
     renderPartners();
-    renderActiveProduct();
+    renderProducts();
     renderActiveProject();
     renderDrawerAndProgress();
   }
@@ -520,10 +457,6 @@
       closeDrawer();
       const def = getSlotRegistry().find(function (d) { return d.id === slotId; });
       if (def) {
-        if (typeof def.productIndex === "number") {
-          activeProductIdx = def.productIndex;
-          renderActiveProduct();
-        }
         if (typeof def.projectIndex === "number") {
           activeProjectIdx = def.projectIndex;
           renderActiveProject();
@@ -672,33 +605,7 @@
   const btnExport = document.getElementById("btn-export-html");
   if (btnExport) btnExport.addEventListener("click", function () { AAG.publish(); });
 
-  /* 10. Interactive Product Tabs & Project Switcher */
-  const tablist = document.getElementById("product-tablist");
-  if (tablist) {
-    tablist.addEventListener("click", function (e) {
-      const tab = e.target.closest(".product-tab");
-      if (!tab) return;
-      activeProductIdx = Number(tab.getAttribute("data-index")) || 0;
-      renderActiveProduct();
-    });
-
-    tablist.addEventListener("keydown", function (e) {
-      const keys = ["ArrowDown", "ArrowUp", "ArrowLeft", "ArrowRight", "Home", "End"];
-      if (!keys.includes(e.key)) return;
-      e.preventDefault();
-      if (e.key === "Home") activeProductIdx = 0;
-      else if (e.key === "End") activeProductIdx = productsData.length - 1;
-      else if (e.key === "ArrowDown" || (currentLang === "ar" ? e.key === "ArrowLeft" : e.key === "ArrowRight")) {
-        activeProductIdx = (activeProductIdx + 1) % productsData.length;
-      } else {
-        activeProductIdx = (activeProductIdx - 1 + productsData.length) % productsData.length;
-      }
-      renderActiveProduct();
-      const activeBtn = document.getElementById("ptab-" + activeProductIdx);
-      if (activeBtn) activeBtn.focus();
-    });
-  }
-
+  /* 10. Project Switcher */
   document.querySelectorAll(".project-option").forEach(function (btn) {
     btn.addEventListener("click", function () {
       activeProjectIdx = Number(btn.getAttribute("data-proj")) || 0;
@@ -776,13 +683,12 @@
     if (btn && contactDialog) btn.addEventListener("click", function () { contactDialog.close(); });
   });
 
-  const prodCta = document.getElementById("prod-cta");
-  if (prodCta) {
-    prodCta.addEventListener("click", function (e) {
+  document.querySelectorAll("[data-product-inquiry]").forEach(function (link) {
+    link.addEventListener("click", function (e) {
       e.preventDefault();
-      openContact(productsData[activeProductIdx].sector);
+      openContact(link.getAttribute("data-product-inquiry"));
     });
-  }
+  });
 
   document.querySelectorAll("[data-service]").forEach(function (row) {
     row.addEventListener("click", function (e) {
