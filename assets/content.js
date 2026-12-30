@@ -35,7 +35,7 @@ window.AAG_CONTENT = {
           "posIndex": 2
         },
         "hero-visual": {
-          "dataUrl": "assets/images/uploads/home/hero-visual.webp?v=1798378419917",
+          "dataUrl": "assets/images/uploads/home/hero-visual.webp?v=1798720000000",
           "fit": "cover",
           "posIndex": 2
         },
