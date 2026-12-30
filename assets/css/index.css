@@ -684,18 +684,19 @@ html[lang="en"] .section-head h2 {
   align-items: start;
 }
 
+/* A lead sentence: it must stay quieter than the section heading above it */
 .about-statement {
-  font-size: clamp(22px, 2.8vw, 34px);
-  font-weight: 600;
-  line-height: 1.4;
-  letter-spacing: -0.015em;
+  font-size: clamp(18px, 1.75vw, 23px);
+  font-weight: 400;
+  line-height: 1.7;
   margin: 0;
   color: var(--ink);
 }
 
 .about-statement em {
   font-style: normal;
-  color: var(--red);
+  font-weight: 500;
+  color: var(--red-dark);
 }
 
 .about-detail {
@@ -1393,9 +1394,9 @@ body.clean-exported .partner-add-wrap {
 }
 
 .history-title {
-  font-size: clamp(26px, 3.3vw, 40px);
-  font-weight: 700;
-  line-height: 1.25;
+  font-size: clamp(20px, 2.2vw, 28px);
+  font-weight: 500;
+  line-height: 1.5;
   margin: 0;
   color: var(--ink);
 }
@@ -2467,3 +2468,10 @@ dialog.aag-modal::backdrop {
 @media (max-width: 767px) {
   .sensor-legend { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+
+/* Homepage headings are semi-bold (the shared default in site.css is light).
+   "main" raises the specificity because site.css loads after this file. */
+main .hero-content h1,
+main .section-head h2,
+main .contact-copy h2 { font-weight: 600; }
+.service-row strong { font-weight: 600; }
