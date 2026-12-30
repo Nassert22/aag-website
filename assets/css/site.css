@@ -58,3 +58,15 @@ svg { direction: ltr; }
 /* Green "image uploaded" dots are for the editor only */
 body:not(.edit-mode) .product-tab .pdot,
 body:not(.edit-mode) .project-option .opt-dot { display: none; }
+
+/* Light display headings on every page. Small headings, list titles and buttons keep their weight. */
+.hero-content h1,
+.product-config h1,
+.section-head h2,
+.contact-copy h2 { font-weight: 300; }
+.control-copy h3,
+.product-copy h3,
+.project-info h3,
+.feature-editorial h3,
+.vms-copy h3,
+.int-copy h3 { font-weight: 500; }

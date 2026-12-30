@@ -14,7 +14,7 @@
 | الصفحة | الملف | الحالة | المرجع من UXKIN |
 |---|---|---|---|
 | الرئيسية `index.html` | [`home.md`](home.md) | قيد الإنجاز | تصميم المجموعة نفسه |
-| ذكائي IoT `thakai-iot.html` | — | لم يُختر | — |
+| ذكائي IoT `thakai-iot.html` | [`thakai-iot.md`](thakai-iot.md) | منفّذ | [Amaterasu](https://uxkin.com/web?pack=w_6lFO2eif1jXo) |
 | أجهزة Talk PTT `talk-ptt.html` | — | لم يُختر | — |
 | جهاز TP-X1 Pro `talk-ptt-tp-x1-pro.html` | — | لم يُختر | — |
 | الكاميرات `cctv.html` | — | لم يُختر | — |

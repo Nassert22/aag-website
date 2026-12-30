@@ -3,15 +3,15 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>AAG | ذكائي IoT — مجموعة عبدالرحمن الشريف التجارية</title>
-  <meta name="description" content="منصة ذكائي IoT من مجموعة عبدالرحمن الشريف التجارية — حلول إنترنت الأشياء، ربط الأصول، إدارة الطاقة والمباني، وسلاسل التبريد.">
+  <meta name="description" content="منصة ذكائي IoT من مجموعة عبدالرحمن الشريف التجارية — مستشعرات للحرارة والدخان والجسيمات والأكسجين والغازات في شاشة واحدة، وتنبيه مبكر قبل وقوع الخطر.">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@200;300;400;500;600;700&amp;family=IBM+Plex+Sans:wght@200;300;400;500;600;700&amp;display=swap" rel="stylesheet">
 
   <link rel="icon" href="assets/images/brand/favicon.svg" type="image/svg+xml" />
-  <link rel="stylesheet" href="assets/css/thakai-iot.css" />
-  <link rel="stylesheet" href="assets/css/site.css?v=2" />
+  <link rel="stylesheet" href="assets/css/thakai-iot.css?v=2" />
+  <link rel="stylesheet" href="assets/css/site.css?v=5" />
 </head>
 <body class="preview-mode clean-exported" id="top">
   <input type="file" id="universal-file-input" accept="image/*,.svg" hidden data-editor-ui />
@@ -40,11 +40,12 @@
 
       <ul class="navlinks" id="primary-nav">
         <li><a href="index.html" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
-        <li><a href="#pillars" data-ar="منظومة ذكائي" data-en="Architecture">منظومة ذكائي</a></li>
-        <li><a href="#solutions" data-ar="الحلول الذكية" data-en="Solutions">الحلول الذكية</a></li>
-        <li><a href="#platform" data-ar="منصة التحكم" data-en="Command Platform">منصة التحكم</a></li>
-        <li><a href="#hardware" data-ar="الأجهزة والمستشعرات" data-en="Hardware">الأجهزة والمستشعرات</a></li>
-        <li><a href="#specs" data-ar="المواصفات" data-en="Specifications">المواصفات</a></li>
+        <li><a href="#solutions" data-ar="الحلول" data-en="Solutions">الحلول</a></li>
+        <li><a href="#how" data-ar="كيف يعمل" data-en="How It Works">كيف يعمل</a></li>
+        <li><a href="#uses" data-ar="الاستخدامات" data-en="Use Cases">الاستخدامات</a></li>
+        <li><a href="#sectors" data-ar="القطاعات" data-en="Sectors">القطاعات</a></li>
+        <li><a href="#platform" data-ar="المنصة" data-en="Platform">المنصة</a></li>
+        <li><a href="#devices" data-ar="الأجهزة" data-en="Devices">الأجهزة</a></li>
       </ul>
 
       <div class="navtools">
@@ -55,417 +56,153 @@
     </nav>
   </header>
 
-  <!-- 3. BREADCRUMB BAR -->
-  <div class="breadcrumb-bar">
-    <div class="wrap breadcrumb-inner">
-      <nav class="crumbs" aria-label="مسار الصفحة">
-        <a href="index.html" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
-        <span>›</span>
-        <a href="index.html#solutions" data-ar="المنتجات" data-en="Products">المنتجات</a>
-        <span>›</span>
-        <strong data-ar="ذكائي IoT — إنترنت الأشياء" data-en="Thakai IoT">ذكائي IoT — إنترنت الأشياء</strong>
-      </nav>
-      <span class="status-pill">
-        <i></i>
-        <span data-ar="منظومة إنترنت الأشياء والتشغيل الذكي" data-en="Enterprise IoT &amp; Smart Operations">منظومة إنترنت الأشياء والتشغيل الذكي</span>
-      </span>
-    </div>
-  </div>
-
-  <main id="main-content">
-    <!-- 4. HERO SECTION -->
-    <section class="hero">
-      <div class="wrap hero-grid">
-        <div class="hero-content reveal">
-          <div class="eyebrow" data-ar="ذكائي · منظومة إنترنت الأشياء للمؤسسات" data-en="Thakai · Enterprise IoT Ecosystem">ذكائي · منظومة إنترنت الأشياء للمؤسسات</div>
-
-          <h1 data-editable-key="hero-title" data-html-ar="منصة &lt;span&gt;ذكائي&lt;/span&gt; لربط الأصول والتشغيل الذكي." data-html-en="&lt;span&gt;Thakai&lt;/span&gt; IoT Platform for Connected Assets &amp; Smart Operations." spellcheck="false">منصة <span>ذكائي</span> لربط الأصول والتشغيل الذكي.</h1>
-
-          <p class="hero-copy" data-editable-key="hero-copy" data-ar="منظومة متكاملة تربط المستشعرات الميدانية وبوابات الاتصال بلوحات تحليل لحظية، لتحويل بيانات المباني والطاقة والأساطيل وسلاسل التبريد إلى قرارات تشغيلية دقيقة على مدار الساعة." data-en="An integrated ecosystem connecting field sensors and multi-network gateways to live analytical dashboards—turning building, energy, fleet, and cold-chain telemetry into precise 24/7 operational decisions." spellcheck="false">منظومة متكاملة تربط المستشعرات الميدانية وبوابات الاتصال بلوحات تحليل لحظية، لتحويل بيانات المباني والطاقة والأساطيل وسلاسل التبريد إلى قرارات تشغيلية دقيقة على مدار الساعة.</p>
-
-          <div class="hero-actions">
-            <a href="#solutions" class="button-red" data-ar="استكشف حلول ذكائي" data-en="Explore Thakai Solutions">استكشف حلول ذكائي</a>
-            <a href="#hardware" class="text-link">
-              <span data-ar="استعرض البوابات والمستشعرات" data-en="View Gateways &amp; Sensors">استعرض البوابات والمستشعرات</span>
-              <span aria-hidden="true">↗</span>
-            </a>
-          </div>
-
-          <div class="hero-meta">
-            <div>
-              <b>01</b>
-              <span data-ar="استشعار وقياس لحظي للأصول" data-en="Real-time asset telemetry">استشعار وقياس لحظي للأصول</span>
-            </div>
-            <div>
-              <b>02</b>
-              <span data-ar="تنبيهات استباقية وصيانة تنبؤية" data-en="Proactive alerts &amp; predictive maintenance">تنبيهات استباقية وصيانة تنبؤية</span>
-            </div>
-            <div>
-              <b>03</b>
-              <span data-ar="استضافة سحابية أو محلية داخل المنشأة" data-en="Cloud or on-premise enterprise hosting">استضافة سحابية أو محلية داخل المنشأة</span>
-            </div>
-          </div>
+  <main id="main-content" class="tk">
+    <!-- 1. HERO -->
+    <section class="tk-hero tk-dark" id="hero">
+      <div class="wrap tk-hero-grid">
+        <div class="tk-hero-art" data-slot-id="tk-hero">
+          <svg class="tk-orbits" viewBox="0 0 800 800" aria-hidden="true"><circle cx="400" cy="400" r="390"/><circle cx="400" cy="400" r="280"/><circle cx="250" cy="330" r="200"/><circle cx="560" cy="470" r="200"/><circle class="arc" cx="400" cy="400" r="390" pathLength="100"/></svg>
+          <img src="assets/images/thakai/hero.webp" alt="مجسم مبنى ذكي بخمسة أدوار تراقبه المستشعرات" width="1500" height="1389" fetchpriority="high" data-slot-img="tk-hero"><span class="slot-size-pill" data-editor-ui>1500 × 1390 px</span><div class="slot-toolbar" data-editor-ui><button type="button" class="slot-btn" data-action="upload" data-ar="تغيير الصورة" data-en="Replace">تغيير الصورة</button><button type="button" class="slot-btn" data-action="reset" data-ar="استعادة الأصل" data-en="Restore">استعادة الأصل</button></div>
         </div>
+        <div class="tk-hero-copy">
+          <img class="tk-logo" src="assets/images/thakai/thakai-logo-light.webp" alt="ذكائي — Internet of Things" width="280" height="560">
+          <nav class="tk-crumbs" aria-label="مسار الصفحة"><a href="index.html" data-ar="الرئيسية" data-en="Home">الرئيسية</a><span aria-hidden="true">/</span><a href="index.html#control-security" data-ar="الحلول" data-en="Solutions">الحلول</a><span aria-hidden="true">/</span><span aria-current="page" data-ar="ذكائي" data-en="Thakai">ذكائي</span></nav>
+          <h1 data-editable-key="tk-hero-h1-1" data-ar="مبنى يستشعر الخطر قبل حدوثه." data-en="A building that senses risk before it happens.">مبنى يستشعر الخطر قبل حدوثه.</h1>
+          <p class="tk-lead" data-editable-key="tk-hero-p-1" data-ar="ذكائي منصة سعودية متكاملة لمراقبة وإدارة المباني الذكية." data-en="Thakai is an integrated Saudi platform for monitoring and managing smart buildings.">ذكائي منصة سعودية متكاملة لمراقبة وإدارة المباني الذكية.</p>
+          <div class="tk-actions"><button type="button" class="button-red" data-quote data-ar="اطلب عرضاً توضيحياً" data-en="Request a Demo">اطلب عرضاً توضيحياً</button><a class="tk-link" href="#solutions" data-ar="استكشف 15 حلاً" data-en="Explore 15 solutions">استكشف 15 حلاً</a></div>
+        </div>
+      </div>
+    </section>
 
-        <!-- Slot 2: hero-thakai (1280 × 1120 px · 8:7) -->
-        <div class="hero-visual reveal" data-slot-id="hero-thakai" tabindex="0">
-              <span class="slot-upload-cue" data-editor-ui data-ar="+ رفع صورة" data-en="+ Upload Image">+ رفع صورة</span>
-              <div class="slot-toolbar" data-editor-ui>
-                <button type="button" class="slot-btn" data-action="upload" data-ar="تغيير" data-en="Replace">تغيير</button>
-                <button type="button" class="slot-btn" data-action="fit" data-ar="احتواء / ملء" data-en="Fit">احتواء / ملء</button>
-                <button type="button" class="slot-btn" data-action="reset" data-ar="حذف" data-en="Remove">حذف</button>
-              </div>
-              <span class="slot-size-pill" data-editor-ui>1280 × 1120 px</span>
-          <span class="fig-counter" data-ar="منظومة ذكائي / 01" data-en="THAKAI IOT CORE / 01">منظومة ذكائي / 01</span>
+    <!-- 2. STATEMENT + CIRCLE INTO THE BUILDING -->
+    <section class="tk-pin tk-intro" id="intro" data-pin="intro">
+      <div class="tk-stage">
+        <div class="wrap tk-statement"><p data-words data-ar="ذكائي يجمع قراءات المبنى في شاشة واحدة، وينبّه فريقك قبل أن يتحول التغيّر إلى خطر." data-en="Thakai brings the building’s readings onto one screen, and alerts your team before a change becomes a risk.">ذكائي يجمع قراءات المبنى في شاشة واحدة، وينبّه فريقك قبل أن يتحول التغيّر إلى خطر.</p></div>
+        <svg class="tk-seed" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="98"/><circle cx="100" cy="100" r="84"/><circle class="arc" cx="100" cy="100" r="98" pathLength="100"/></svg>
+        <div class="tk-portal tk-dark"><div class="tk-portal-in">
+          <div class="tk-room" data-slot-id="tk-room"><img src="assets/images/thakai/room.webp" alt="مكتب بأجهزة استشعار صغيرة على السقف والجدران" width="1500" height="1013" data-slot-img="tk-room"><i style="--x:34.8%;--y:16.3%"></i><i style="--x:46.9%;--y:17.8%"></i><i style="--x:40.2%;--y:51%"></i><i style="--x:83.1%;--y:50.8%"></i><i style="--x:93%;--y:63.4%"></i><span class="slot-size-pill" data-editor-ui>1500 × 1010 px</span><div class="slot-toolbar" data-editor-ui><button type="button" class="slot-btn" data-action="upload" data-ar="تغيير الصورة" data-en="Replace">تغيير الصورة</button><button type="button" class="slot-btn" data-action="reset" data-ar="استعادة الأصل" data-en="Restore">استعادة الأصل</button></div></div>
+          <p class="tk-room-cap" data-editable-key="tk-intro-p-1" data-ar="أجهزة صغيرة في السقف والجدران، تراقب ما لا تراه العين." data-en="Small devices on ceilings and walls, watching what the eye cannot see.">أجهزة صغيرة في السقف والجدران، تراقب ما لا تراه العين.</p>
+        </div></div>
+      </div>
+    </section>
 
-          <img class="slot-custom-img" id="custom-hero-thakai" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="منصة ذكائي IoT">
-
-          <!-- Isometric Engineering Schematic: Thakai Core + 4 Satellite Telemetry Nodes -->
-          <svg class="diagram" viewBox="0 0 640 560" role="img" aria-label="مخطط منظومة ذكائي لإنترنت الأشياء">
-            <defs>
-              <pattern id="iot-grid" width="24" height="24" patternUnits="userSpaceOnUse">
-                <path d="M24 0H0V24" fill="none" stroke="#B9BEBE" stroke-width=".6" opacity=".55"></path>
-              </pattern>
-            </defs>
-            <rect x="52" y="42" width="536" height="476" fill="url(#iot-grid)"></rect>
-
-            <!-- Isometric Base Platform -->
-            <polygon points="320,170 495,270 320,370 145,270" fill="#E4E7E7" stroke="#6B7272" stroke-width="1.3"></polygon>
-            <polygon points="320,198 446,270 320,342 194,270" fill="#1E2323"></polygon>
-
-            <!-- Central Red Thakai Core Cube -->
-            <polygon points="320,180 384,217 320,254 256,217" fill="#E30000"></polygon>
-            <polygon points="256,217 320,254 320,318 256,281" fill="#B00000"></polygon>
-            <polygon points="384,217 320,254 320,318 384,281" fill="#8F0F0F"></polygon>
-            <polyline points="256,217 320,180 384,217 384,281 320,318 256,281 256,217" fill="none" stroke="#FFFFFF" stroke-width="1"></polyline>
-            <circle cx="320" cy="217" r="5" fill="#FFFFFF"></circle>
-
-            <!-- CAD Data Pathways to 4 Satellite Modules -->
-            <g stroke="#E30000" stroke-width="1.6" stroke-dasharray="5 4" fill="none">
-              <path d="M256 217 L136 145"></path>
-              <path d="M384 217 L504 145"></path>
-              <path d="M256 281 L136 392"></path>
-              <path d="M384 281 L504 392"></path>
-            </g>
-
-            <!-- 4 Satellite Telemetry Nodes -->
-            <g fill="#FFFFFF" stroke="#1E2323" stroke-width="1.5">
-              <rect x="64" y="108" width="128" height="58"></rect>
-              <rect x="448" y="108" width="128" height="58"></rect>
-              <rect x="64" y="372" width="128" height="58"></rect>
-              <rect x="448" y="372" width="128" height="58"></rect>
-            </g>
-            <g fill="#E30000">
-              <rect x="64" y="108" width="5" height="58"></rect>
-              <rect x="448" y="108" width="5" height="58"></rect>
-              <rect x="64" y="372" width="5" height="58"></rect>
-              <rect x="448" y="372" width="5" height="58"></rect>
-            </g>
-            <g font-family="IBM Plex Sans, monospace" font-size="10.5" font-weight="700" fill="#1E2323" text-anchor="middle">
-              <text x="130" y="135">ENERGY &amp; BMS</text>
-              <text x="130" y="151" font-size="9" fill="#6B7272">MODBUS · LORA</text>
-              <text x="514" y="135">FLEET &amp; ASSETS</text>
-              <text x="514" y="151" font-size="9" fill="#6B7272">GPS · BLE · 5G</text>
-              <text x="130" y="399">ENV &amp; SAFETY</text>
-              <text x="130" y="415" font-size="9" fill="#6B7272">IP67 SENSORS</text>
-              <text x="514" y="399">CLOUD &amp; EDGE</text>
-              <text x="514" y="415" font-size="9" fill="#6B7272">MQTT · REST API</text>
-            </g>
+    <!-- 3. FIFTEEN SOLUTIONS -->
+    <section class="tk-pin tk-sensors tk-dark" id="solutions" data-pin="solutions">
+      <div class="tk-stage">
+        <div class="wrap tk-sensors-grid">
+          <div class="tk-sensors-copy">
+            <h2 class="tk-h2" data-editable-key="tk-solutions-h2-1" data-ar="15 حلاً جاهزاً على منصة واحدة." data-en="15 ready solutions on one platform.">15 حلاً جاهزاً على منصة واحدة.</h2>
+            <div class="tk-tabs"><button type="button" data-goto="0" data-group="0"><span data-ar="المباني الذكية" data-en="Smart Buildings">المباني الذكية</span><b>7</b></button><button type="button" data-goto="7" data-group="1"><span data-ar="الصناعة والطاقة" data-en="Industry &amp; Energy">الصناعة والطاقة</span><b>4</b></button><button type="button" data-goto="11" data-group="2"><span data-ar="المدن والزراعة" data-en="Cities &amp; Agriculture">المدن والزراعة</span><b>4</b></button></div>
+            <div class="tk-sensor-list">
+            <article class="tk-sensor" data-step="0" data-group="0"><span class="tk-count">01 <i>/ 15</i></span><h3 data-editable-key="tk-solutions-h3-1" data-ar="جودة الهواء الداخلي" data-en="Indoor Air Quality">جودة الهواء الداخلي</h3><p data-editable-key="tk-solutions-p-1" data-ar="نقيس جودة الهواء في كل غرفة وطابق، وننبّه فور ارتفاع ثاني أكسيد الكربون أو الملوثات." data-en="We measure air quality in every room and floor, and alert the moment CO₂ or pollutants rise.">نقيس جودة الهواء في كل غرفة وطابق، وننبّه فور ارتفاع ثاني أكسيد الكربون أو الملوثات.</p><p class="tk-models" dir="ltr">AM102 · AM103 · AM307 · AM319</p><a class="tk-link" target="_blank" rel="noopener" href="https://thakai.sa/solutions/indoor-air-quality/" data-href-ar="https://thakai.sa/solutions/indoor-air-quality/" data-href-en="https://thakai.sa/en/solutions/indoor-air-quality/"><span data-ar="تفاصيل الحل ↗" data-en="Solution details ↗">تفاصيل الحل ↗</span></a></article>
+            <article class="tk-sensor" data-step="1" data-group="0"><span class="tk-count">02 <i>/ 15</i></span><h3 data-editable-key="tk-solutions-h3-2" data-ar="عدّ الزوار وتحليل الحركة" data-en="People Counting &amp; Footfall">عدّ الزوار وتحليل الحركة</h3><p data-editable-key="tk-solutions-p-2" data-ar="اعرف كم زائراً يدخل كل فرع ومدخل، وفي أي ساعة، وكم يبقى." data-en="Know how many visitors enter each branch and entrance, at what hour and for how long.">اعرف كم زائراً يدخل كل فرع ومدخل، وفي أي ساعة، وكم يبقى.</p><p class="tk-models" dir="ltr">VS125 · VS126 · VS133 · VS350</p><a class="tk-link" target="_blank" rel="noopener" href="https://thakai.sa/solutions/people-counting/" data-href-ar="https://thakai.sa/solutions/people-counting/" data-href-en="https://thakai.sa/en/solutions/people-counting/"><span data-ar="تفاصيل الحل ↗" data-en="Solution details ↗">تفاصيل الحل ↗</span></a></article>
+            <article class="tk-sensor" data-step="2" data-group="0"><span class="tk-count">03 <i>/ 15</i></span><h3 data-editable-key="tk-solutions-h3-3" data-ar="المكاتب الذكية وإشغال المساحات" data-en="Smart Office &amp; Space Occupancy">المكاتب الذكية وإشغال المساحات</h3><p data-editable-key="tk-solutions-p-3" data-ar="نقيس الإشغال لحظياً لتقليل المساحات المهدرة، وإطفاء التكييف والإنارة في الأماكن الفارغة." data-en="We measure occupancy live to cut wasted space and switch off AC and lighting in empty areas.">نقيس الإشغال لحظياً لتقليل المساحات المهدرة، وإطفاء التكييف والإنارة في الأماكن الفارغة.</p><p class="tk-models" dir="ltr">VS121 · VS341 · VS370 · DS3604</p><a class="tk-link" target="_blank" rel="noopener" href="https://thakai.sa/solutions/smart-office/" data-href-ar="https://thakai.sa/solutions/smart-office/" data-href-en="https://thakai.sa/en/solutions/smart-office/"><span data-ar="تفاصيل الحل ↗" data-en="Solution details ↗">تفاصيل الحل ↗</span></a></article>
+            <article class="tk-sensor" data-step="3" data-group="0"><span class="tk-count">04 <i>/ 15</i></span><h3 data-editable-key="tk-solutions-h3-4" data-ar="الحمامات الذكية" data-en="Smart Restroom">الحمامات الذكية</h3><p data-editable-key="tk-solutions-p-4" data-ar="نعرف الإشغال والروائح ومستوى المستهلكات، فيصل فريق النظافة في الوقت الصحيح." data-en="We track occupancy, odour and consumables, so the cleaning team arrives at the right time.">نعرف الإشغال والروائح ومستوى المستهلكات، فيصل فريق النظافة في الوقت الصحيح.</p><p class="tk-models" dir="ltr">VS330 · GS301 · WS201 · WS101</p><a class="tk-link" target="_blank" rel="noopener" href="https://thakai.sa/solutions/smart-restroom/" data-href-ar="https://thakai.sa/solutions/smart-restroom/" data-href-en="https://thakai.sa/en/solutions/smart-restroom/"><span data-ar="تفاصيل الحل ↗" data-en="Solution details ↗">تفاصيل الحل ↗</span></a></article>
+            <article class="tk-sensor" data-step="4" data-group="0"><span class="tk-count">05 <i>/ 15</i></span><h3 data-editable-key="tk-solutions-h3-5" data-ar="كشف التسرب وحماية المنشآت" data-en="Leak Detection &amp; Facility Protection">كشف التسرب وحماية المنشآت</h3><p data-editable-key="tk-solutions-p-5" data-ar="نكشف الماء فور ظهوره، ونراقب ضغط الأنابيب، ونغلق الصمام تلقائياً." data-en="We detect water the moment it appears, watch pipe pressure and close the valve automatically.">نكشف الماء فور ظهوره، ونراقب ضغط الأنابيب، ونغلق الصمام تلقائياً.</p><p class="tk-models" dir="ltr">EM300-SLD · WS303 · EM500-PP · UC51x</p><a class="tk-link" target="_blank" rel="noopener" href="https://thakai.sa/solutions/leak-detection/" data-href-ar="https://thakai.sa/solutions/leak-detection/" data-href-en="https://thakai.sa/en/solutions/leak-detection/"><span data-ar="تفاصيل الحل ↗" data-en="Solution details ↗">تفاصيل الحل ↗</span></a></article>
+            <article class="tk-sensor" data-step="5" data-group="0"><span class="tk-count">06 <i>/ 15</i></span><h3 data-editable-key="tk-solutions-h3-6" data-ar="التحكم الذكي في التكييف والإنارة" data-en="Smart HVAC &amp; Lighting Control">التحكم الذكي في التكييف والإنارة</h3><p data-editable-key="tk-solutions-p-6" data-ar="نتحكم في المكيفات والإنارة مركزياً، بجداول تشغيل وإطفاء تلقائي عند خلو المكان." data-en="We control AC and lighting centrally, with schedules and automatic switch-off when a space is empty.">نتحكم في المكيفات والإنارة مركزياً، بجداول تشغيل وإطفاء تلقائي عند خلو المكان.</p><p class="tk-models" dir="ltr">UC701 · UC722 · WT201 · WS558</p><a class="tk-link" target="_blank" rel="noopener" href="https://thakai.sa/solutions/hvac-lighting/" data-href-ar="https://thakai.sa/solutions/hvac-lighting/" data-href-en="https://thakai.sa/en/solutions/hvac-lighting/"><span data-ar="تفاصيل الحل ↗" data-en="Solution details ↗">تفاصيل الحل ↗</span></a></article>
+            <article class="tk-sensor" data-step="6" data-group="0"><span class="tk-count">07 <i>/ 15</i></span><h3 data-editable-key="tk-solutions-h3-7" data-ar="الرعاية الصحية والسلامة" data-en="Healthcare &amp; Safety">الرعاية الصحية والسلامة</h3><p data-editable-key="tk-solutions-p-7" data-ar="كشف السقوط في الغرف والحمامات، وأزرار طلب المساعدة، وكشف التدخين الإلكتروني." data-en="Fall detection in rooms and restrooms, call-for-help buttons, and vape detection.">كشف السقوط في الغرف والحمامات، وأزرار طلب المساعدة، وكشف التدخين الإلكتروني.</p><p class="tk-models" dir="ltr">VS373 · WS101 · GS601 · AM307</p><a class="tk-link" target="_blank" rel="noopener" href="https://thakai.sa/solutions/healthcare-safety/" data-href-ar="https://thakai.sa/solutions/healthcare-safety/" data-href-en="https://thakai.sa/en/solutions/healthcare-safety/"><span data-ar="تفاصيل الحل ↗" data-en="Solution details ↗">تفاصيل الحل ↗</span></a></article>
+            <article class="tk-sensor" data-step="7" data-group="1"><span class="tk-count">08 <i>/ 15</i></span><h3 data-editable-key="tk-solutions-h3-8" data-ar="مراقبة الطاقة والعدادات الذكية" data-en="Energy Monitoring &amp; Smart Metering">مراقبة الطاقة والعدادات الذكية</h3><p data-editable-key="tk-solutions-p-8" data-ar="نقيس تيار الخطوط والمعدات دون قطع الكهرباء، ونحوّل العدادات القائمة إلى ذكية." data-en="We measure line and equipment current without cutting power, and make existing meters smart.">نقيس تيار الخطوط والمعدات دون قطع الكهرباء، ونحوّل العدادات القائمة إلى ذكية.</p><p class="tk-models" dir="ltr">CT10x · CT3xx · EM300-DI · UC100</p><a class="tk-link" target="_blank" rel="noopener" href="https://thakai.sa/solutions/energy-metering/" data-href-ar="https://thakai.sa/solutions/energy-metering/" data-href-en="https://thakai.sa/en/solutions/energy-metering/"><span data-ar="تفاصيل الحل ↗" data-en="Solution details ↗">تفاصيل الحل ↗</span></a></article>
+            <article class="tk-sensor" data-step="8" data-group="1"><span class="tk-count">09 <i>/ 15</i></span><h3 data-editable-key="tk-solutions-h3-9" data-ar="الحرارة والرطوبة وسلاسل التبريد" data-en="Temperature, Humidity &amp; Cold Chain">الحرارة والرطوبة وسلاسل التبريد</h3><p data-editable-key="tk-solutions-p-9" data-ar="سجل حرارة على مدار الساعة، مع إنذار فوري عند الخروج عن المدى قبل أن تتلف البضاعة." data-en="A round-the-clock temperature record, with an instant alarm before goods spoil.">سجل حرارة على مدار الساعة، مع إنذار فوري عند الخروج عن المدى قبل أن تتلف البضاعة.</p><p class="tk-models" dir="ltr">EM300-TH · TS101 · TS201 · TS60x</p><a class="tk-link" target="_blank" rel="noopener" href="https://thakai.sa/solutions/cold-chain/" data-href-ar="https://thakai.sa/solutions/cold-chain/" data-href-en="https://thakai.sa/en/solutions/cold-chain/"><span data-ar="تفاصيل الحل ↗" data-en="Solution details ↗">تفاصيل الحل ↗</span></a></article>
+            <article class="tk-sensor" data-step="9" data-group="1"><span class="tk-count">10 <i>/ 15</i></span><h3 data-editable-key="tk-solutions-h3-10" data-ar="مراقبة الخزانات والمستويات" data-en="Tank &amp; Level Monitoring">مراقبة الخزانات والمستويات</h3><p data-editable-key="tk-solutions-p-10" data-ar="مستوى كل خزان مياه أو وقود لحظياً، مع تنبيه قبل النفاد أو الفيضان." data-en="The live level of every water or fuel tank, with alerts before it runs dry or overflows.">مستوى كل خزان مياه أو وقود لحظياً، مع تنبيه قبل النفاد أو الفيضان.</p><p class="tk-models" dir="ltr">EM400-MUD · EM41x-RDL · EM500-SWL</p><a class="tk-link" target="_blank" rel="noopener" href="https://thakai.sa/solutions/tank-level/" data-href-ar="https://thakai.sa/solutions/tank-level/" data-href-en="https://thakai.sa/en/solutions/tank-level/"><span data-ar="تفاصيل الحل ↗" data-en="Solution details ↗">تفاصيل الحل ↗</span></a></article>
+            <article class="tk-sensor" data-step="10" data-group="1"><span class="tk-count">11 <i>/ 15</i></span><h3 data-editable-key="tk-solutions-h3-11" data-ar="مراقبة المعدات الصناعية" data-en="Industrial Equipment Monitoring">مراقبة المعدات الصناعية</h3><p data-editable-key="tk-solutions-p-11" data-ar="نربط المعدات القائمة وأنظمة PLC دون تغييرها، لمراقبة حالتها والتنبؤ بالأعطال." data-en="We connect existing machines and PLCs without changing them, to watch their condition and predict failures.">نربط المعدات القائمة وأنظمة PLC دون تغييرها، لمراقبة حالتها والتنبؤ بالأعطال.</p><p class="tk-models" dir="ltr">UC300 · UC100 · CT10x · EM320-TILT</p><a class="tk-link" target="_blank" rel="noopener" href="https://thakai.sa/solutions/industrial-equipment/" data-href-ar="https://thakai.sa/solutions/industrial-equipment/" data-href-en="https://thakai.sa/en/solutions/industrial-equipment/"><span data-ar="تفاصيل الحل ↗" data-en="Solution details ↗">تفاصيل الحل ↗</span></a></article>
+            <article class="tk-sensor" data-step="11" data-group="2"><span class="tk-count">12 <i>/ 15</i></span><h3 data-editable-key="tk-solutions-h3-12" data-ar="إدارة النفايات الذكية" data-en="Smart Waste Management">إدارة النفايات الذكية</h3><p data-editable-key="tk-solutions-p-12" data-ar="اجمع الحاويات حين تمتلئ فقط، لتقليل الرحلات والوقود والطفح." data-en="Collect bins only when they are full, cutting trips, fuel and overflow.">اجمع الحاويات حين تمتلئ فقط، لتقليل الرحلات والوقود والطفح.</p><p class="tk-models" dir="ltr">EM400-TLD · EM400-MUD</p><a class="tk-link" target="_blank" rel="noopener" href="https://thakai.sa/solutions/smart-waste/" data-href-ar="https://thakai.sa/solutions/smart-waste/" data-href-en="https://thakai.sa/en/solutions/smart-waste/"><span data-ar="تفاصيل الحل ↗" data-en="Solution details ↗">تفاصيل الحل ↗</span></a></article>
+            <article class="tk-sensor" data-step="12" data-group="2"><span class="tk-count">13 <i>/ 15</i></span><h3 data-editable-key="tk-solutions-h3-13" data-ar="شبكات المياه الذكية" data-en="Smart Water Networks">شبكات المياه الذكية</h3><p data-editable-key="tk-solutions-p-13" data-ar="قراءة العدادات عن بُعد، ومراقبة الضغط والمنسوب، والتحكم في الصمامات من شاشة واحدة." data-en="Read meters remotely, watch pressure and levels, and control valves from one screen.">قراءة العدادات عن بُعد، ومراقبة الضغط والمنسوب، والتحكم في الصمامات من شاشة واحدة.</p><p class="tk-models" dir="ltr">EM300-DI · EM500-PP · EM500-SWL · UC51x</p><a class="tk-link" target="_blank" rel="noopener" href="https://thakai.sa/solutions/smart-water/" data-href-ar="https://thakai.sa/solutions/smart-water/" data-href-en="https://thakai.sa/en/solutions/smart-water/"><span data-ar="تفاصيل الحل ↗" data-en="Solution details ↗">تفاصيل الحل ↗</span></a></article>
+            <article class="tk-sensor" data-step="13" data-group="2"><span class="tk-count">14 <i>/ 15</i></span><h3 data-editable-key="tk-solutions-h3-14" data-ar="الزراعة والري الذكي" data-en="Smart Agriculture &amp; Irrigation">الزراعة والري الذكي</h3><p data-editable-key="tk-solutions-p-14" data-ar="ري حسب حاجة التربة الفعلية، وبيوت محمية ومزارع دواجن تُدار بالبيانات." data-en="Irrigation by real soil need, and greenhouses and poultry farms run on data.">ري حسب حاجة التربة الفعلية، وبيوت محمية ومزارع دواجن تُدار بالبيانات.</p><p class="tk-models" dir="ltr">EM500-SMTC · WTS506 · EM500-CO2 · UC51x</p><a class="tk-link" target="_blank" rel="noopener" href="https://thakai.sa/solutions/smart-agriculture/" data-href-ar="https://thakai.sa/solutions/smart-agriculture/" data-href-en="https://thakai.sa/en/solutions/smart-agriculture/"><span data-ar="تفاصيل الحل ↗" data-en="Solution details ↗">تفاصيل الحل ↗</span></a></article>
+            <article class="tk-sensor" data-step="14" data-group="2"><span class="tk-count">15 <i>/ 15</i></span><h3 data-editable-key="tk-solutions-h3-15" data-ar="المدن الذكية والبيئة" data-en="Smart City &amp; Environment">المدن الذكية والبيئة</h3><p data-editable-key="tk-solutions-p-15" data-ar="بيانات لحظية عن الطقس والضجيج وجودة الهواء ومنسوب السيول." data-en="Live data on weather, noise, air quality and flood levels.">بيانات لحظية عن الطقس والضجيج وجودة الهواء ومنسوب السيول.</p><p class="tk-models" dir="ltr">WTS506 · WS302 · EM41x-RDL · AT101</p><a class="tk-link" target="_blank" rel="noopener" href="https://thakai.sa/solutions/smart-city/" data-href-ar="https://thakai.sa/solutions/smart-city/" data-href-en="https://thakai.sa/en/solutions/smart-city/"><span data-ar="تفاصيل الحل ↗" data-en="Solution details ↗">تفاصيل الحل ↗</span></a></article>
+            </div>
+            <div class="tk-dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          </div>
+          <svg class="tk-rosette" viewBox="30 30 540 540" aria-hidden="true">
+            <g class="tk-petal" data-step="0"><circle class="base" cx="300.0" cy="150.0" r="112"/><circle class="arc" cx="300.0" cy="150.0" r="112" pathLength="100" transform="rotate(-90.0 300.0 150.0)"/><circle class="hit" cx="300.0" cy="83.0" r="42"/><svg x="279.0" y="62.0" width="42" height="42" viewBox="0 0 256 256"><path d="M182,184a30,30,0,0,1-30,30c-12.9,0-25.36-8.38-29.63-19.92a6,6,0,0,1,11.26-4.16C136.13,196.69,144.2,202,152,202a18,18,0,0,0,0-36H40a6,6,0,0,1,0-12H152A30,30,0,0,1,182,184ZM150,72a30,30,0,0,0-30-30c-12.9,0-25.36,8.38-29.63,19.92a6,6,0,1,0,11.26,4.16C104.13,59.31,112.2,54,120,54a18,18,0,0,1,0,36H24a6,6,0,0,0,0,12h96A30,30,0,0,0,150,72Zm58,2c-12.9,0-25.36,8.38-29.63,19.92a6,6,0,1,0,11.26,4.16C192.13,91.31,200.2,86,208,86a18,18,0,0,1,0,36H32a6,6,0,0,0,0,12H208a30,30,0,0,0,0-60Z"/></svg></g>
+            <g class="tk-petal" data-step="1"><circle class="base" cx="239.0" cy="163.0" r="112"/><circle class="arc" cx="239.0" cy="163.0" r="112" pathLength="100" transform="rotate(-114.0 239.0 163.0)"/><circle class="hit" cx="211.7" cy="101.8" r="42"/><svg x="190.7" y="80.8" width="42" height="42" viewBox="0 0 256 256"><path d="M243.6,148.8a6,6,0,0,1-8.4-1.2A53.58,53.58,0,0,0,192,126a6,6,0,0,1,0-12,26,26,0,1,0-25.18-32.5,6,6,0,0,1-11.62-3,38,38,0,1,1,59.91,39.63A65.69,65.69,0,0,1,244.8,140.4,6,6,0,0,1,243.6,148.8ZM189.19,213a6,6,0,0,1-2.19,8.2,5.9,5.9,0,0,1-3,.81,6,6,0,0,1-5.2-3,59,59,0,0,0-101.62,0,6,6,0,1,1-10.38-6A70.1,70.1,0,0,1,103,182.55a46,46,0,1,1,50.1,0A70.1,70.1,0,0,1,189.19,213ZM128,178a34,34,0,1,0-34-34A34,34,0,0,0,128,178ZM70,120a6,6,0,0,0-6-6A26,26,0,1,1,89.18,81.49a6,6,0,1,0,11.62-3,38,38,0,1,0-59.91,39.63A65.69,65.69,0,0,0,11.2,140.4a6,6,0,1,0,9.6,7.2A53.58,53.58,0,0,1,64,126,6,6,0,0,0,70,120Z"/></svg></g>
+            <g class="tk-petal" data-step="2"><circle class="base" cx="188.5" cy="199.6" r="112"/><circle class="arc" cx="188.5" cy="199.6" r="112" pathLength="100" transform="rotate(-138.0 188.5 199.6)"/><circle class="hit" cx="138.7" cy="154.8" r="42"/><svg x="117.7" y="133.8" width="42" height="42" viewBox="0 0 256 256"><path d="M248,66H8A6,6,0,0,0,8,78H18V192a6,6,0,0,0,12,0V142H226v50a6,6,0,0,0,12,0V78h10a6,6,0,0,0,0-12ZM30,78h92v52H30Zm196,52H134V78h92ZM94,104a6,6,0,0,1-6,6H64a6,6,0,0,1,0-12H88A6,6,0,0,1,94,104Zm68,0a6,6,0,0,1,6-6h24a6,6,0,0,1,0,12H168A6,6,0,0,1,162,104Z"/></svg></g>
+            <g class="tk-petal" data-step="3"><circle class="base" cx="157.3" cy="253.6" r="112"/><circle class="arc" cx="157.3" cy="253.6" r="112" pathLength="100" transform="rotate(-162.0 157.3 253.6)"/><circle class="hit" cx="93.6" cy="232.9" r="42"/><svg x="72.6" y="211.9" width="42" height="42" viewBox="0 0 256 256"><path d="M118,64a6,6,0,0,1-6,6H96a6,6,0,0,1,0-12h16A6,6,0,0,1,118,64Zm52.14,132,3.72,26A14,14,0,0,1,160,238H96a14,14,0,0,1-13.86-16l3.72-26A94.1,94.1,0,0,1,34,112a6,6,0,0,1,6-6H58V40A14,14,0,0,1,72,26H184a14,14,0,0,1,14,14v66h18a6,6,0,0,1,6,6A94.1,94.1,0,0,1,170.14,196ZM70,106H186V40a2,2,0,0,0-2-2H72a2,2,0,0,0-2,2Zm88.71,94.84a94,94,0,0,1-61.42,0L94,223.72a2,2,0,0,0,.47,1.59A2,2,0,0,0,96,226h64a2,2,0,0,0,1.51-.69,2,2,0,0,0,.47-1.59ZM209.78,118H46.22a82,82,0,0,0,163.56,0Z"/></svg></g>
+            <g class="tk-petal" data-step="4"><circle class="base" cx="150.8" cy="315.7" r="112"/><circle class="arc" cx="150.8" cy="315.7" r="112" pathLength="100" transform="rotate(-186.0 150.8 315.7)"/><circle class="hit" cx="84.2" cy="322.7" r="42"/><svg x="63.2" y="301.7" width="42" height="42" viewBox="0 0 256 256"><path d="M172.53,49.06a252.86,252.86,0,0,0-41.09-38,6,6,0,0,0-6.88,0,252.86,252.86,0,0,0-41.09,38C56.34,80.26,42,113.09,42,144a86,86,0,0,0,172,0C214,113.09,199.66,80.26,172.53,49.06ZM128,218a74.09,74.09,0,0,1-74-74c0-59.62,59-108.93,74-120.51C143,35.07,202,84.38,202,144A74.09,74.09,0,0,1,128,218Zm53.92-65A55.58,55.58,0,0,1,137,197.92a7,7,0,0,1-1,.08,6,6,0,0,1-1-11.92c17.38-2.92,32.13-17.68,35.08-35.08a6,6,0,1,1,11.84,2Z"/></svg></g>
+            <g class="tk-petal" data-step="5"><circle class="base" cx="170.1" cy="375.0" r="112"/><circle class="arc" cx="170.1" cy="375.0" r="112" pathLength="100" transform="rotate(-210.0 170.1 375.0)"/><circle class="hit" cx="112.1" cy="408.5" r="42"/><svg x="91.1" y="387.5" width="42" height="42" viewBox="0 0 256 256"><path d="M231.06,135.52a58,58,0,0,0-88-33.42c-.69-.41-1.41-.8-2.14-1.15l16.86-67.32a6,6,0,0,0-2.58-6.51A58,58,0,1,0,98,127.86V128c0,.77,0,1.54.1,2.3L31.37,149.36A6,6,0,0,0,27,154.85,58,58,0,1,0,142.88,154c.7-.4,1.39-.83,2.06-1.29L194.81,201a6,6,0,0,0,6.94,1,58,58,0,0,0,29.31-66.51ZM110,128a18,18,0,1,1,18,18A18,18,0,0,1,110,128ZM78,76a46,46,0,0,1,67.08-40.9L129.32,98q-.66,0-1.32,0a30,30,0,0,0-27.33,17.66A45.84,45.84,0,0,1,78,76Zm30,121.3a46,46,0,0,1-69-37.64l62.39-17.82A30,30,0,0,0,128,158a29.29,29.29,0,0,0,3-.15A45.85,45.85,0,0,1,108,197.3Zm106.9-23.76a45.91,45.91,0,0,1-15,15.7l-46.63-45.12a29.91,29.91,0,0,0-.93-33.62,46,46,0,0,1,62.52,63Z"/></svg></g>
+            <g class="tk-petal" data-step="6"><circle class="base" cx="211.8" cy="421.4" r="112"/><circle class="arc" cx="211.8" cy="421.4" r="112" pathLength="100" transform="rotate(-234.0 211.8 421.4)"/><circle class="hit" cx="172.5" cy="475.6" r="42"/><svg x="151.5" y="454.6" width="42" height="42" viewBox="0 0 256 256"><path d="M72,142H32a6,6,0,0,1,0-12H68.79L83,108.67a6,6,0,0,1,10,0l27,40.51,11-16.51a6,6,0,0,1,5-2.67h24a6,6,0,0,1,0,12H139.21L125,163.33a6,6,0,0,1-10,0L88,122.82,77,139.33A6,6,0,0,1,72,142ZM178,42c-21,0-39.26,9.47-50,25.34C117.26,51.47,99,42,78,42a60.07,60.07,0,0,0-60,60q0,1.09,0,2.19a6,6,0,0,0,12-.38c0-.6,0-1.21,0-1.81A48.05,48.05,0,0,1,78,54c20.28,0,37.31,10.83,44.45,28.27a6,6,0,0,0,11.1,0C140.69,64.83,157.72,54,178,54a48.05,48.05,0,0,1,48,48c0,55.73-81.61,105.65-98,115.11-9.84-5.66-43.09-25.82-68.16-53.16a6,6,0,1,0-8.84,8.1c30.94,33.77,72.41,56.29,74.16,57.23a6,6,0,0,0,5.68,0,334.68,334.68,0,0,0,53.06-37C219.8,161.59,238,131.2,238,102A60.07,60.07,0,0,0,178,42Z"/></svg></g>
+            <g class="tk-petal" data-step="7"><circle class="base" cx="268.8" cy="446.7" r="112"/><circle class="arc" cx="268.8" cy="446.7" r="112" pathLength="100" transform="rotate(-258.0 268.8 446.7)"/><circle class="hit" cx="254.9" cy="512.3" r="42"/><svg x="233.9" y="491.3" width="42" height="42" viewBox="0 0 256 256"><path d="M213.84,118.63a6,6,0,0,0-3.73-4.25L150.88,92.17l15-75a6,6,0,0,0-10.27-5.27l-112,120a6,6,0,0,0,2.28,9.71l59.23,22.21-15,75a6,6,0,0,0,3.14,6.52A6.07,6.07,0,0,0,96,246a6,6,0,0,0,4.39-1.91l112-120A6,6,0,0,0,213.84,118.63ZM106,220.46l11.85-59.28a6,6,0,0,0-3.77-6.8l-55.6-20.85,91.46-98L138.12,94.82a6,6,0,0,0,3.77,6.8l55.6,20.85Z"/></svg></g>
+            <g class="tk-petal" data-step="8"><circle class="base" cx="331.2" cy="446.7" r="112"/><circle class="arc" cx="331.2" cy="446.7" r="112" pathLength="100" transform="rotate(-282.0 331.2 446.7)"/><circle class="hit" cx="345.1" cy="512.3" r="42"/><svg x="324.1" y="491.3" width="42" height="42" viewBox="0 0 256 256"><path d="M221.83,150.57a6,6,0,0,1-4.4,7.26l-26.62,6.54,7,26.08a6,6,0,0,1-4.24,7.35,6.4,6.4,0,0,1-1.55.2,6,6,0,0,1-5.8-4.45L178.27,164,134,138.39v51.13l22.24,22.24a6,6,0,1,1-8.48,8.48L128,200.49l-19.76,19.75a6,6,0,0,1-8.48-8.48L122,189.52V138.39L77.73,164l-7.93,29.6A6,6,0,0,1,64,198a6.4,6.4,0,0,1-1.55-.2,6,6,0,0,1-4.24-7.35l7-26.08-26.62-6.54a6,6,0,0,1,2.86-11.66l30.23,7.43L116,128,71.66,102.4l-30.23,7.43A5.88,5.88,0,0,1,40,110a6,6,0,0,1-1.43-11.83l26.62-6.54-7-26.08a6,6,0,1,1,11.59-3.1l7.93,29.6L122,117.61V66.48L99.76,44.24a6,6,0,0,1,8.48-8.48L128,55.51l19.76-19.75a6,6,0,0,1,8.48,8.48L134,66.48v51.13l44.27-25.56,7.93-29.6a6,6,0,1,1,11.59,3.1l-7,26.08,26.62,6.54A6,6,0,0,1,216,110a5.88,5.88,0,0,1-1.43-.17l-30.23-7.43L140,128l44.34,25.6,30.23-7.43A6,6,0,0,1,221.83,150.57Z"/></svg></g>
+            <g class="tk-petal" data-step="9"><circle class="base" cx="388.2" cy="421.4" r="112"/><circle class="arc" cx="388.2" cy="421.4" r="112" pathLength="100" transform="rotate(-306.0 388.2 421.4)"/><circle class="hit" cx="427.5" cy="475.6" r="42"/><svg x="406.5" y="454.6" width="42" height="42" viewBox="0 0 256 256"><path d="M128,18C88.75,18,58,36.45,58,60V196c0,23.55,30.75,42,70,42s70-18.45,70-42V60C198,36.45,167.25,18,128,18Zm0,12c31.44,0,58,13.74,58,30s-26.56,30-58,30S70,76.26,70,60,96.56,30,128,30Zm0,196c-31.44,0-58-13.74-58-30V83.81C82.48,94.87,103.59,102,128,102s45.52-7.13,58-18.19V196C186,212.26,159.44,226,128,226Z"/></svg></g>
+            <g class="tk-petal" data-step="10"><circle class="base" cx="429.9" cy="375.0" r="112"/><circle class="arc" cx="429.9" cy="375.0" r="112" pathLength="100" transform="rotate(-330.0 429.9 375.0)"/><circle class="hit" cx="487.9" cy="408.5" r="42"/><svg x="466.9" y="387.5" width="42" height="42" viewBox="0 0 256 256"><path d="M114,176a6,6,0,0,1-6,6H80a6,6,0,0,1,0-12h28A6,6,0,0,1,114,176Zm62-6H148a6,6,0,0,0,0,12h28a6,6,0,0,0,0-12Zm62,46a6,6,0,0,1-6,6H24a6,6,0,0,1,0-12H34V88a6,6,0,0,1,9.6-4.8L98,124V88a6,6,0,0,1,9.6-4.8L149,114.28l12-84.26a14.07,14.07,0,0,1,13.86-12h18.12a14.07,14.07,0,0,1,13.86,12l15,105.13s.06.59.06.85v74h10A6,6,0,0,1,238,216Zm-78-93.51L170,130h39.08L195,31.72a2,2,0,0,0-2-1.72H174.94a2,2,0,0,0-2,1.72ZM46,210H210V142H168a6,6,0,0,1-3.6-1.2L150,130l0,0L110,100v36a6,6,0,0,1-9.6,4.8L46,100Z"/></svg></g>
+            <g class="tk-petal" data-step="11"><circle class="base" cx="449.2" cy="315.7" r="112"/><circle class="arc" cx="449.2" cy="315.7" r="112" pathLength="100" transform="rotate(-354.0 449.2 315.7)"/><circle class="hit" cx="515.8" cy="322.7" r="42"/><svg x="494.8" y="301.7" width="42" height="42" viewBox="0 0 256 256"><path d="M216,50H174V40a22,22,0,0,0-22-22H104A22,22,0,0,0,82,40V50H40a6,6,0,0,0,0,12H50V208a14,14,0,0,0,14,14H192a14,14,0,0,0,14-14V62h10a6,6,0,0,0,0-12ZM94,40a10,10,0,0,1,10-10h48a10,10,0,0,1,10,10V50H94ZM194,208a2,2,0,0,1-2,2H64a2,2,0,0,1-2-2V62H194ZM110,104v64a6,6,0,0,1-12,0V104a6,6,0,0,1,12,0Zm48,0v64a6,6,0,0,1-12,0V104a6,6,0,0,1,12,0Z"/></svg></g>
+            <g class="tk-petal" data-step="12"><circle class="base" cx="442.7" cy="253.6" r="112"/><circle class="arc" cx="442.7" cy="253.6" r="112" pathLength="100" transform="rotate(-378.0 442.7 253.6)"/><circle class="hit" cx="506.4" cy="232.9" r="42"/><svg x="485.4" y="211.9" width="42" height="42" viewBox="0 0 256 256"><path d="M232,106H206V54h26a6,6,0,0,0,0-12H204.63A14,14,0,0,0,192,34H176a14,14,0,0,0-12.63,8H144A102.12,102.12,0,0,0,42,144v19.37A14,14,0,0,0,34,176v16a14,14,0,0,0,8,12.63V232a6,6,0,0,0,12,0V206h52v26a6,6,0,0,0,12,0V204.63A14,14,0,0,0,126,192V176a14,14,0,0,0-8-12.63V144a26,26,0,0,1,26-26h19.37A14,14,0,0,0,176,126h16a14,14,0,0,0,12.63-8H232a6,6,0,0,0,0-12ZM112,174a2,2,0,0,1,2,2v16a2,2,0,0,1-2,2H48a2,2,0,0,1-2-2V176a2,2,0,0,1,2-2Zm-6-30v18H54V144a90.1,90.1,0,0,1,90-90h18v52H144A38,38,0,0,0,106,144Zm86-30H176a2,2,0,0,1-2-2V48a2,2,0,0,1,2-2h16a2,2,0,0,1,2,2v64A2,2,0,0,1,192,114Z"/></svg></g>
+            <g class="tk-petal" data-step="13"><circle class="base" cx="411.5" cy="199.6" r="112"/><circle class="arc" cx="411.5" cy="199.6" r="112" pathLength="100" transform="rotate(-402.0 411.5 199.6)"/><circle class="hit" cx="461.3" cy="154.8" r="42"/><svg x="440.3" y="133.8" width="42" height="42" viewBox="0 0 256 256"><path d="M245.63,48A6,6,0,0,0,240,42.37c-51-3-91.88,12.42-109.35,41.26-11.63,19.21-11.38,42.68.53,65a69.42,69.42,0,0,0-15.48,30.59L95.9,159.41c8.15-16.1,8.1-32.95-.32-46.85C82.77,91.41,53,80.07,15.9,82.27a6,6,0,0,0-5.63,5.64C8.09,125,19.41,154.77,40.56,167.58A43.75,43.75,0,0,0,63.44,174a53.17,53.17,0,0,0,24-6L114,194.48V224a6,6,0,0,0,12,0V194.51A57.55,57.55,0,0,1,139.76,157c11.21,5.93,22.72,8.91,33.82,8.91a58.9,58.9,0,0,0,30.79-8.57C233.21,139.89,248.63,99,245.63,48ZM46.78,157.31C30.47,147.44,21.39,124,22,94c30-.65,53.41,8.44,63.28,24.75,5.68,9.37,6.16,20.38,1.54,31.59L60.24,123.75a6,6,0,0,0-8.49,8.49l26.62,26.61C67.16,163.47,56.15,163,46.78,157.31Zm151.38-10.22c-14.74,8.92-32.14,9.18-49.67.9l55.76-55.75a6,6,0,0,0-8.49-8.49L140,139.51c-8.28-17.53-8-34.93.9-49.66,14.52-24,49.06-37.18,93-35.75C235.33,98,222.14,132.56,198.16,147.09Z"/></svg></g>
+            <g class="tk-petal" data-step="14"><circle class="base" cx="361.0" cy="163.0" r="112"/><circle class="arc" cx="361.0" cy="163.0" r="112" pathLength="100" transform="rotate(-426.0 361.0 163.0)"/><circle class="hit" cx="388.3" cy="101.8" r="42"/><svg x="367.3" y="80.8" width="42" height="42" viewBox="0 0 256 256"><path d="M240,210H222V96a14,14,0,0,0-14-14H142V32a14,14,0,0,0-21.77-11.64l-80,53.33A14,14,0,0,0,34,85.34V210H16a6,6,0,0,0,0,12H240a6,6,0,0,0,0-12ZM208,94a2,2,0,0,1,2,2V210H142V94ZM46,85.34a2,2,0,0,1,.89-1.66l80-53.34A2,2,0,0,1,130,32V210H46ZM110,112v16a6,6,0,0,1-12,0V112a6,6,0,0,1,12,0Zm-32,0v16a6,6,0,0,1-12,0V112a6,6,0,0,1,12,0Zm0,56v16a6,6,0,0,1-12,0V168a6,6,0,0,1,12,0Zm32,0v16a6,6,0,0,1-12,0V168a6,6,0,0,1,12,0Z"/></svg></g>
+            <circle class="core" cx="300" cy="300" r="4"/>
           </svg>
-
-          <div class="figure-note">
-            <b data-ar="نواة الربط والتحليل اللحظي — ذكائي" data-en="Thakai Telemetry &amp; Analytics Core">نواة الربط والتحليل اللحظي — ذكائي</b>
-            <span>1280 × 1120 px (8:7)</span>
-          </div>
-
         </div>
       </div>
     </section>
 
-    <!-- 5. CAPABILITIES MARQUEE -->
-    <div class="scrollline" aria-label="قدرات منظومة ذكائي">
-      <div class="marquee-track" id="marquee-track"><div class="marquee-group"><span>استشعار عن بُعد ومراقبة حية</span><i></i><span>إدارة الطاقة والمباني الذكية</span><i></i><span>تتبع الأصول وسلاسل التبريد</span><i></i><span>شبكات LoRaWAN و NB-IoT و 4G/5G</span><i></i><span>تنبيهات فورية وصيانة تنبؤية</span><i></i><span>تكامل مرن عبر MQTT و REST API</span><i></i></div><div class="marquee-group"><span>استشعار عن بُعد ومراقبة حية</span><i></i><span>إدارة الطاقة والمباني الذكية</span><i></i><span>تتبع الأصول وسلاسل التبريد</span><i></i><span>شبكات LoRaWAN و NB-IoT و 4G/5G</span><i></i><span>تنبيهات فورية وصيانة تنبؤية</span><i></i><span>تكامل مرن عبر MQTT و REST API</span><i></i></div></div>
-    </div>
-
-    <!-- 6. SECTION 01: منظومة ذكائي (#pillars) -->
-    <section class="section pillars-section" id="pillars">
+    <!-- 4. HOW IT WORKS -->
+    <section class="tk-sec tk-how" id="how">
       <div class="wrap">
-        <div class="section-head reveal">
-          <div class="index" data-ar="01 / منظومة ذكائي" data-en="01 / THAKAI ARCHITECTURE">01 / منظومة ذكائي</div>
-          <h2 data-ar="أربع طبقات مترابطة من الميدان إلى القرار." data-en="Four connected layers from field edge to decision.">أربع طبقات مترابطة من الميدان إلى القرار.</h2>
-          <p data-ar="بنية هندسية متكاملة تجمع بيانات المستشعرات الطرفية وتنقلها بأمان لمعالجتها وعرضها لحظياً." data-en="An end-to-end architecture collecting edge telemetry securely for real-time processing and executive action.">بنية هندسية متكاملة تجمع بيانات المستشعرات الطرفية وتنقلها بأمان لمعالجتها وعرضها لحظياً.</p>
-        </div>
+        <header class="tk-head"><h2 class="tk-h2" data-editable-key="tk-how-h2-1" data-ar="من الموقع إلى متخذ القرار." data-en="From the site to the decision maker.">من الموقع إلى متخذ القرار.</h2><p data-editable-key="tk-how-p-1" data-ar="تسلسل واحد واضح، يبدأ من المستشعر وينتهي بإجراء." data-en="One clear sequence that starts at the sensor and ends with action.">تسلسل واحد واضح، يبدأ من المستشعر وينتهي بإجراء.</p></header>
+        <ol class="tk-steps">
+          <li class="tk-stepc"><div class="tk-ring"><svg viewBox="0 0 240 240" aria-hidden="true"><circle class="base" cx="120" cy="120" r="118"/><circle class="arc" cx="120" cy="120" r="118" pathLength="100" transform="rotate(-90 120 120)"/></svg><h3 data-editable-key="tk-how-h3-1" data-ar="الاستشعار" data-en="Sense">الاستشعار</h3></div><p data-editable-key="tk-how-p-2" data-ar="تراقب الحساسات البيئة باستمرار، وتكشف التغيّرات مباشرة." data-en="Sensors watch the environment continuously and catch changes as they happen.">تراقب الحساسات البيئة باستمرار، وتكشف التغيّرات مباشرة.</p></li>
+          <li class="tk-stepc"><div class="tk-ring"><svg viewBox="0 0 240 240" aria-hidden="true"><circle class="base" cx="120" cy="120" r="118"/><circle class="arc" cx="120" cy="120" r="118" pathLength="100" transform="rotate(-90 120 120)"/></svg><h3 data-editable-key="tk-how-h3-2" data-ar="التحليل والتنبؤ" data-en="Analyse &amp; Predict">التحليل والتنبؤ</h3></div><p data-editable-key="tk-how-p-3" data-ar="يحلل النظام القراءات، ويتنبأ بأي تغيّر غير طبيعي قبل حدوثه." data-en="The system analyses the readings and predicts abnormal changes before they occur.">يحلل النظام القراءات، ويتنبأ بأي تغيّر غير طبيعي قبل حدوثه.</p></li>
+          <li class="tk-stepc"><div class="tk-ring"><svg viewBox="0 0 240 240" aria-hidden="true"><circle class="base" cx="120" cy="120" r="118"/><circle class="arc" cx="120" cy="120" r="118" pathLength="100" transform="rotate(-90 120 120)"/></svg><h3 data-editable-key="tk-how-h3-3" data-ar="الاستجابة" data-en="Respond">الاستجابة</h3></div><p data-editable-key="tk-how-p-4" data-ar="يصل التنبيه إلى غرفة العمليات الأمنية فوراً لاتخاذ الإجراء اللازم." data-en="The alert reaches the security operations room immediately so action can be taken.">يصل التنبيه إلى غرفة العمليات الأمنية فوراً لاتخاذ الإجراء اللازم.</p></li>
+        </ol>
+      </div>
+    </section>
 
-        <!-- Slot 3: arch-overview (1920 × 900 px · 21:10) -->
-        <div class="arch-banner-frame reveal" data-slot-id="arch-overview" tabindex="0">
-              <span class="slot-upload-cue" data-editor-ui data-ar="+ رفع صورة" data-en="+ Upload Image">+ رفع صورة</span>
-              <div class="slot-toolbar" data-editor-ui>
-                <button type="button" class="slot-btn" data-action="upload" data-ar="تغيير" data-en="Replace">تغيير</button>
-                <button type="button" class="slot-btn" data-action="fit" data-ar="احتواء / ملء" data-en="Fit">احتواء / ملء</button>
-                <button type="button" class="slot-btn" data-action="reset" data-ar="حذف" data-en="Remove">حذف</button>
-              </div>
-              <span class="slot-size-pill" data-editor-ui>1920 × 900 px</span>
-          
-          <img class="slot-custom-img" id="custom-arch-overview" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="معمارية منظومة ذكائي">
-
-          <div class="arch-default-svg">
-            <svg viewBox="0 0 960 420" fill="none">
-              <rect x="20" y="20" width="920" height="380" stroke="#B9BEBE"></rect>
-              <!-- 4 Horizontal Architectural Stage Blocks -->
-              <g fill="#FFFFFF" stroke="#1E2323" stroke-width="1.6">
-                <rect x="56" y="106" width="184" height="208"></rect>
-                <rect x="280" y="106" width="184" height="208"></rect>
-                <rect x="504" y="106" width="184" height="208" fill="#1E2323"></rect>
-                <rect x="728" y="106" width="176" height="208"></rect>
-              </g>
-              <rect x="56" y="106" width="184" height="6" fill="#E30000"></rect>
-              <rect x="280" y="106" width="184" height="6" fill="#E30000"></rect>
-              <rect x="504" y="106" width="184" height="6" fill="#E30000"></rect>
-              <rect x="728" y="106" width="176" height="6" fill="#E30000"></rect>
-
-              <!-- Connecting Data Arrows -->
-              <g stroke="#E30000" stroke-width="2">
-                <line x1="240" y1="210" x2="280" y2="210"></line>
-                <line x1="464" y1="210" x2="504" y2="210"></line>
-                <line x1="688" y1="210" x2="728" y2="210"></line>
-              </g>
-              <g fill="#E30000">
-                <circle cx="260" cy="210" r="4"></circle>
-                <circle cx="484" cy="210" r="4"></circle>
-                <circle cx="708" cy="210" r="4"></circle>
-              </g>
-
-              <!-- Stage Labels & Icons -->
-              <g font-family="IBM Plex Sans, monospace" font-weight="700" text-anchor="middle">
-                <text x="148" y="146" font-size="11" fill="#B00000">01 · EDGE SENSORS</text>
-                <circle cx="148" cy="205" r="28" stroke="#3C4444" stroke-width="1.5"></circle>
-                <circle cx="148" cy="205" r="7" fill="#E30000"></circle>
-                <text x="148" y="274" font-size="10" fill="#6B7272">TEMP · POWER · GPS</text>
-
-                <text x="372" y="146" font-size="11" fill="#B00000">02 · IOT GATEWAYS</text>
-                <rect x="338" y="183" width="68" height="44" stroke="#3C4444" stroke-width="1.5"></rect>
-                <line x1="354" y1="168" x2="354" y2="183" stroke="#1E2323" stroke-width="2"></line>
-                <line x1="390" y1="168" x2="390" y2="183" stroke="#E30000" stroke-width="2"></line>
-                <text x="372" y="274" font-size="10" fill="#6B7272">LORAWAN · NB-IOT · 5G</text>
-
-                <text x="596" y="146" font-size="11" fill="#FDECEC">03 · THAKAI ENGINE</text>
-                <polygon points="596,175 628,193 628,225 596,243 564,225 564,193" stroke="#E30000" stroke-width="1.8"></polygon>
-                <circle cx="596" cy="209" r="6" fill="#FFFFFF"></circle>
-                <text x="596" y="274" font-size="10" fill="#B9BEBE">RULES · AI ALERTS</text>
-
-                <text x="816" y="146" font-size="11" fill="#B00000">04 · DASHBOARDS &amp; API</text>
-                <rect x="774" y="180" width="84" height="52" stroke="#3C4444" stroke-width="1.5"></rect>
-                <path d="M784 218 L802 198 L818 210 L846 188" stroke="#E30000" stroke-width="2"></path>
-                <text x="816" y="274" font-size="10" fill="#6B7272">BMS · ERP · COMMAND</text>
-              </g>
-            </svg>
-          </div>
-
-        </div>
-
-        <div class="about-drawing reveal">
-          <div class="drawing-step">
-            <span>01</span>
-            <b data-ar="طبقة الاستشعار الطرفي" data-en="Edge Sensing Layer">طبقة الاستشعار الطرفي</b>
-            <small data-ar="حساسات صناعية لقياس الحرارة، الرطوبة، الطاقة، الاهتزاز، الحركة، ومستوى الخزانات." data-en="Industrial sensors measuring temperature, humidity, power loads, vibration, motion, and tank levels.">حساسات صناعية لقياس الحرارة، الرطوبة، الطاقة، الاهتزاز، الحركة، ومستوى الخزانات.</small>
-          </div>
-          <div class="drawing-step">
-            <span>02</span>
-            <b data-ar="بوابات الربط والشبكات" data-en="Multi-Network Gateways">بوابات الربط والشبكات</b>
-            <small data-ar="اتصال موثوق ومشفر عبر LoRaWAN و NB-IoT و 4G/5G و Ethernet لمختلف المواقع." data-en="Encrypted connectivity via LoRaWAN, NB-IoT, 4G/5G, and Ethernet across indoor and outdoor sites.">اتصال موثوق ومشفر عبر LoRaWAN و NB-IoT و 4G/5G و Ethernet لمختلف المواقع.</small>
-          </div>
-          <div class="drawing-step">
-            <span>03</span>
-            <b data-ar="محرك القواعد والتحليل" data-en="Rules &amp; Analytics Engine">محرك القواعد والتحليل</b>
-            <small data-ar="معالجة فورية للقراءات، اكتشاف الحالات الحرجة، وأتمتة أوامر التشغيل الاستباقية." data-en="Real-time telemetry processing, anomaly detection, and automated operational workflows.">معالجة فورية للقراءات، اكتشاف الحالات الحرجة، وأتمتة أوامر التشغيل الاستباقية.</small>
-          </div>
-          <div class="drawing-step">
-            <span>04</span>
-            <b data-ar="لوحات القيادة والتكامل" data-en="Dashboards &amp; Enterprise API">لوحات القيادة والتكامل</b>
-            <small data-ar="مؤشرات أداء لحظية وتكامل سلس مع أنظمة BMS و ERP وغرف العمليات المركزية." data-en="Live KPI visualizations and seamless API integration with BMS, ERP, and central command rooms.">مؤشرات أداء لحظية وتكامل سلس مع أنظمة BMS و ERP وغرف العمليات المركزية.</small>
-          </div>
+    <!-- 5. USE CASES -->
+    <section class="tk-sec tk-uses" id="uses">
+      <div class="wrap">
+        <header class="tk-head"><h2 class="tk-h2" data-editable-key="tk-uses-h2-1" data-ar="أين يُستخدم؟" data-en="Where it works.">أين يُستخدم؟</h2></header>
+        <div class="tk-uses-grid">
+          <ul class="tk-use-list">
+            <li class="tk-use open" data-use="hvac"><h3><button type="button" aria-expanded="true" aria-controls="use-hvac"><span class="pm" aria-hidden="true"></span><span data-ar="التكييف وجودة الهواء" data-en="HVAC &amp; Air Quality">التكييف وجودة الهواء</span></button></h3><div class="tk-use-body" id="use-hvac"><div><p data-editable-key="tk-uses-p-1" data-ar="تابع الحرارة والتهوية في كل دور، واعرف أين تحتاج الصيانة قبل أن يشتكي المستخدمون." data-en="Follow temperature and ventilation on every floor, and see where maintenance is needed before occupants complain.">تابع الحرارة والتهوية في كل دور، واعرف أين تحتاج الصيانة قبل أن يشتكي المستخدمون.</p></div></div></li>
+            <li class="tk-use" data-use="facility"><h3><button type="button" aria-expanded="false" aria-controls="use-facility"><span class="pm" aria-hidden="true"></span><span data-ar="المرافق والطاقة" data-en="Facilities &amp; Energy">المرافق والطاقة</span></button></h3><div class="tk-use-body" id="use-facility"><div><p data-editable-key="tk-uses-p-2" data-ar="المعدات وغرف الخوادم والمضخات في متابعة واحدة، مع تنبيه عند أي قراءة غير معتادة." data-en="Equipment, server rooms and pumps under one view, with an alert on any unusual reading.">المعدات وغرف الخوادم والمضخات في متابعة واحدة، مع تنبيه عند أي قراءة غير معتادة.</p></div></div></li>
+            <li class="tk-use" data-use="occupancy"><h3><button type="button" aria-expanded="false" aria-controls="use-occupancy"><span class="pm" aria-hidden="true"></span><span data-ar="إشغال المساحات" data-en="Space Occupancy">إشغال المساحات</span></button></h3><div class="tk-use-body" id="use-occupancy"><div><p data-editable-key="tk-uses-p-3" data-ar="اعرف أي المساحات تُستخدم فعلاً، وخطط للتشغيل والتنظيف والتكييف بناءً عليها." data-en="See which spaces are really used, then plan operations, cleaning and cooling around them.">اعرف أي المساحات تُستخدم فعلاً، وخطط للتشغيل والتنظيف والتكييف بناءً عليها.</p></div></div></li>
+            <li class="tk-use" data-use="entrance"><h3><button type="button" aria-expanded="false" aria-controls="use-entrance"><span class="pm" aria-hidden="true"></span><span data-ar="المداخل والصالات" data-en="Entrances &amp; Lobbies">المداخل والصالات</span></button></h3><div class="tk-use-body" id="use-entrance"><div><p data-editable-key="tk-uses-p-4" data-ar="متابعة حركة الدخول والانتظار في المباني التي تستقبل الزوار." data-en="Follow entry and waiting areas in buildings that receive visitors.">متابعة حركة الدخول والانتظار في المباني التي تستقبل الزوار.</p></div></div></li>
+            <li class="tk-use" data-use="retail"><h3><button type="button" aria-expanded="false" aria-controls="use-retail"><span class="pm" aria-hidden="true"></span><span data-ar="المتاجر ونقاط البيع" data-en="Retail &amp; Checkout">المتاجر ونقاط البيع</span></button></h3><div class="tk-use-body" id="use-retail"><div><p data-editable-key="tk-uses-p-5" data-ar="اعرف أوقات الازدحام وأماكنه، ووزّع فريقك على هذا الأساس." data-en="Know when and where queues build up, and place your team accordingly.">اعرف أوقات الازدحام وأماكنه، ووزّع فريقك على هذا الأساس.</p></div></div></li>
+            <li class="tk-use" data-use="office"><h3><button type="button" aria-expanded="false" aria-controls="use-office"><span class="pm" aria-hidden="true"></span><span data-ar="المكاتب وبيئة العمل" data-en="Offices &amp; Workplaces">المكاتب وبيئة العمل</span></button></h3><div class="tk-use-body" id="use-office"><div><p data-editable-key="tk-uses-p-6" data-ar="هواء وحرارة مناسبان للفريق، في المكاتب المفتوحة وغرف الاجتماعات." data-en="Comfortable air and temperature for the team, in open offices and meeting rooms.">هواء وحرارة مناسبان للفريق، في المكاتب المفتوحة وغرف الاجتماعات.</p></div></div></li>
+          </ul>
+          <div class="tk-use-fig tk-dark" id="use-fig" data-slot-id="tk-use-hvac"><svg class="tk-orbits" viewBox="0 0 800 800" aria-hidden="true"><circle cx="400" cy="400" r="390"/><circle cx="400" cy="400" r="270"/><circle class="arc" cx="400" cy="400" r="390" pathLength="100"/></svg><img src="assets/images/thakai/hvac.webp" alt="التكييف وجودة الهواء" data-use="hvac" data-slot-img="tk-use-hvac" class="on"><img src="assets/images/thakai/facility.webp" alt="المرافق والطاقة" data-use="facility" data-slot-img="tk-use-facility" loading="lazy"><img src="assets/images/thakai/occupancy.webp" alt="إشغال المساحات" data-use="occupancy" data-slot-img="tk-use-occupancy" loading="lazy"><img src="assets/images/thakai/entrance.webp" alt="المداخل والصالات" data-use="entrance" data-slot-img="tk-use-entrance" loading="lazy"><img src="assets/images/thakai/retail.webp" alt="المتاجر ونقاط البيع" data-use="retail" data-slot-img="tk-use-retail" loading="lazy"><img src="assets/images/thakai/office.webp" alt="المكاتب وبيئة العمل" data-use="office" data-slot-img="tk-use-office" loading="lazy"><span class="slot-size-pill" data-editor-ui>1300 × 900 px</span><div class="slot-toolbar" data-editor-ui><button type="button" class="slot-btn" data-action="upload" data-ar="تغيير الصورة" data-en="Replace">تغيير الصورة</button><button type="button" class="slot-btn" data-action="reset" data-ar="استعادة الأصل" data-en="Restore">استعادة الأصل</button></div></div>
         </div>
       </div>
     </section>
 
-    <!-- 7. SECTION 02: الحلول الذكية (#solutions — 6 SLOTS · 1200×800 px) -->
-    <section class="section solutions-grid-section" id="solutions">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <div class="index" data-ar="02 / الحلول الذكية" data-en="02 / SMART IOT SOLUTIONS">02 / الحلول الذكية</div>
-          <h2 data-ar="حلول تشغيل ذكية مصممة لاحتياج المنشآت." data-en="Smart operational solutions engineered for enterprise facilities.">حلول تشغيل ذكية مصممة لاحتياج المنشآت.</h2>
-          <p data-ar="اختر مجال التشغيل أو ابحث مباشرة لاستعراض حزم الاستشعار والتحكم الجاهزة للنشر." data-en="Filter by operational domain or search directly to explore ready-to-deploy IoT modules.">اختر مجال التشغيل أو ابحث مباشرة لاستعراض حزم الاستشعار والتحكم الجاهزة للنشر.</p>
-        </div>
-
-        <div class="solutions-toolbar reveal">
-          <div class="filter-tabs" role="tablist" aria-label="تصفية الحلول الذكية" id="sol-filter-tablist">
-            <button type="button" class="filter-tab" role="tab" aria-selected="true" tabindex="0" data-filter="all">
-              <span data-ar="الكل" data-en="All">الكل</span>
-              <span class="filter-count">6</span>
-            </button>
-            <button type="button" class="filter-tab" role="tab" aria-selected="false" tabindex="-1" data-filter="energy">
-              <span data-ar="المباني والطاقة" data-en="Buildings &amp; Energy">المباني والطاقة</span>
-              <span class="filter-count">2</span>
-            </button>
-            <button type="button" class="filter-tab" role="tab" aria-selected="false" tabindex="-1" data-filter="assets">
-              <span data-ar="الأصول واللوجستيات" data-en="Assets &amp; Logistics">الأصول واللوجستيات</span>
-              <span class="filter-count">2</span>
-            </button>
-            <button type="button" class="filter-tab" role="tab" aria-selected="false" tabindex="-1" data-filter="safety">
-              <span data-ar="السلامة والبيئة" data-en="Safety &amp; Environment">السلامة والبيئة</span>
-              <span class="filter-count">2</span>
-            </button>
-          </div>
-
-          <div class="search-box">
-            <input type="search" id="sol-search-input" placeholder="ابحث عن حل (طاقة، تبريد، أصول)..." data-placeholder-ar="ابحث عن حل (طاقة، تبريد، أصول)..." data-placeholder-en="Search solution (energy, cold chain, assets)..." aria-label="بحث في الحلول الذكية">
-            <button type="button" class="search-clear" id="sol-search-clear" aria-label="مسح البحث">×</button>
-          </div>
-        </div>
-
-        <div class="solutions-cards reveal" id="solutions-cards-grid"></div>
+    <!-- 6. SECTORS -->
+    <section class="tk-pin tk-sectors tk-dark" id="sectors" data-pin="sectors">
+      <div class="tk-stage">
+        <div class="wrap"><h2 class="tk-h2" data-editable-key="tk-sectors-h2-1" data-ar="القطاعات المستهدفة." data-en="Sectors we serve.">القطاعات المستهدفة.</h2></div>
+        <div class="tk-track-wrap"><div class="tk-track"><div class="tk-bubble" data-sec="0"><svg viewBox="0 0 240 240" aria-hidden="true"><circle class="base" cx="120" cy="120" r="118"/><circle class="arc" cx="120" cy="120" r="118" pathLength="100" transform="rotate(-60 120 120)"/></svg><h3 data-editable-key="tk-sectors-h3-1" data-ar="المستشفيات والمراكز الطبية" data-en="Hospitals &amp; Medical Centres">المستشفيات والمراكز الطبية</h3></div><svg class="tk-arrow" viewBox="0 0 60 12" aria-hidden="true"><path d="M0 6H58M52 1l6 5-6 5"/></svg><div class="tk-bubble" data-sec="1"><svg viewBox="0 0 240 240" aria-hidden="true"><circle class="base" cx="120" cy="120" r="118"/><circle class="arc" cx="120" cy="120" r="118" pathLength="100" transform="rotate(-60 120 120)"/></svg><h3 data-editable-key="tk-sectors-h3-2" data-ar="الجامعات والمدارس" data-en="Universities &amp; Schools">الجامعات والمدارس</h3></div><svg class="tk-arrow" viewBox="0 0 60 12" aria-hidden="true"><path d="M0 6H58M52 1l6 5-6 5"/></svg><div class="tk-bubble" data-sec="2"><svg viewBox="0 0 240 240" aria-hidden="true"><circle class="base" cx="120" cy="120" r="118"/><circle class="arc" cx="120" cy="120" r="118" pathLength="100" transform="rotate(-60 120 120)"/></svg><h3 data-editable-key="tk-sectors-h3-3" data-ar="الفنادق والمنتجعات" data-en="Hotels &amp; Resorts">الفنادق والمنتجعات</h3></div><svg class="tk-arrow" viewBox="0 0 60 12" aria-hidden="true"><path d="M0 6H58M52 1l6 5-6 5"/></svg><div class="tk-bubble" data-sec="3"><svg viewBox="0 0 240 240" aria-hidden="true"><circle class="base" cx="120" cy="120" r="118"/><circle class="arc" cx="120" cy="120" r="118" pathLength="100" transform="rotate(-60 120 120)"/></svg><h3 data-editable-key="tk-sectors-h3-4" data-ar="المصانع والمجمعات التجارية" data-en="Factories &amp; Commercial Complexes">المصانع والمجمعات التجارية</h3></div><svg class="tk-arrow" viewBox="0 0 60 12" aria-hidden="true"><path d="M0 6H58M52 1l6 5-6 5"/></svg><div class="tk-bubble" data-sec="4"><svg viewBox="0 0 240 240" aria-hidden="true"><circle class="base" cx="120" cy="120" r="118"/><circle class="arc" cx="120" cy="120" r="118" pathLength="100" transform="rotate(-60 120 120)"/></svg><h3 data-editable-key="tk-sectors-h3-5" data-ar="المكاتب الإدارية" data-en="Administrative Offices">المكاتب الإدارية</h3></div><svg class="tk-arrow" viewBox="0 0 60 12" aria-hidden="true"><path d="M0 6H58M52 1l6 5-6 5"/></svg><div class="tk-bubble" data-sec="5"><svg viewBox="0 0 240 240" aria-hidden="true"><circle class="base" cx="120" cy="120" r="118"/><circle class="arc" cx="120" cy="120" r="118" pathLength="100" transform="rotate(-60 120 120)"/></svg><h3 data-editable-key="tk-sectors-h3-6" data-ar="المدن الذكية" data-en="Smart Cities">المدن الذكية</h3></div></div></div>
+        <div class="wrap tk-sec-copy"><p data-sec="0" data-editable-key="tk-sectors-p-1" data-ar="متابعة الهواء والحرارة في الأجنحة وغرف التخزين الطبي." data-en="Air and temperature monitoring across wards and medical storage.">متابعة الهواء والحرارة في الأجنحة وغرف التخزين الطبي.</p><p data-sec="1" data-editable-key="tk-sectors-p-2" data-ar="اكتشاف الدخان والفيب في الأماكن المغلقة، ومتابعة هواء القاعات." data-en="Smoke and vape detection in enclosed areas, and air monitoring in classrooms.">اكتشاف الدخان والفيب في الأماكن المغلقة، ومتابعة هواء القاعات.</p><p data-sec="2" data-editable-key="tk-sectors-p-3" data-ar="تنبيه مبكر يحمي النزلاء، وبيئة أريح داخل الغرف والمرافق." data-en="Early alerts that protect guests, and more comfortable rooms and facilities.">تنبيه مبكر يحمي النزلاء، وبيئة أريح داخل الغرف والمرافق.</p><p data-sec="3" data-editable-key="tk-sectors-p-4" data-ar="كشف الغازات والجسيمات في مناطق التشغيل والتخزين." data-en="Gas and particulate detection in production and storage areas.">كشف الغازات والجسيمات في مناطق التشغيل والتخزين.</p><p data-sec="4" data-editable-key="tk-sectors-p-5" data-ar="بيئة عمل أفضل، وتشغيل مبني على قراءات فعلية." data-en="A better workplace, run on real readings.">بيئة عمل أفضل، وتشغيل مبني على قراءات فعلية.</p><p data-sec="5" data-editable-key="tk-sectors-p-6" data-ar="متابعة مبانٍ ومواقع متعددة من منصة واحدة." data-en="Several buildings and sites followed from one platform.">متابعة مبانٍ ومواقع متعددة من منصة واحدة.</p></div>
       </div>
     </section>
 
-    <!-- 8. SECTION 03: منصة التحكم اللحظي (#platform — 4 SLOTS · 1420×1000 px) -->
-    <section class="section platform-section" id="platform">
+    <!-- 7. PLATFORM + DEVICES -->
+    <section class="tk-sec tk-platform" id="platform">
       <div class="wrap">
-        <div class="section-head reveal">
-          <div class="index" data-ar="03 / منصة التحكم اللحظي" data-en="03 / THAKAI COMMAND PLATFORM">03 / منصة التحكم اللحظي</div>
-          <h2 data-ar="رؤية تشغيلية شاملة عبر لوحة تحكم ذكائي." data-en="Complete operational visibility through the Thakai Dashboard.">رؤية تشغيلية شاملة عبر لوحة تحكم ذكائي.</h2>
-          <p data-ar="واجهة قيادة موحدة تمنح فرق التشغيل والصيانة والإدارة قراءة حية وتنبيهات فورية لكل موقع." data-en="A unified command interface giving operations, maintenance, and executive teams live visibility across all sites.">واجهة قيادة موحدة تمنح فرق التشغيل والصيانة والإدارة قراءة حية وتنبيهات فورية لكل موقع.</p>
-        </div>
-
-        <div class="platform-layout reveal">
-          <div class="platform-tabs" role="tablist" aria-label="وحدات منصة ذكائي" id="platform-tablist">
-            <button type="button" class="product-tab" role="tab" id="ptab-0" aria-selected="true" tabindex="0" data-pindex="0">
-              <span class="pnum">01</span>
-              <span class="plabel" data-ar="الخرائط الحية وتوأمة المواقع" data-en="Live GIS Maps &amp; Site Twins">الخرائط الحية وتوأمة المواقع</span>
-              <span class="pdot"></span>
-            </button>
-            <button type="button" class="product-tab" role="tab" id="ptab-1" aria-selected="false" tabindex="-1" data-pindex="1">
-              <span class="pnum">02</span>
-              <span class="plabel" data-ar="محرك التنبيهات والأتمتة الذكية" data-en="Smart Alerts &amp; Rule Automation">محرك التنبيهات والأتمتة الذكية</span>
-              <span class="pdot"></span>
-            </button>
-            <button type="button" class="product-tab" role="tab" id="ptab-2" aria-selected="false" tabindex="-1" data-pindex="2">
-              <span class="pnum">03</span>
-              <span class="plabel" data-ar="تحليلات الأداء وتقارير الامتثال" data-en="KPI Analytics &amp; Compliance Reports">تحليلات الأداء وتقارير الامتثال</span>
-              <span class="pdot"></span>
-            </button>
-            <button type="button" class="product-tab" role="tab" id="ptab-3" aria-selected="false" tabindex="-1" data-pindex="3">
-              <span class="pnum">04</span>
-              <span class="plabel" data-ar="إدارة الصلاحيات وتعدد المنشآت" data-en="Multi-Site &amp; Role Governance">إدارة الصلاحيات وتعدد المنشآت</span>
-              <span class="pdot"></span>
-            </button>
+        <div class="tk-plat-grid">
+          <div class="tk-plat-copy">
+            <img class="tk-logo" src="assets/images/thakai/thakai-logo-dark.webp" alt="شعار ذكائي" width="280" height="560">
+            <h2 class="tk-h2" data-editable-key="tk-platform-h2-1" data-ar="من المستشعر إلى شاشتك." data-en="From the sensor to your screen.">من المستشعر إلى شاشتك.</h2>
+            <p data-editable-key="tk-platform-p-1" data-ar="تنتقل القراءات من أجهزة المبنى إلى بوابة الاتصال، ثم إلى منصة ذكائي حيث تُعرض وتُحلّل وتصدر التنبيهات." data-en="Readings travel from the building’s devices to the gateway, then to Thakai, where they are displayed, analysed and turned into alerts.">تنتقل القراءات من أجهزة المبنى إلى بوابة الاتصال، ثم إلى منصة ذكائي حيث تُعرض وتُحلّل وتصدر التنبيهات.</p>
+            <dl class="tk-host"><div><dt data-editable-key="tk-platform-dt-1" data-ar="استضافة سحابية" data-en="Cloud hosting">استضافة سحابية</dt><dd data-editable-key="tk-platform-dd-1" data-ar="وصول من أي موقع، بدون خوادم داخل المنشأة." data-en="Access from anywhere, with no servers on site.">وصول من أي موقع، بدون خوادم داخل المنشأة.</dd></div><div><dt data-editable-key="tk-platform-dt-2" data-ar="استضافة محلية" data-en="On-premise hosting">استضافة محلية</dt><dd data-editable-key="tk-platform-dd-2" data-ar="تبقى البيانات داخل شبكتك وتحت سيطرتك." data-en="Data stays inside your network and under your control.">تبقى البيانات داخل شبكتك وتحت سيطرتك.</dd></div><div><dt data-editable-key="tk-platform-dt-3" data-ar="استضافة هجينة" data-en="Hybrid hosting">استضافة هجينة</dt><dd data-editable-key="tk-platform-dd-3" data-ar="معالجة محلية تستمر حتى عند انقطاع الإنترنت." data-en="Local processing that keeps running when the internet drops.">معالجة محلية تستمر حتى عند انقطاع الإنترنت.</dd></div></dl>
           </div>
-
-          <div class="product-detail" role="tabpanel" id="platform-tabpanel" aria-labelledby="ptab-0">
-            <div class="platform-copy">
-              <h3 id="plat-title">الخرائط الحية وتوأمة المواقع</h3>
-              <p id="plat-desc">متابعة كافة الفروع والمباني ونقاط الاستشعار على خرائط تفاعلية ومخططات هندسية مباشرة مع مؤشرات الحالة اللحظية لكل أصل.</p>
-              <button type="button" class="platform-cta-link" id="plat-demo-btn" data-ar="اطلب تجربة حية للمنصة ↗" data-en="Request Live Platform Demo ↗">اطلب تجربة حية للمنصة ↗</button>
-              <div class="platform-pager" id="plat-pager" aria-hidden="true">
-                <i class="active"></i><i></i><i></i><i></i>
-              </div>
-            </div>
-
-            <!-- Dynamic Platform Screen Slot: plat-01 .. plat-04 (1420 × 1000 px) -->
-            <div class="platform-screen-slot" id="platform-screen-slot" data-slot-id="plat-01" tabindex="0">
-              <span class="slot-upload-cue" data-editor-ui id="plat-upload-cue">+ رفع شاشة المنصة</span>
-              <div class="slot-toolbar" data-editor-ui>
-                <button type="button" class="slot-btn" data-action="upload" data-ar="تغيير" data-en="Replace">تغيير</button>
-                <button type="button" class="slot-btn" data-action="fit" data-ar="احتواء / ملء" data-en="Fit">احتواء / ملء</button>
-                <button type="button" class="slot-btn" data-action="reset" data-ar="حذف" data-en="Remove">حذف</button>
-              </div>
-              <span class="slot-size-pill" data-editor-ui>1420 × 1000 px</span>
-              
-              <img class="slot-custom-img" id="custom-plat-img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="لوحة تحكم ذكائي">
-              <div class="platform-wireframe" id="plat-wireframe-holder"><svg viewBox="0 0 620 420" fill="none"><rect x="14" y="14" width="160" height="392" fill="#1B2020" stroke="#3C4444"></rect><rect x="26" y="28" width="136" height="30" fill="#E30000"></rect><text x="94" y="47" font-family="IBM Plex Sans, monospace" font-size="10" font-weight="700" fill="#FFF" text-anchor="middle">THAKAI · SITES</text><rect x="26" y="72" width="136" height="26" fill="#272F2F"></rect><rect x="26" y="106" width="136" height="26" fill="#272F2F"></rect><rect x="26" y="140" width="136" height="26" fill="#272F2F"></rect><rect x="188" y="14" width="418" height="392" fill="#181D1D" stroke="#3C4444"></rect><g stroke="#283030"><line x1="188" y1="112" x2="606" y2="112"></line><line x1="188" y1="210" x2="606" y2="210"></line><line x1="188" y1="308" x2="606" y2="308"></line><line x1="326" y1="14" x2="326" y2="406"></line><line x1="466" y1="14" x2="466" y2="406"></line></g><polygon points="245,86 540,72 566,320 232,338" fill="rgba(227,0,0,0.08)" stroke="#E30000" stroke-dasharray="6 4"></polygon><circle cx="310" cy="160" r="8" fill="#1E8A4C"></circle><circle cx="435" cy="145" r="8" fill="#1E8A4C"></circle><circle cx="485" cy="255" r="10" fill="#E30000"></circle></svg></div>
-
-            </div>
-          </div>
+          <div class="tk-link-fig tk-dark" data-slot-id="tk-link"><img src="assets/images/thakai/link.webp" alt="مبنى وبوابة اتصال وشاشة متابعة مرتبطة ببعضها" width="1300" height="773" loading="lazy" data-slot-img="tk-link"><span class="slot-size-pill" data-editor-ui>1300 × 900 px</span><div class="slot-toolbar" data-editor-ui><button type="button" class="slot-btn" data-action="upload" data-ar="تغيير الصورة" data-en="Replace">تغيير الصورة</button><button type="button" class="slot-btn" data-action="reset" data-ar="استعادة الأصل" data-en="Restore">استعادة الأصل</button></div></div>
         </div>
+        <ul class="tk-feats"><li><h3 data-editable-key="tk-platform-h3-1" data-ar="لوحات تحكم لحظية" data-en="Live dashboards">لوحات تحكم لحظية</h3><p data-editable-key="tk-platform-p-2" data-ar="قراءات الموقع كلها أمامك، مع لوحات SCADA للعمليات الصناعية." data-en="Every reading in front of you, with SCADA boards for industrial operations.">قراءات الموقع كلها أمامك، مع لوحات SCADA للعمليات الصناعية.</p></li><li><h3 data-editable-key="tk-platform-h3-2" data-ar="تنبيهات فورية" data-en="Instant alerts">تنبيهات فورية</h3><p data-editable-key="tk-platform-p-3" data-ar="بالبريد والرسائل النصية وتطبيق الجوال عند تجاوز أي حد." data-en="By email, SMS and mobile app when any limit is crossed.">بالبريد والرسائل النصية وتطبيق الجوال عند تجاوز أي حد.</p></li><li><h3 data-editable-key="tk-platform-h3-3" data-ar="أتمتة وقواعد ذكية" data-en="Automation and rules">أتمتة وقواعد ذكية</h3><p data-editable-key="tk-platform-p-4" data-ar="محرك قواعد يعالج البيانات وينفّذ الأوامر تلقائياً." data-en="A rules engine that processes data and runs commands automatically.">محرك قواعد يعالج البيانات وينفّذ الأوامر تلقائياً.</p></li><li><h3 data-editable-key="tk-platform-h3-4" data-ar="تقارير مجدولة" data-en="Scheduled reports">تقارير مجدولة</h3><p data-editable-key="tk-platform-p-5" data-ar="تقارير دورية تصل بالبريد، وتصدير البيانات إلى Excel." data-en="Regular reports by email, and data export to Excel.">تقارير دورية تصل بالبريد، وتصدير البيانات إلى Excel.</p></li><li><h3 data-editable-key="tk-platform-h3-5" data-ar="تحكم عن بُعد" data-en="Remote control">تحكم عن بُعد</h3><p data-editable-key="tk-platform-p-6" data-ar="أرسل الأوامر للأجهزة وحدّث برمجياتها من مكانك." data-en="Send commands to devices and update their firmware from anywhere.">أرسل الأوامر للأجهزة وحدّث برمجياتها من مكانك.</p></li><li><h3 data-editable-key="tk-platform-h3-6" data-ar="تطبيق جوال" data-en="Mobile app">تطبيق جوال</h3><p data-editable-key="tk-platform-p-7" data-ar="تابع منشأتك واستقبل الإنذارات على iOS وAndroid." data-en="Follow your facility and receive alarms on iOS and Android.">تابع منشأتك واستقبل الإنذارات على iOS وAndroid.</p></li></ul>
       </div>
     </section>
 
-    <!-- 9. SECTION 04: الأجهزة والمستشعرات (#hardware — 4 SLOTS · 1000×1000 px) -->
-    <section class="section hardware-section" id="hardware">
+    <!-- 8. DEVICES -->
+    <section class="tk-sec tk-devs" id="devices">
       <div class="wrap">
-        <div class="section-head reveal">
-          <div class="index" data-ar="04 / الأجهزة والمستشعرات" data-en="04 / IOT GATEWAYS &amp; SENSORS">04 / الأجهزة والمستشعرات</div>
-          <h2 data-ar="بوابات ربط ومستشعرات بمعايير صناعية." data-en="Industrial-grade connectivity gateways and edge sensors.">بوابات ربط ومستشعرات بمعايير صناعية.</h2>
-          <p data-ar="أضف وحدات الاستشعار والبوابات المطلوبة مباشرة إلى طلب العرض الفني والتسعير." data-en="Bundle gateways and industrial sensors directly into your enterprise quote request.">أضف وحدات الاستشعار والبوابات المطلوبة مباشرة إلى طلب العرض الفني والتسعير.</p>
-        </div>
-
-        <div class="hw-grid reveal" id="hardware-grid"></div>
-      </div>
-    </section>
-
-    <!-- 10. SECTION 05: المواصفات والمعمارية (#specs) -->
-    <section class="section specs-section" id="specs">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <div class="index" data-ar="05 / المواصفات والمعمارية" data-en="05 / TECHNICAL SPECIFICATIONS">05 / المواصفات والمعمارية</div>
-          <h2 data-ar="المواصفات التقنية وخيارات الاستضافة." data-en="Technical Specifications &amp; Hosting Options.">المواصفات التقنية وخيارات الاستضافة.</h2>
-          <p data-ar="تُضبط بروتوكولات الربط وبنية الاستضافة وفق متطلبات كل منشأة وسياسات أمن البيانات المعتمدة." data-en="Connectivity protocols and hosting architecture are tailored to each facility’s security governance.">تُضبط بروتوكولات الربط وبنية الاستضافة وفق متطلبات كل منشأة وسياسات أمن البيانات المعتمدة.</p>
-        </div>
-
-        <div class="tableWrap reveal">
-          <table class="spec-table">
-            <thead>
-              <tr>
-                <th data-ar="النطاق التقني" data-en="Technical Domain">النطاق التقني</th>
-                <th data-ar="المواصفات المعتمدة في منظومة ذكائي" data-en="Thakai Supported Architecture">المواصفات المعتمدة في منظومة ذكائي</th>
-                <th data-ar="مزايا التشغيل للمنشأة" data-en="Operational Advantage">مزايا التشغيل للمنشأة</th>
-              </tr>
-            </thead>
-            <tbody id="specs-tbody"><tr><th scope="row">شبكات وبروتوكولات الاستشعار</th><td data-editable-key="sp-1_v">LoRaWAN، NB-IoT، 4G LTE / 5G، BLE 5.2، Wi-Fi، وربط صناعي سلكي عبر Modbus RTU/TCP و BACnet.</td><td data-editable-key="sp-1_a">تغطية مرنة للمسافات البعيدة والأقبية والمواقع الصناعية بأقل استهلاك للطاقة.</td></tr><tr><th scope="row">واجهات التكامل والربط البرمجي</th><td data-editable-key="sp-2_v">واجهات RESTful API، MQTT Broker، Webhooks، وموصلات جاهزة لأنظمة ERP و BMS و SCADA.</td><td data-editable-key="sp-2_a">تبادل لحظي للبيانات وأوامر العمل مع الأنظمة القائمة في المنشأة دون ازدواجية.</td></tr><tr><th scope="row">خيارات الاستضافة والنشر</th><td data-editable-key="sp-3_v">استضافة سحابية وطنية، أو استضافة محلية كاملة داخل خوادم المنشأة (On-Premise)، أو بنية هجينة.</td><td data-editable-key="sp-3_a">امتثال كامل لمتطلبات حوكمة وسيادة البيانات في الجهات الحكومية والمنشآت الحيوية.</td></tr><tr><th scope="row">أمن وتشفير البيانات</th><td data-editable-key="sp-4_v">تشفير AES-128 / TLS 1.3 من المستشعر حتى المنصة، مع تحكم بالصلاحيات وسجل تدقيق كامل.</td><td data-editable-key="sp-4_a">حماية موثوقة لقنوات القياس وأوامر التحكم عن بُعد.</td></tr><tr><th scope="row">إدارة وتحديث الأجهزة عن بُعد</th><td data-editable-key="sp-5_v">مراقبة صحة البطاريات، جودة الإشارة، وتحديث الإعدادات عن بُعد (OTA) لآلاف الوحدات.</td><td data-editable-key="sp-5_a">استدامة تشغيلية عالية وتقليل الزيارات الميدانية للصيانة.</td></tr></tbody>
-          </table>
-        </div>
-      </div>
-    </section>
-
-    <!-- 11. SECTION 06: القطاعات المستفيدة (#sectors) -->
-    <section class="section sectors-section" id="sectors">
-      <div class="wrap">
-        <div class="section-head no-sub reveal">
-          <div class="index" data-ar="06 / القطاعات المستفيدة" data-en="06 / ENTERPRISE SECTORS">06 / القطاعات المستفيدة</div>
-          <h2 data-ar="تطبيقات ميدانية عبر القطاعات الحيوية." data-en="Field deployments across vital enterprise sectors.">تطبيقات ميدانية عبر القطاعات الحيوية.</h2>
-        </div>
-
-        <div class="sector-list reveal">
-          <div class="sector-row" tabindex="0" role="button" data-sector-quote="المرافق والمباني التجارية والإدارية">
-            <span class="sector-num">01</span>
-            <span class="sector-name" data-ar="المرافق والمباني التجارية والإدارية" data-en="Commercial Buildings &amp; Facility Management">المرافق والمباني التجارية والإدارية</span>
-            <small class="sector-tag" data-ar="كفاءة الطاقة، التكييف، وجودة البيئة الداخلية" data-en="Energy optimization, HVAC &amp; indoor air quality">كفاءة الطاقة، التكييف، وجودة البيئة الداخلية</small>
-            <span class="sector-arrow" aria-hidden="true">↗</span>
-          </div>
-          <div class="sector-row" tabindex="0" role="button" data-sector-quote="المصانع والمدن الصناعية">
-            <span class="sector-num">02</span>
-            <span class="sector-name" data-ar="المصانع والمدن الصناعية" data-en="Industrial Plants &amp; Manufacturing">المصانع والمدن الصناعية</span>
-            <small class="sector-tag" data-ar="الصيانة التنبؤية للمعدات واستشعار السلامة الصناعية" data-en="Predictive machine maintenance &amp; industrial safety">الصيانة التنبؤية للمعدات واستشعار السلامة الصناعية</small>
-            <span class="sector-arrow" aria-hidden="true">↗</span>
-          </div>
-          <div class="sector-row" tabindex="0" role="button" data-sector-quote="المستودعات وسلاسل التبريد واللوجستيات">
-            <span class="sector-num">03</span>
-            <span class="sector-name" data-ar="المستودعات وسلاسل التبريد واللوجستيات" data-en="Warehousing, Cold Chain &amp; Logistics">المستودعات وسلاسل التبريد واللوجستيات</span>
-            <small class="sector-tag" data-ar="مراقبة الحرارة والرطوبة وتتبع الأصول والشحنات" data-en="Continuous thermal compliance &amp; live asset tracking">مراقبة الحرارة والرطوبة وتتبع الأصول والشحنات</small>
-            <span class="sector-arrow" aria-hidden="true">↗</span>
-          </div>
-          <div class="sector-row" tabindex="0" role="button" data-sector-quote="الطاقة والمياه والبنية التحتية">
-            <span class="sector-num">04</span>
-            <span class="sector-name" data-ar="الطاقة والمياه والبنية التحتية" data-en="Energy, Water &amp; Critical Infrastructure">الطاقة والمياه والبنية التحتية</span>
-            <small class="sector-tag" data-ar="مراقبة المولدات، الخزانات، المحطات، وكشف التسربات" data-en="Generators, tank telemetry &amp; leak detection">مراقبة المولدات، الخزانات، المحطات، وكشف التسربات</small>
-            <span class="sector-arrow" aria-hidden="true">↗</span>
-          </div>
-          <div class="sector-row" tabindex="0" role="button" data-sector-quote="الرعاية الصحية والمجمعات الذكية">
-            <span class="sector-num">05</span>
-            <span class="sector-name" data-ar="الرعاية الصحية والمجمعات الذكية" data-en="Healthcare Campuses &amp; Smart Complexes">الرعاية الصحية والمجمعات الذكية</span>
-            <small class="sector-tag" data-ar="حماية المخزون الدوائي، تتبع المعدات، والمواقف الذكية" data-en="Medical storage compliance, asset location &amp; smart parking">حماية المخزون الدوائي، تتبع المعدات، والمواقف الذكية</small>
-            <span class="sector-arrow" aria-hidden="true">↗</span>
-          </div>
-        </div>
+        <header class="tk-head"><h2 class="tk-h2" data-editable-key="tk-devices-h2-1" data-ar="أجهزة Milesight المتوافقة مع ذكائي." data-en="Milesight devices, ready for Thakai.">أجهزة Milesight المتوافقة مع ذكائي.</h2><p data-editable-key="tk-devices-p-1" data-ar="المجموعة وكيل لشركة Milesight. نوفّر الأجهزة والربط والتركيب والدعم." data-en="The Group is an agent for Milesight. We supply, connect, install and support the devices.">المجموعة وكيل لشركة Milesight. نوفّر الأجهزة والربط والتركيب والدعم.</p></header>
+        <ul class="tk-devices">
+          <li><div class="tk-tile" data-slot-id="tk-dev-am319"><img src="assets/images/thakai/devices/am319.webp" alt="AM300 Series" loading="lazy" data-slot-img="tk-dev-am319"><span class="slot-size-pill" data-editor-ui>600 × 450 px</span><div class="slot-toolbar" data-editor-ui><button type="button" class="slot-btn" data-action="upload" data-ar="تغيير الصورة" data-en="Replace">تغيير الصورة</button><button type="button" class="slot-btn" data-action="reset" data-ar="استعادة الأصل" data-en="Restore">استعادة الأصل</button></div></div><span class="tk-model" dir="ltr">AM300 Series</span><h3 data-editable-key="tk-devices-h3-1" data-ar="جودة الهواء الداخلي" data-en="Indoor Air Quality">جودة الهواء الداخلي</h3><p data-editable-key="tk-devices-p-2" data-ar="حتى 9 مؤشرات للهواء، مع شاشة تعرض القراءة في المكان نفسه." data-en="Up to 9 air parameters, with a display that shows the reading on the spot.">حتى 9 مؤشرات للهواء، مع شاشة تعرض القراءة في المكان نفسه.</p></li>
+          <li><div class="tk-tile" data-slot-id="tk-dev-gs601"><img src="assets/images/thakai/devices/gs601.webp" alt="GS601" loading="lazy" data-slot-img="tk-dev-gs601"><span class="slot-size-pill" data-editor-ui>600 × 450 px</span><div class="slot-toolbar" data-editor-ui><button type="button" class="slot-btn" data-action="upload" data-ar="تغيير الصورة" data-en="Replace">تغيير الصورة</button><button type="button" class="slot-btn" data-action="reset" data-ar="استعادة الأصل" data-en="Restore">استعادة الأصل</button></div></div><span class="tk-model" dir="ltr">GS601</span><h3 data-editable-key="tk-devices-h3-2" data-ar="كاشف التدخين والفيب" data-en="Smoking &amp; Vape Detector">كاشف التدخين والفيب</h3><p data-editable-key="tk-devices-p-3" data-ar="يكشف السجائر العادية والإلكترونية في الأماكن الممنوعة." data-en="Detects cigarettes and e-cigarettes where they are not allowed.">يكشف السجائر العادية والإلكترونية في الأماكن الممنوعة.</p></li>
+          <li><div class="tk-tile" data-slot-id="tk-dev-vs133"><img src="assets/images/thakai/devices/vs133.webp" alt="VS133" loading="lazy" data-slot-img="tk-dev-vs133"><span class="slot-size-pill" data-editor-ui>600 × 450 px</span><div class="slot-toolbar" data-editor-ui><button type="button" class="slot-btn" data-action="upload" data-ar="تغيير الصورة" data-en="Replace">تغيير الصورة</button><button type="button" class="slot-btn" data-action="reset" data-ar="استعادة الأصل" data-en="Restore">استعادة الأصل</button></div></div><span class="tk-model" dir="ltr">VS133</span><h3 data-editable-key="tk-devices-h3-3" data-ar="عدّاد الزوار" data-en="People Counter">عدّاد الزوار</h3><p data-editable-key="tk-devices-p-4" data-ar="يعدّ حركة الدخول والخروج، بدقة تصل إلى 99.8% حسب الشركة المصنّعة." data-en="Counts entries and exits, with accuracy up to 99.8% according to the manufacturer.">يعدّ حركة الدخول والخروج، بدقة تصل إلى 99.8% حسب الشركة المصنّعة.</p></li>
+          <li><div class="tk-tile" data-slot-id="tk-dev-em300-th"><img src="assets/images/thakai/devices/em300-th.webp" alt="EM300-TH" loading="lazy" data-slot-img="tk-dev-em300-th"><span class="slot-size-pill" data-editor-ui>600 × 450 px</span><div class="slot-toolbar" data-editor-ui><button type="button" class="slot-btn" data-action="upload" data-ar="تغيير الصورة" data-en="Replace">تغيير الصورة</button><button type="button" class="slot-btn" data-action="reset" data-ar="استعادة الأصل" data-en="Restore">استعادة الأصل</button></div></div><span class="tk-model" dir="ltr">EM300-TH</span><h3 data-editable-key="tk-devices-h3-4" data-ar="الحرارة والرطوبة" data-en="Temperature &amp; Humidity">الحرارة والرطوبة</h3><p data-editable-key="tk-devices-p-5" data-ar="للمستودعات وغرف الأدوية والبيوت المحمية." data-en="For warehouses, medicine rooms and greenhouses.">للمستودعات وغرف الأدوية والبيوت المحمية.</p></li>
+          <li><div class="tk-tile" data-slot-id="tk-dev-em300-zld"><img src="assets/images/thakai/devices/em300-zld.webp" alt="EM300-SLD / ZLD" loading="lazy" data-slot-img="tk-dev-em300-zld"><span class="slot-size-pill" data-editor-ui>600 × 450 px</span><div class="slot-toolbar" data-editor-ui><button type="button" class="slot-btn" data-action="upload" data-ar="تغيير الصورة" data-en="Replace">تغيير الصورة</button><button type="button" class="slot-btn" data-action="reset" data-ar="استعادة الأصل" data-en="Restore">استعادة الأصل</button></div></div><span class="tk-model" dir="ltr">EM300-SLD / ZLD</span><h3 data-editable-key="tk-devices-h3-5" data-ar="كشف تسرب المياه" data-en="Water Leak Detection">كشف تسرب المياه</h3><p data-editable-key="tk-devices-p-6" data-ar="في نقطة محددة، أو على امتداد منطقة كاملة بكابل استشعار." data-en="At a single point, or along a whole zone with a sensing cable.">في نقطة محددة، أو على امتداد منطقة كاملة بكابل استشعار.</p></li>
+          <li><div class="tk-tile" data-slot-id="tk-dev-em400-mud"><img src="assets/images/thakai/devices/em400-mud.webp" alt="EM400-MUD" loading="lazy" data-slot-img="tk-dev-em400-mud"><span class="slot-size-pill" data-editor-ui>600 × 450 px</span><div class="slot-toolbar" data-editor-ui><button type="button" class="slot-btn" data-action="upload" data-ar="تغيير الصورة" data-en="Replace">تغيير الصورة</button><button type="button" class="slot-btn" data-action="reset" data-ar="استعادة الأصل" data-en="Restore">استعادة الأصل</button></div></div><span class="tk-model" dir="ltr">EM400-MUD</span><h3 data-editable-key="tk-devices-h3-6" data-ar="المستوى والمسافة" data-en="Level &amp; Distance">المستوى والمسافة</h3><p data-editable-key="tk-devices-p-7" data-ar="يقيس امتلاء الحاويات والخزانات بالموجات فوق الصوتية." data-en="Measures how full bins and tanks are, using ultrasound.">يقيس امتلاء الحاويات والخزانات بالموجات فوق الصوتية.</p></li>
+          <li><div class="tk-tile" data-slot-id="tk-dev-ct3xx"><img src="assets/images/thakai/devices/ct3xx.webp" alt="CT3xx" loading="lazy" data-slot-img="tk-dev-ct3xx"><span class="slot-size-pill" data-editor-ui>600 × 450 px</span><div class="slot-toolbar" data-editor-ui><button type="button" class="slot-btn" data-action="upload" data-ar="تغيير الصورة" data-en="Replace">تغيير الصورة</button><button type="button" class="slot-btn" data-action="reset" data-ar="استعادة الأصل" data-en="Restore">استعادة الأصل</button></div></div><span class="tk-model" dir="ltr">CT3xx</span><h3 data-editable-key="tk-devices-h3-7" data-ar="قياس استهلاك الكهرباء" data-en="Current &amp; Energy Metering">قياس استهلاك الكهرباء</h3><p data-editable-key="tk-devices-p-8" data-ar="يُركّب بالمشبك دون فصل الكهرباء، ولا يحتاج إلى بطارية." data-en="Clamps on without cutting power, and needs no battery.">يُركّب بالمشبك دون فصل الكهرباء، ولا يحتاج إلى بطارية.</p></li>
+          <li><div class="tk-tile" data-slot-id="tk-dev-uc701"><img src="assets/images/thakai/devices/uc701.webp" alt="UC701" loading="lazy" data-slot-img="tk-dev-uc701"><span class="slot-size-pill" data-editor-ui>600 × 450 px</span><div class="slot-toolbar" data-editor-ui><button type="button" class="slot-btn" data-action="upload" data-ar="تغيير الصورة" data-en="Replace">تغيير الصورة</button><button type="button" class="slot-btn" data-action="reset" data-ar="استعادة الأصل" data-en="Restore">استعادة الأصل</button></div></div><span class="tk-model" dir="ltr">UC701</span><h3 data-editable-key="tk-devices-h3-8" data-ar="التحكم في المكيفات" data-en="AC Controller">التحكم في المكيفات</h3><p data-editable-key="tk-devices-p-9" data-ar="يتحكم في المكيفات القائمة بالأشعة تحت الحمراء، وبجداول تشغيل." data-en="Controls existing air conditioners by infrared, with schedules.">يتحكم في المكيفات القائمة بالأشعة تحت الحمراء، وبجداول تشغيل.</p></li>
+          <li><div class="tk-tile" data-slot-id="tk-dev-ug65"><img src="assets/images/thakai/devices/ug65.webp" alt="UG65" loading="lazy" data-slot-img="tk-dev-ug65"><span class="slot-size-pill" data-editor-ui>600 × 450 px</span><div class="slot-toolbar" data-editor-ui><button type="button" class="slot-btn" data-action="upload" data-ar="تغيير الصورة" data-en="Replace">تغيير الصورة</button><button type="button" class="slot-btn" data-action="reset" data-ar="استعادة الأصل" data-en="Restore">استعادة الأصل</button></div></div><span class="tk-model" dir="ltr">UG65</span><h3 data-editable-key="tk-devices-h3-9" data-ar="بوابة الاتصال LoRaWAN" data-en="LoRaWAN Gateway">بوابة الاتصال LoRaWAN</h3><p data-editable-key="tk-devices-p-10" data-ar="تجمع قراءات الأجهزة وترسلها إلى المنصة. حماية IP65." data-en="Collects device readings and sends them to the platform. IP65 rated.">تجمع قراءات الأجهزة وترسلها إلى المنصة. حماية IP65.</p></li></ul>
       </div>
     </section>
 
@@ -474,8 +211,8 @@
       <div class="wrap contact-inner reveal">
         <div class="contact-copy">
           <div class="eyebrow" data-ar="ذكائي · التحول الرقمي والتشغيل الذكي" data-en="THAKAI · ENTERPRISE IOT DEPLOYMENT">ذكائي · التحول الرقمي والتشغيل الذكي</div>
-          <h2 data-ar="حوّل بيانات منشأتك إلى تشغيل ذكي مع ذكائي." data-en="Turn your facility data into smart operations with Thakai.">حوّل بيانات منشأتك إلى تشغيل ذكي مع ذكائي.</h2>
-          <p data-ar="تواصل مع مهندسي حلول إنترنت الأشياء في مجموعة عبدالرحمن الشريف التجارية لطلب عرض توضيحي للمنصة أو دراسة احتياج موقعكم." data-en="Connect with IoT solutions engineers at Abdulrahman Al-Sharif Group to schedule a live demo or site assessment.">تواصل مع مهندسي حلول إنترنت الأشياء في مجموعة عبدالرحمن الشريف التجارية لطلب عرض توضيحي للمنصة أو دراسة احتياج موقعكم.</p>
+          <h2 data-editable-key="tk-contact-h2-1" data-ar="حوّل بيانات منشأتك إلى تشغيل ذكي مع ذكائي." data-en="Turn your facility data into smart operations with Thakai.">حوّل بيانات منشأتك إلى تشغيل ذكي مع ذكائي.</h2>
+          <p data-editable-key="tk-contact-p-1" data-ar="تواصل مع مهندسي حلول إنترنت الأشياء في مجموعة عبدالرحمن الشريف التجارية لطلب عرض توضيحي للمنصة أو دراسة احتياج موقعكم." data-en="Connect with IoT solutions engineers at Abdulrahman Al-Sharif Group to schedule a live demo or site assessment.">تواصل مع مهندسي حلول إنترنت الأشياء في مجموعة عبدالرحمن الشريف التجارية لطلب عرض توضيحي للمنصة أو دراسة احتياج موقعكم.</p>
         </div>
         <button type="button" class="button-light" id="cta-demo-btn" data-ar="اطلب عرضاً توضيحياً أو عرض سعر ↗" data-en="Request Demo or Enterprise Quote ↗">اطلب عرضاً توضيحياً أو عرض سعر ↗</button>
       </div>
@@ -499,22 +236,20 @@
         </div>
 
         <div class="footer-col">
-          <h4 data-ar="منظومة ذكائي" data-en="THAKAI IOT">منظومة ذكائي</h4>
+          <h4 data-ar="ذكائي" data-en="THAKAI">ذكائي</h4>
           <ul>
-            <li><a href="#pillars" data-ar="معمارية المنظومة" data-en="System Architecture">معمارية المنظومة</a></li>
-            <li><a href="#solutions" data-ar="الحلول الذكية" data-en="Smart Solutions">الحلول الذكية</a></li>
-            <li><a href="#platform" data-ar="منصة التحكم اللحظي" data-en="Command Platform">منصة التحكم اللحظي</a></li>
-            <li><a href="#hardware" data-ar="البوابات والمستشعرات" data-en="Gateways &amp; Sensors">البوابات والمستشعرات</a></li>
+            <li><a href="#solutions" data-ar="الحلول" data-en="Solutions">الحلول</a></li>
+            <li><a href="#how" data-ar="كيف يعمل" data-en="How It Works">كيف يعمل</a></li>
+            <li><a href="#platform" data-ar="المنصة" data-en="Platform">المنصة</a></li>
+            <li><a href="#devices" data-ar="الأجهزة" data-en="Devices">الأجهزة</a></li>
           </ul>
         </div>
 
         <div class="footer-col">
           <h4 data-ar="مجالات التطبيق" data-en="APPLICATIONS">مجالات التطبيق</h4>
           <ul>
-            <li><a href="#solutions" data-ar="إدارة المباني والطاقة" data-en="Smart Buildings &amp; Energy">إدارة المباني والطاقة</a></li>
-            <li><a href="#solutions" data-ar="تتبع الأصول والمستودعات" data-en="Asset &amp; Warehouse Tracking">تتبع الأصول والمستودعات</a></li>
-            <li><a href="#solutions" data-ar="مراقبة سلاسل التبريد" data-en="Cold-Chain Compliance">مراقبة سلاسل التبريد</a></li>
-            <li><a href="#solutions" data-ar="الصيانة التنبؤية" data-en="Predictive Maintenance">الصيانة التنبؤية</a></li>
+            <li><a href="#uses" data-ar="الاستخدامات" data-en="Use Cases">الاستخدامات</a></li>
+            <li><a href="#sectors" data-ar="القطاعات" data-en="Sectors">القطاعات</a></li>
           </ul>
         </div>
 
@@ -522,7 +257,7 @@
           <h4 data-ar="التواصل والتوريد" data-en="ENGAGEMENT">التواصل والتوريد</h4>
           <ul>
             <li><button type="button" class="footer-link-btn" id="footer-demo-btn" data-ar="طلب عرض توضيحي للمنصة" data-en="Schedule Platform Demo">طلب عرض توضيحي للمنصة</button></li>
-            <li><a href="#specs" data-ar="المواصفات وخيارات الاستضافة" data-en="Specs &amp; Hosting">المواصفات وخيارات الاستضافة</a></li>
+            <li><a href="#platform" data-ar="خيارات الاستضافة" data-en="Hosting Options">خيارات الاستضافة</a></li>
             <li><a href="#top" data-ar="العودة لأعلى الصفحة" data-en="Back to Top">العودة لأعلى الصفحة</a></li>
             <li><a href="index.html" data-ar="موقع المجموعة" data-en="Group Website">موقع المجموعة</a></li>
           </ul>
@@ -541,7 +276,7 @@
     <div class="wrap studio-inner">
       <div class="studio-status">
         <div class="studio-mode-switch">
-          <button type="button" class="mode-btn active" id="btn-mode-edit" data-ar="✎ وضع وضع الصور" data-en="✎ Image Placement Mode">✎ وضع وضع الصور</button>
+          <button type="button" class="mode-btn active" id="btn-mode-edit" data-ar="✎ وضع التحرير" data-en="✎ Edit Mode">✎ وضع التحرير</button>
           <button type="button" class="mode-btn" id="btn-mode-preview" data-ar="👁 معاينة الصفحة النهائية" data-en="👁 Preview Final Page">👁 معاينة الصفحة النهائية</button>
         </div>
         <span class="studio-hint" data-ar="اضغط على أي إطار صورة أو اسحب الصورة إليه مباشرة — الحفظ تلقائي" data-en="Click or drag an image onto any highlighted frame — auto-saved">اضغط على أي إطار صورة أو اسحب الصورة إليه مباشرة — الحفظ تلقائي</span>
@@ -549,7 +284,7 @@
       <div class="studio-actions">
         <button type="button" class="studio-btn" id="btn-open-drawer">
           <span data-ar="أماكن الصور" data-en="Image Slots">أماكن الصور</span>
-          <span class="studio-count-pill" id="studio-progress-pill">0 / 18</span>
+          <span class="studio-count-pill" id="studio-progress-pill">0 / 20</span>
         </button>
         <button type="button" class="studio-btn primary" id="btn-export-html" data-ar="⬆ نشر الصور على الموقع" data-en="⬆ Publish Images">⬆ نشر الصور على الموقع</button>
         <button type="button" class="studio-btn" id="btn-reset-all" data-ar="إعادة ضبط" data-en="Reset All">إعادة ضبط</button>
@@ -560,33 +295,11 @@
   <div class="drawer-backdrop" id="drawer-backdrop" data-editor-ui></div>
   <aside class="aag-drawer" id="aag-drawer" data-editor-ui aria-labelledby="drawer-title">
     <div class="drawer-head">
-      <h3 id="drawer-title" data-ar="أماكن صور ذكائي (18 موضعاً)" data-en="Thakai Page Image Slots (18 Slots)">أماكن صور ذكائي (18 موضعاً)</h3>
+      <h3 id="drawer-title" data-ar="أماكن صور ذكائي (20 موضعاً)" data-en="Thakai Page Image Slots (20 Slots)">أماكن صور ذكائي (20 موضعاً)</h3>
       <button type="button" class="drawer-close" id="btn-close-drawer" aria-label="إغلاق">✕</button>
     </div>
     <div class="drawer-body" id="drawer-slots-container"></div>
   </aside>
-
-  <!-- 14. BOTTOM IMAGE PLACEMENT STUDIO BAR & ALL-SLOTS DRAWER -->
-
-  <!-- Solution Technical Detail Modal -->
-  <dialog class="aag-modal" id="sol-detail-dialog" aria-labelledby="sol-modal-title">
-    <div class="modal-head">
-      <h3 id="sol-modal-title">التفاصيل الفنية للحل</h3>
-      <button type="button" class="modal-close" id="close-sol-dialog" aria-label="إغلاق">✕</button>
-    </div>
-    <div class="modal-body">
-      <div>
-        <span class="sol-cat-pill" id="sol-modal-cat"></span>
-        <h4 id="sol-modal-name" style="margin:10px 0 6px;font-size:18.5px;color:var(--ink);"></h4>
-        <p id="sol-modal-desc" style="margin:0;font-size:14px;color:var(--gray700);line-height:1.65;"></p>
-      </div>
-      <div class="sol-modal-grid" id="sol-modal-specs"></div>
-      <div class="modal-actions">
-        <button type="button" class="button-ghost" id="cancel-sol-btn" data-ar="إغلاق" data-en="Close">إغلاق</button>
-        <button type="button" class="button-red" id="sol-modal-quote-btn" data-ar="اطلب هذا الحل لمنشأتك ↗" data-en="Request This Solution ↗">اطلب هذا الحل لمنشأتك ↗</button>
-      </div>
-    </div>
-  </dialog>
 
   <!-- Quote & Demo Request Modal -->
   <dialog class="aag-modal" id="quote-dialog" aria-labelledby="quote-dialog-title">
@@ -624,7 +337,7 @@
         <input type="text" id="q-solution" required="">
       </div>
       <div class="field">
-        <label for="q-hw" data-ar="البوابات والمستشعرات المضافة" data-en="Bundled Gateways &amp; Sensors">البوابات والمستشعرات المضافة</label>
+        <label for="q-hw" data-ar="المستشعرات المطلوبة" data-en="Required Sensors">المستشعرات المطلوبة</label>
         <input type="text" id="q-hw">
       </div>
       <div class="field">
@@ -638,16 +351,13 @@
     </form>
   </dialog>
 
-  <!-- Reset Confirmation Modal -->
-
-  <!-- Reset Confirmation Modal -->
   <dialog class="aag-modal" id="reset-dialog" data-editor-ui aria-labelledby="reset-dialog-title">
     <div class="modal-head">
       <h3 id="reset-dialog-title" data-ar="إعادة ضبط جميع الصور والنصوص؟" data-en="Reset all uploaded images and text edits?">إعادة ضبط جميع الصور والنصوص؟</h3>
       <button type="button" class="modal-close" id="close-reset-dialog" aria-label="إغلاق">✕</button>
     </div>
     <div class="modal-body">
-      <p style="margin:0;font-size:14.5px;color:var(--gray700);" data-ar="سيتم مسح الصور المرفوعة والتعديلات النصية واستعادة المخططات الهندسية الافتراضية." data-en="All uploaded images and text edits will be cleared and default schematics restored.">سيتم مسح الصور المرفوعة والتعديلات النصية واستعادة المخططات الهندسية الافتراضية.</p>
+      <p style="margin:0;font-size:14.5px;color:var(--gray700);" data-ar="سيتم مسح الصور المرفوعة والتعديلات النصية واستعادة الصور والنصوص الأصلية." data-en="All uploaded images and text edits will be cleared and the original images and texts restored.">سيتم مسح الصور المرفوعة والتعديلات النصية واستعادة الصور والنصوص الأصلية.</p>
       <div class="modal-actions">
         <button type="button" class="button-ghost" id="cancel-reset-btn" data-ar="إلغاء" data-en="Cancel">إلغاء</button>
         <button type="button" class="button-red" id="confirm-reset-btn" data-ar="نعم، إعادة الضبط" data-en="Yes, Reset All">نعم، إعادة الضبط</button>
@@ -655,14 +365,14 @@
     </div>
   </dialog>
 
+  <div class="tk-nav" role="group" aria-label="التنقل بين الأقسام" data-aria-ar="التنقل بين الأقسام" data-aria-en="Move between sections"><button type="button" data-move="-1" aria-label="القسم السابق" data-aria-ar="القسم السابق" data-aria-en="Previous section"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button><button type="button" data-move="1" aria-label="القسم التالي" data-aria-ar="القسم التالي" data-aria-en="Next section"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></button></div>
+
   <div class="aag-toast" id="aag-toast" role="status" aria-live="polite">
     <strong id="toast-title">تم الحفظ</strong>
     <span id="toast-body">تم حفظ التعديلات تلقائياً.</span>
   </div>
 
-
   <script src="assets/content.js"></script>
   <script src="assets/js/site.js"></script>
-  <script src="assets/js/thakai-iot.js"></script>
-
+  <script src="assets/js/thakai-iot.js?v=2"></script>
 </body></html>
