@@ -2475,3 +2475,37 @@ main .hero-content h1,
 main .section-head h2,
 main .contact-copy h2 { font-weight: 600; }
 .service-row strong { font-weight: 600; }
+
+/* Dark hero, same mood as the Thakai page */
+.hero-dark {
+  position: relative;
+  display: grid;
+  align-items: center;
+  min-height: max(560px, min(calc(100svh - 158px), 820px));
+  padding-block: 56px;
+  overflow: clip;
+  color: var(--white);
+  background: radial-gradient(75% 95% at 24% 52%, rgba(227, 0, 0, .22), transparent 62%), radial-gradient(75% 90% at 82% 6%, rgba(60, 68, 68, .75), transparent 65%), var(--ink);
+}
+[dir="ltr"] .hero-dark { background: radial-gradient(75% 95% at 76% 52%, rgba(227, 0, 0, .22), transparent 62%), radial-gradient(75% 90% at 18% 6%, rgba(60, 68, 68, .75), transparent 65%), var(--ink); }
+.hero-dark .hero-content { position: relative; z-index: 1; }
+.hero-dark .eyebrow { color: var(--gray300); }
+main .hero-dark .hero-content h1 { color: var(--white); line-height: 1.2; }
+.hero-dark .hero-content h1 span { color: var(--red); }
+.hero-dark .hero-copy { color: var(--gray150); }
+.hero-dark .text-link { color: var(--white); border-color: rgba(255, 255, 255, .3); }
+.hero-dark .text-link:hover { color: var(--white); border-color: var(--red); }
+.hero-dark .hero-meta { border-color: rgba(255, 255, 255, .2); color: var(--gray150); }
+.hero-dark .hero-meta b { color: var(--gray300); }
+.hero-orbits { position: absolute; top: 50%; left: 27%; width: min(760px, 54vw); translate: -50% -50%; overflow: visible; pointer-events: none; }
+[dir="ltr"] .hero-orbits { left: 73%; }
+.hero-orbits circle { fill: none; stroke: rgba(255, 255, 255, .2); stroke-width: 1; vector-effect: non-scaling-stroke; }
+.hero-orbits .arc { stroke: var(--red); stroke-width: 2.5; stroke-linecap: round; stroke-dasharray: 16 100; transform-origin: 400px 400px; animation: hero-spin 22s linear infinite; }
+@keyframes hero-spin { to { transform: rotate(360deg); } }
+.hero-plain .hero-visual { display: none; }
+@media (max-width: 1023px) {
+  .hero-dark { min-height: 0; padding-block: 64px 48px; }
+  .hero-orbits, [dir="ltr"] .hero-orbits { top: 34%; left: 12%; width: 118vw; opacity: .55; }
+  [dir="ltr"] .hero-orbits { left: 88%; }
+}
+@media (prefers-reduced-motion: reduce) { .hero-orbits .arc { animation: none; } }
