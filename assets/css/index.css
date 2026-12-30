@@ -630,50 +630,6 @@ html[lang="en"] .section-head h2 {
 /* ==========================================================================
    6. SECTION 01: المجموعة (#about)
    ========================================================================== */
-.about {
-  background: var(--white);
-}
-
-.about-layout {
-  display: flex;
-  flex-direction: column;
-  gap: 42px;
-}
-
-.about-top {
-  display: grid;
-  grid-template-columns: 1.25fr 0.75fr;
-  gap: clamp(28px, 5vw, 64px);
-  align-items: start;
-}
-
-/* A lead sentence: it must stay quieter than the section heading above it */
-.about-statement {
-  font-size: clamp(18px, 1.75vw, 23px);
-  font-weight: 400;
-  line-height: 1.7;
-  margin: 0;
-  color: var(--ink);
-}
-
-.about-statement em {
-  font-style: normal;
-  font-weight: 500;
-  color: var(--red-dark);
-}
-
-.about-detail {
-  border-inline-start: 1px solid var(--gray300);
-  padding-inline-start: 24px;
-}
-
-.about-detail p {
-  margin: 0;
-  font-size: 15.5px;
-  color: var(--gray700);
-  line-height: 1.72;
-}
-
 .aag-photo {
   margin: 0;
 }
@@ -688,39 +644,6 @@ html[lang="en"] .section-head h2 {
   display: flex;
   align-items: center;
   justify-content: center;
-}
-
-.about-drawing {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  border-block: var(--line);
-}
-
-.drawing-step {
-  padding: 22px 20px;
-  border-inline-start: var(--line);
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-}
-
-.drawing-step:first-child {
-  border-inline-start: 0;
-  padding-inline-start: 0;
-}
-
-.drawing-step span {
-  font-family: var(--mono);
-  font-weight: 700;
-  font-size: 11px;
-  letter-spacing: 0.06em;
-  color: var(--red-dark);
-}
-
-.drawing-step b {
-  font-size: 16px;
-  font-weight: 600;
-  color: var(--ink);
 }
 
 /* ==========================================================================
@@ -2257,12 +2180,9 @@ dialog.aag-modal::backdrop {
   .hero-grid { grid-template-columns: 1fr; gap: 40px; }
   .section-head, .section-head.no-sub { grid-template-columns: 1fr; gap: 10px; margin-bottom: 32px; }
   .section-head .index { padding-top: 0; }
-  .about-top, .control-layout, .product-layout, .product-detail, .project-layout, .history-layout {
+  .control-layout, .product-layout, .product-detail, .project-layout, .history-layout {
     grid-template-columns: 1fr;
   }
-  .about-drawing { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .drawing-step:nth-child(3) { border-inline-start: 0; padding-inline-start: 0; }
-  .drawing-step:nth-child(3), .drawing-step:nth-child(4) { border-block-start: var(--line); }
   .product-menu { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border-inline-start: 1px solid rgba(255, 255, 255, 0.12); }
   .product-tab { border-inline-end: 1px solid rgba(255, 255, 255, 0.12); }
   .project-info { border-inline-start: 0; padding-inline-start: 0; border-block-start: var(--line); padding-block-start: 22px; }

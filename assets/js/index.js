@@ -182,7 +182,6 @@
       { id: "logo-header", groupAr: "الشعارات الرسمية", groupEn: "Brand Logos", nameAr: "شعار الهيدر العلوي", nameEn: "Header Logo", dims: "480 × 100 px", defaultFit: "contain", selector: ".header" },
       { id: "logo-footer", groupAr: "الشعارات الرسمية", groupEn: "Brand Logos", nameAr: "شعار الفوتر الأبيض", nameEn: "Footer White Logo", dims: "480 × 100 px", defaultFit: "contain", selector: ".footer" },
       { id: "hero-visual", groupAr: "الواجهة والمجموعة والتحكم", groupEn: "Hero, Group & Control", nameAr: "صورة الواجهة الرئيسية", nameEn: "Hero Main Visual", dims: "1280 × 1120 px", defaultFit: "cover", selector: ".hero" },
-      { id: "about-photo", groupAr: "الواجهة والمجموعة والتحكم", groupEn: "Hero, Group & Control", nameAr: "صورة قسم المجموعة (01)", nameEn: "Group Section Photo (01)", dims: "1920 × 1000 px", defaultFit: "cover", selector: "#about" },
       { id: "control-photo", groupAr: "الواجهة والمجموعة والتحكم", groupEn: "Hero, Group & Control", nameAr: "صورة مركز العمليات (03)", nameEn: "Control Room Photo (03)", dims: "1920 × 1000 px", defaultFit: "cover", selector: "#control-security" }
     ];
 
@@ -472,12 +471,6 @@
       document.querySelector('[data-slot-id="hero-visual"]'),
       document.getElementById("custom-hero-visual"),
       appState.images["hero-visual"],
-      "cover"
-    );
-    applyImageToSlotElement(
-      document.querySelector('[data-slot-id="about-photo"]'),
-      document.getElementById("custom-about-photo"),
-      appState.images["about-photo"],
       "cover"
     );
     applyImageToSlotElement(
