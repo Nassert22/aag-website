@@ -70,3 +70,24 @@ body:not(.edit-mode) .project-option .opt-dot { display: none; }
 .feature-editorial h3,
 .vms-copy h3,
 .int-copy h3 { font-weight: 500; }
+
+/* Header links that do not fit beside the logo collapse into the menu button.
+   nav-long is for pages with longer link lists (cameras, fire alarm). */
+@media (max-width: 1023px) {
+  .nav-tablet .menu-toggle { display: inline-flex; }
+  .nav-tablet .navlinks { display: none; position: absolute; inset-block-start: 76px; inset-inline: calc(var(--gutter) * -1); flex-direction: column; align-items: stretch; padding: 12px var(--gutter) 18px; background: var(--white); border-block-end: 2px solid var(--red); }
+  .nav-tablet .navlinks.open { display: flex; }
+  .nav-tablet .navlinks li { border-block-end: var(--line); }
+  .nav-tablet .navlinks a { display: block; padding-block: 12px; }
+}
+@media (max-width: 1239px) {
+  .nav-long .menu-toggle { display: inline-flex; }
+  .nav-long .navlinks { display: none; position: absolute; inset-block-start: 76px; inset-inline: calc(var(--gutter) * -1); flex-direction: column; align-items: stretch; padding: 12px var(--gutter) 18px; background: var(--white); border-block-end: 2px solid var(--red); }
+  .nav-long .navlinks.open { display: flex; }
+  .nav-long .navlinks li { border-block-end: var(--line); }
+  .nav-long .navlinks a { display: block; padding-block: 12px; }
+}
+/* Smallest phones: room for the extra header button on the fire alarm page */
+@media (max-width: 389px) {
+  .nav-long .brand-slot { width: 172px; }
+}
