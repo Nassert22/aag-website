@@ -151,43 +151,6 @@ html[lang="en"] .micro {
 /* ==========================================================================
    2. UTILITY BAR & STICKY HEADER
    ========================================================================== */
-.utility {
-  height: 34px;
-  background: var(--ink);
-  color: var(--white);
-  font-size: 11.5px;
-  border-block-end: 1px solid rgba(255, 255, 255, 0.08);
-}
-
-.utility-inner {
-  height: 100%;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-}
-
-.utility-org {
-  font-weight: 500;
-  color: var(--gray150);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-
-.utility-tags {
-  font-size: 11px;
-  color: var(--gray300);
-  white-space: nowrap;
-}
-
-html[lang="en"] .utility-tags {
-  font-family: var(--mono);
-  font-size: 10px;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
 .header {
   height: 76px;
   background: rgba(245, 246, 246, 0.93);
@@ -2312,7 +2275,7 @@ dialog.aag-modal::backdrop {
 
 @media (max-width: 767px) {
   body { padding-bottom: 112px; }
-  .utility-tags, .nav-cta, .studio-hint { display: none; }
+  .nav-cta, .studio-hint { display: none; }
   .brand-slot { width: 168px; }
   .menu-toggle { display: inline-flex; }
   .navlinks {
@@ -2481,7 +2444,7 @@ main .contact-copy h2 { font-weight: 600; }
   position: relative;
   display: grid;
   align-items: center;
-  min-height: max(560px, min(calc(100svh - 158px), 820px));
+  min-height: max(560px, min(calc(100svh - 124px), 820px));
   padding-block: 56px;
   overflow: clip;
   color: var(--white);
