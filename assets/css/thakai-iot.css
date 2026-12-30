@@ -289,36 +289,6 @@ html[lang="en"] .utility-tags { font-family: var(--mono); font-size: 10px; lette
    10. RED CONTACT CTA BAND & DARK CORPORATE FOOTER
    ========================================================================== */
 
-.contact {
-  background: var(--red);
-  color: var(--white);
-  padding-block: clamp(52px, 6.5vw, 82px);
-  position: relative;
-  overflow: hidden;
-}
-
-.contact::after {
-  content: "IOT";
-  position: absolute;
-  inset-block-end: -34px;
-  inset-inline-end: 2%;
-  font: 700 clamp(140px, 21vw, 250px)/0.82 var(--mono);
-  letter-spacing: -0.04em;
-  color: rgba(255, 255, 255, 0.06);
-  pointer-events: none;
-  direction: ltr;
-}
-
-.contact-inner { position: relative; z-index: 1; display: flex; align-items: center; justify-content: space-between; gap: 30px; }
-
-.contact-copy { max-width: 650px; }
-
-.contact-copy .eyebrow { color: var(--white); }
-
-.contact-copy h2 { font-size: clamp(26px, 3.7vw, 42px); font-weight: 700; line-height: 1.22; margin: 0 0 12px; color: var(--white); }
-
-.contact-copy p { margin: 0; font-size: 15.5px; color: rgba(253, 236, 236, 0.94); line-height: 1.65; }
-
 .button-light {
   background: var(--white);
   color: var(--ink);
@@ -640,8 +610,6 @@ dialog.aag-modal::backdrop { background: rgba(30, 35, 35, 0.72); backdrop-filter
    ========================================================================== */
 
 @media (max-width: 1060px) {
-
-.contact-inner { flex-direction: column; align-items: flex-start; }
 
 .footer-main { grid-template-columns: 1fr 1fr; }
 }
