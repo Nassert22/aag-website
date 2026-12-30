@@ -122,43 +122,6 @@ body.edit-mode [data-editable-key]:focus {
 /* ==========================================================================
    2. UTILITY BAR, STICKY HEADER & BREADCRUMB BAR
    ========================================================================== */
-.utility {
-  height: 34px;
-  background: var(--ink);
-  color: var(--white);
-  font-size: 11.5px;
-  border-block-end: 1px solid rgba(255, 255, 255, 0.08);
-}
-
-.utility-inner {
-  height: 100%;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-}
-
-.utility-org {
-  font-weight: 500;
-  color: var(--gray150);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-
-.utility-tags {
-  font-size: 11px;
-  color: var(--gray300);
-  white-space: nowrap;
-}
-
-html[lang="en"] .utility-tags {
-  font-family: var(--mono);
-  font-size: 10px;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
 .header {
   height: 76px;
   background: rgba(245, 246, 246, 0.93);
@@ -1782,7 +1745,7 @@ dialog.aag-modal::backdrop { background: rgba(30, 35, 35, 0.72); backdrop-filter
 
 @media (max-width: 767px) {
   body { padding-bottom: 118px; }
-  .utility-tags, .nav-cta, .studio-hint, .status-pill { display: none; }
+  .nav-cta, .studio-hint, .status-pill { display: none; }
   .menu-toggle { display: inline-flex; }
   .navlinks {
     display: none;
