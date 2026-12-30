@@ -821,7 +821,8 @@ body { overflow-x: clip; }
 .tk-feats h3 { font-size: 20px; font-weight: 400; margin: 0 0 6px; }
 .tk-feats p { margin: 0; font-size: 15px; line-height: 1.7; color: var(--gray500); }
 .tk-devices { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(36px, 4.5vw, 60px) clamp(16px, 2.6vw, 34px); }
-.tk-end { margin-block-start: clamp(44px, 6vw, 76px); display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 16px 28px; }
+.tk-end { margin-block-start: 48px; }
+.tk-end .button-red { display: none; } /* the header button covers wider screens */
 .tk-soon { display: inline-flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 500; color: var(--gray700); }
 .tk-soon small { padding: 2px 9px; border: 1px solid var(--gray300); border-radius: 6px; font-size: 12px; font-weight: 500; color: var(--gray500); }
 .tk-tile { display: grid; place-items: center; aspect-ratio: 1.35; background: var(--white); border-radius: var(--r); padding: 22px; }
@@ -833,6 +834,12 @@ body { overflow-x: clip; }
 .tk-devices p { margin: 0; font-size: 15px; line-height: 1.65; color: var(--gray500); }
 
 @media (max-width: 1023px) {
+  /* Seven links do not fit beside the logo on tablets */
+  .menu-toggle { display: inline-flex; }
+  .navlinks { display: none; position: absolute; inset-block-start: 76px; inset-inline: calc(var(--gutter) * -1); flex-direction: column; align-items: stretch; padding: 12px var(--gutter) 18px; background: var(--white); border-block-end: 2px solid var(--red); }
+  .navlinks.open { display: flex; }
+  .navlinks li { border-block-end: var(--line); }
+  .navlinks a { display: block; padding-block: 12px; }
   .tk-uses-grid, .tk-plat-grid { grid-template-columns: 1fr; }
   .tk-use-fig { position: relative; inset: auto; margin-block-end: 26px; aspect-ratio: 1.3; }
 }
@@ -867,6 +874,7 @@ body { overflow-x: clip; }
   .tk-tabs button { font-size: 13.5px; gap: 5px; }
   .tk-models { margin-block-start: 6px !important; font-size: 13px !important; }
   .tk-nav button { width: 44px; height: 44px; }
+  .tk-end .button-red { display: flex; width: 100%; justify-content: center; margin-block-end: 26px; }
   .tk-ring { width: 230px; margin-block-end: 18px; }
   .tk-stepc:not(:last-child)::after { inset-block-start: auto; inset-block-end: -40px; inset-inline-start: 50%; width: 1px; height: 26px; }
   .tk-track { --b: 230px; } .tk-track-wrap { height: 230px; }
