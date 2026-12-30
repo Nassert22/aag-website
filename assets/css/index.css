@@ -2490,7 +2490,7 @@ main .contact-copy h2 { font-weight: 600; }
 .hero-dark .hero-content { position: relative; z-index: 1; }
 .hero-dark .eyebrow { color: var(--gray300); }
 main .hero-dark .hero-content h1 { color: var(--white); line-height: 1.2; }
-.hero-dark .hero-content h1 span { color: var(--red); }
+.hero-dark .hero-content h1 span { color: inherit; }
 .hero-dark .hero-copy { color: var(--gray150); }
 .hero-dark .text-link { color: var(--white); border-color: rgba(255, 255, 255, .3); }
 .hero-dark .text-link:hover { color: var(--white); border-color: var(--red); }
