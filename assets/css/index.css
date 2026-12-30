@@ -630,22 +630,6 @@ html[lang="en"] .section-head h2 {
 /* ==========================================================================
    6. SECTION 01: المجموعة (#about)
    ========================================================================== */
-.aag-photo {
-  margin: 0;
-}
-
-.photo-landscape {
-  position: relative;
-  width: 100%;
-  aspect-ratio: 1.92;
-  background: var(--gray50);
-  border: 1px solid var(--gray300);
-  overflow: hidden;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
 /* ==========================================================================
    7. SECTION 02: الخدمات (#sectors)
    ========================================================================== */
@@ -725,32 +709,6 @@ html[lang="en"] .sector-tag {
 /* ==========================================================================
    8. SECTION 03: أنظمة التحكم (#control-security)
    ========================================================================== */
-.control-section {
-  background: var(--white);
-}
-
-.control-layout {
-  display: grid;
-  grid-template-columns: 1.12fr 0.88fr;
-  gap: clamp(28px, 4.5vw, 56px);
-  align-items: center;
-}
-
-.control-copy h3 {
-  font-size: clamp(23px, 2.8vw, 33px);
-  font-weight: 700;
-  line-height: 1.28;
-  margin: 0 0 16px;
-  color: var(--ink);
-}
-
-.control-copy p {
-  margin: 0 0 26px;
-  font-size: 15.5px;
-  color: var(--gray700);
-  line-height: 1.72;
-}
-
 .control-links {
   display: flex;
   flex-direction: column;
@@ -787,45 +745,6 @@ html[lang="en"] .control-links a {
 /* ==========================================================================
    9. SECTION 04: المنتجات (#solutions)
    ========================================================================== */
-.systems {
-  background: var(--ink);
-  color: var(--white);
-  position: relative;
-  overflow: hidden;
-  border-block-end: 0;
-}
-
-.systems::before {
-  content: "";
-  position: absolute;
-  inset-block-start: -180px;
-  inset-inline-end: -180px;
-  width: 640px;
-  height: 640px;
-  border-radius: 50%;
-  background: repeating-radial-gradient(
-    circle at center,
-    transparent 0,
-    transparent 68px,
-    rgba(255, 255, 255, 0.035) 69px,
-    transparent 70px
-  );
-  pointer-events: none;
-}
-
-.systems .wrap {
-  position: relative;
-  z-index: 1;
-}
-
-.systems .section-head .index {
-  color: var(--red-tint);
-}
-
-.systems .section-head h2 {
-  color: var(--white);
-}
-
 .product-layout {
   display: grid;
   grid-template-columns: 0.72fr 1.28fr;
@@ -2180,7 +2099,7 @@ dialog.aag-modal::backdrop {
   .hero-grid { grid-template-columns: 1fr; gap: 40px; }
   .section-head, .section-head.no-sub { grid-template-columns: 1fr; gap: 10px; margin-bottom: 32px; }
   .section-head .index { padding-top: 0; }
-  .control-layout, .product-layout, .product-detail, .project-layout, .history-layout {
+  .product-layout, .product-detail, .project-layout, .history-layout {
     grid-template-columns: 1fr;
   }
   .product-menu { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); border-inline-start: 1px solid rgba(255, 255, 255, 0.12); }
@@ -2232,12 +2151,10 @@ dialog.aag-modal::backdrop {
 /* ==========================================================================
    SYSTEMS MATRIX (04) + PRODUCTS ON WHITE (05)
    ========================================================================== */
-.systems .section-head p { color: var(--gray300); }
-
 .systems-matrix {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  border-block-start: 1px solid rgba(255, 255, 255, 0.25);
+  border-block-start: 1px solid var(--ink);
 }
 .system-row {
   display: grid;
@@ -2246,17 +2163,16 @@ dialog.aag-modal::backdrop {
   align-items: center;
   min-height: 62px;
   padding: 12px 8px;
-  border-block-end: 1px solid rgba(255, 255, 255, 0.2);
+  border-block-end: 1px solid var(--gray150);
   transition: background-color 0.2s ease;
 }
-.system-row:nth-child(odd) { border-inline-end: 1px solid rgba(255, 255, 255, 0.2); }
-.system-row:hover, .system-row:focus-visible { background: rgba(255, 255, 255, 0.06); }
-.system-num { font: 600 12px/1 var(--mono); color: #FF5A5A; }
+.system-row:nth-child(odd) { border-inline-end: 1px solid var(--gray150); }
+.system-row:hover, .system-row:focus-visible { background: var(--gray50); }
+.system-num { font: 600 12px/1 var(--mono); color: var(--red-dark); }
 .system-name { font-size: 16px; font-weight: 600; }
-.system-arrow { font-size: 14px; color: var(--gray300); text-align: end; }
-.system-row:hover .system-arrow { color: var(--white); }
+.system-arrow { font-size: 14px; color: var(--red); text-align: end; }
 
-.products { background: var(--white); }
+.products { background: var(--gray50); }
 .products .section-head p { color: var(--gray500); }
 .products .product-menu { border-block-start: 0; }
 .products .product-tab { padding: 18px 4px; color: var(--gray700); border-color: var(--gray150); }
@@ -2299,7 +2215,7 @@ dialog.aag-modal::backdrop {
 /* ==========================================================================
    SERVICES MATRIX (06)
    ========================================================================== */
-.services { background: var(--gray50); }
+.services { background: var(--white); }
 .services-matrix {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -2315,7 +2231,7 @@ dialog.aag-modal::backdrop {
   transition: background-color 0.2s ease;
 }
 .service-row:nth-child(odd) { border-inline-end: 1px solid var(--gray150); }
-.service-row:hover, .service-row:focus-visible { background: var(--white); }
+.service-row:hover, .service-row:focus-visible { background: var(--gray50); }
 .service-num { font: 600 12px/1 var(--mono); color: var(--red-dark); padding-top: 7px; }
 .service-text strong { display: block; font-size: 17px; line-height: 1.5; color: var(--ink); }
 .service-text small { display: block; margin-top: 4px; font-size: 13.5px; line-height: 1.6; color: var(--gray500); }
@@ -2328,28 +2244,7 @@ dialog.aag-modal::backdrop {
 }
 
 /* Sensor names under the smart building photo (03) */
-.sensor-legend {
-  list-style: none;
-  margin: 14px 0 0;
-  padding: 0;
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 10px 16px;
-}
-.sensor-legend li { display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 600; color: var(--gray700); }
-.sensor-legend i {
-  width: 40px;
-  height: 40px;
-  flex-shrink: 0;
-  display: grid;
-  place-items: center;
-  border: 1.5px solid var(--ink);
-  border-radius: 50%;
-  background: var(--white);
-}
-.sensor-legend svg { width: 23px; height: 23px; fill: var(--ink); }
 @media (max-width: 767px) {
-  .sensor-legend { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 /* Homepage headings are semi-bold (the shared default in site.css is light).
@@ -2360,15 +2255,17 @@ main .contact-copy h2 { font-weight: 600; }
 .service-row strong { font-weight: 600; }
 
 /* Dark hero, same mood as the Thakai page */
-.hero-dark {
+.hero-dark, .tk-home {
   position: relative;
+  overflow: clip;
+  color: var(--white);
+  background: radial-gradient(75% 95% at 24% 52%, rgba(227, 0, 0, .22), transparent 62%), radial-gradient(75% 90% at 82% 6%, rgba(60, 68, 68, .75), transparent 65%), var(--ink);
+}
+.hero-dark {
   display: grid;
   align-items: center;
   min-height: max(560px, min(calc(100svh - 124px), 820px));
   padding-block: 56px;
-  overflow: clip;
-  color: var(--white);
-  background: radial-gradient(75% 95% at 24% 52%, rgba(227, 0, 0, .22), transparent 62%), radial-gradient(75% 90% at 82% 6%, rgba(60, 68, 68, .75), transparent 65%), var(--ink);
 }
 .hero-dark .hero-content { position: relative; z-index: 1; }
 .hero-dark .eyebrow { color: var(--gray300); }
@@ -2428,3 +2325,32 @@ main .button-red, main .button-light { border-radius: 8px; }
   .hero-orbits { top: clamp(130px, 20svh, 215px); left: 50%; width: clamp(280px, 44svh, 470px); opacity: .6; }
 }
 @media (prefers-reduced-motion: reduce) { .hero-orbits .arc { animation: none; } }
+
+/* 02 Thakai: the same mood as its own page */
+.tk-home { padding-block: clamp(64px, 7vw, 100px); }
+.tk-home-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: clamp(28px, 5vw, 72px); align-items: center; }
+.tk-home-logo { width: auto; height: 120px; margin-block-end: 24px; }
+.tk-home .index { margin-block-end: 12px; font-size: 13px; font-weight: 700; color: var(--red-tint); }
+[lang="en"] .tk-home .index { font: 600 11px/1.4 var(--mono); letter-spacing: .08em; }
+.tk-home h2 { margin: 0; font-size: clamp(26px, 3.2vw, 44px); font-weight: 600; line-height: 1.35; text-wrap: balance; }
+.tk-home-copy > p { margin: 16px 0 22px; max-width: 33em; font-size: 16px; line-height: 1.75; color: var(--gray150); }
+.tk-home .control-links a { color: var(--white); border-color: rgba(255, 255, 255, .2); }
+.tk-home .control-links a:hover { background: rgba(255, 255, 255, .06); color: var(--white); }
+.tk-home .control-links .link-num { color: #FF5A5A; }
+.tk-home .button-red { margin-block-start: 28px; }
+.tk-home-art { position: relative; display: grid; place-items: center; }
+.tk-home-building { position: relative; width: 100%; height: auto; }
+.tk-home-art .hero-orbits { top: 50%; left: 50%; width: 108%; opacity: 1; }
+.tk-home-art.has-image .tk-home-building { visibility: hidden; }
+.tk-home-art:not(.has-image) .custom-slot-img, .tk-home-art:not(.has-image) [data-action="reset"] { display: none; }
+body.edit-mode .tk-home-art:hover .slot-toolbar { display: inline-flex; }
+
+@media (max-width: 1023px) {
+  .tk-home-grid { grid-template-columns: 1fr; }
+  .tk-home-art { order: -1; width: 100%; max-width: 520px; margin-inline: auto; }
+}
+
+/* After the dark Thakai section the backgrounds alternate white and grey down to the contact band */
+.systems, .partners { background: var(--white); }
+.projects, .history { background: var(--gray50); }
+[dir="ltr"] .tk-home { background: radial-gradient(75% 95% at 76% 52%, rgba(227, 0, 0, .22), transparent 62%), radial-gradient(75% 90% at 18% 6%, rgba(60, 68, 68, .75), transparent 65%), var(--ink); }

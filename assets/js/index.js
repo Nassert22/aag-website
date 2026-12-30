@@ -182,7 +182,7 @@
       { id: "logo-header", groupAr: "الشعارات الرسمية", groupEn: "Brand Logos", nameAr: "شعار الهيدر العلوي", nameEn: "Header Logo", dims: "480 × 100 px", defaultFit: "contain", selector: ".header" },
       { id: "logo-footer", groupAr: "الشعارات الرسمية", groupEn: "Brand Logos", nameAr: "شعار الفوتر الأبيض", nameEn: "Footer White Logo", dims: "480 × 100 px", defaultFit: "contain", selector: ".footer" },
       { id: "hero-visual", groupAr: "الواجهة والمجموعة والتحكم", groupEn: "Hero, Group & Control", nameAr: "صورة الواجهة الرئيسية", nameEn: "Hero Main Visual", dims: "1280 × 1120 px", defaultFit: "cover", selector: ".hero" },
-      { id: "control-photo", groupAr: "الواجهة والمجموعة والتحكم", groupEn: "Hero, Group & Control", nameAr: "صورة مركز العمليات (03)", nameEn: "Control Room Photo (03)", dims: "1920 × 1000 px", defaultFit: "cover", selector: "#control-security" }
+      { id: "thakai-building", groupAr: "الواجهة والمجموعة والتحكم", groupEn: "Hero, Group & Control", nameAr: "مبنى قسم ذكائي (02)", nameEn: "Thakai Building (02)", dims: "1500 × 1390 px", defaultFit: "contain", selector: "#control-security" }
     ];
 
     productsData.forEach(function (p, idx) {
@@ -474,10 +474,10 @@
       "cover"
     );
     applyImageToSlotElement(
-      document.querySelector('[data-slot-id="control-photo"]'),
-      document.getElementById("custom-control-photo"),
-      appState.images["control-photo"],
-      "cover"
+      document.querySelector('[data-slot-id="thakai-building"]'),
+      document.getElementById("custom-thakai-building"),
+      appState.images["thakai-building"],
+      "contain"
     );
 
     renderMarquee();
