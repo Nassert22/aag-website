@@ -2487,7 +2487,6 @@ main .contact-copy h2 { font-weight: 600; }
   color: var(--white);
   background: radial-gradient(75% 95% at 24% 52%, rgba(227, 0, 0, .22), transparent 62%), radial-gradient(75% 90% at 82% 6%, rgba(60, 68, 68, .75), transparent 65%), var(--ink);
 }
-[dir="ltr"] .hero-dark { background: radial-gradient(75% 95% at 76% 52%, rgba(227, 0, 0, .22), transparent 62%), radial-gradient(75% 90% at 18% 6%, rgba(60, 68, 68, .75), transparent 65%), var(--ink); }
 .hero-dark .hero-content { position: relative; z-index: 1; }
 .hero-dark .eyebrow { color: var(--gray300); }
 main .hero-dark .hero-content h1 { color: var(--white); line-height: 1.2; }
@@ -2498,14 +2497,47 @@ main .hero-dark .hero-content h1 { color: var(--white); line-height: 1.2; }
 .hero-dark .hero-meta { border-color: rgba(255, 255, 255, .2); color: var(--gray150); }
 .hero-dark .hero-meta b { color: var(--gray300); }
 .hero-orbits { position: absolute; top: 50%; left: 27%; width: min(760px, 54vw); translate: -50% -50%; overflow: visible; pointer-events: none; }
-[dir="ltr"] .hero-orbits { left: 73%; }
 .hero-orbits circle { fill: none; stroke: rgba(255, 255, 255, .2); stroke-width: 1; vector-effect: non-scaling-stroke; }
 .hero-orbits .arc { stroke: var(--red); stroke-width: 2.5; stroke-linecap: round; stroke-dasharray: 16 100; transform-origin: 400px 400px; animation: hero-spin 22s linear infinite; }
 @keyframes hero-spin { to { transform: rotate(360deg); } }
-.hero-plain .hero-visual { display: none; }
+
+/* The photo melts into the dark background. It stays on the left in both languages:
+   its subject stands on that side and the empty sky sits under the text. */
+.hero-dark .hero-grid { direction: rtl; }
+.hero-dark .hero-content { direction: rtl; }
+[dir="ltr"] .hero-dark .hero-content { direction: ltr; }
+.hero-dark .hero-visual {
+  position: absolute;
+  inset-block: 0;
+  left: 0;
+  width: 64%;
+  aspect-ratio: auto;
+  padding: 0;
+  background: none;
+  --side: linear-gradient(to right, #000 38%, transparent 96%);
+  --ends: linear-gradient(transparent, #000 9%, #000 74%, transparent);
+  -webkit-mask-image: var(--side), var(--ends);
+  -webkit-mask-composite: source-in;
+  mask-image: var(--side), var(--ends);
+  mask-composite: intersect;
+}
+.hero-dark .hero-visual::before, .hero-dark .hero-visual::after,
+.hero-dark .hero-visual :is(.diagram, .figure-note, .fig-counter) { display: none; }
+/* The editor needs the whole photo and its buttons visible */
+body.edit-mode .hero-dark .hero-visual { -webkit-mask-image: none; mask-image: none; }
+main .button-red, main .button-light { border-radius: 8px; }
 @media (max-width: 1023px) {
-  .hero-dark { min-height: 0; padding-block: 64px 48px; }
-  .hero-orbits, [dir="ltr"] .hero-orbits { top: 34%; left: 12%; width: 118vw; opacity: .55; }
-  [dir="ltr"] .hero-orbits { left: 88%; }
+  .hero-dark { min-height: 0; padding-block: 0 48px; }
+  .hero-dark .hero-grid { gap: 4px; }
+  .hero-dark .hero-visual {
+    position: relative;
+    order: -1;
+    width: auto;
+    height: clamp(280px, 42svh, 460px);
+    margin-inline: calc(var(--gutter) * -1);
+    --side: linear-gradient(#000, #000);
+    --ends: linear-gradient(#000 52%, transparent);
+  }
+  .hero-orbits { top: clamp(130px, 20svh, 215px); left: 50%; width: clamp(280px, 44svh, 470px); opacity: .6; }
 }
 @media (prefers-reduced-motion: reduce) { .hero-orbits .arc { animation: none; } }
