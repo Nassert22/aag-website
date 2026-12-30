@@ -61,20 +61,6 @@
       descAr: "حلول مسح جوي وفحص فني ومراقبة ميدانية للمشاريع الهندسية وخطوط البنية التحتية والمواقع الواسعة بدقة وأمان عاليين.",
       descEn: "Enterprise unmanned aerial systems equipped for infrastructure inspection, geospatial mapping, and perimeter situational awareness.",
       svg: '<svg class="product-schematic-svg" viewBox="0 0 220 130" fill="none"><line x1="60" y1="35" x2="160" y2="95" stroke="#B9BEBE" stroke-width="1.5"/><line x1="160" y1="35" x2="60" y2="95" stroke="#B9BEBE" stroke-width="1.5"/><rect x="94" y="51" width="32" height="28" fill="#1E2323" stroke="#E30000" stroke-width="1.4"/><circle cx="60" cy="35" r="18" stroke="#6B7272" stroke-dasharray="4 3"/><circle cx="160" cy="35" r="18" stroke="#6B7272" stroke-dasharray="4 3"/><circle cx="60" cy="95" r="18" stroke="#6B7272" stroke-dasharray="4 3"/><circle cx="160" cy="95" r="18" stroke="#6B7272" stroke-dasharray="4 3"/><circle cx="110" cy="65" r="4" fill="#E30000"/></svg>'
-    },
-    {
-      slotId: "solution-04",
-      eyebrowAr: "البنية الرقمية والأنظمة منخفضة الجهد",
-      eyebrowEn: "INFRASTRUCTURE / ICT & ELV",
-      glyph: "ICT & ELV",
-      sector: "ict-elv",
-      promptAr: "صورة المنتج 03: أنظمة ICT وELV",
-      promptEn: "Product 03 Visual: ICT & ELV Systems",
-      titleAr: "أنظمة ICT وELV",
-      titleEn: "ICT & ELV Systems",
-      descAr: "تصميم وتنفيذ شبكات البيانات والتيار المنخفض وأنظمة التحكم في الدخول والنداء الصوتي وإدارة المباني ضمن بنية موحدة.",
-      descEn: "End-to-end structured cabling, extra-low-voltage systems, access control, public address, and building management backbone.",
-      svg: '<svg class="product-schematic-svg" viewBox="0 0 220 130" fill="none"><rect x="38" y="24" width="144" height="22" stroke="#B9BEBE" stroke-width="1.2" fill="#1E2323"/><rect x="38" y="54" width="144" height="22" stroke="#E30000" stroke-width="1.3" fill="#1E2323"/><rect x="38" y="84" width="144" height="22" stroke="#B9BEBE" stroke-width="1.2" fill="#1E2323"/><circle cx="52" cy="35" r="3" fill="#B9BEBE"/><circle cx="64" cy="35" r="3" fill="#6B7272"/><circle cx="52" cy="65" r="3" fill="#E30000"/><circle cx="64" cy="65" r="3" fill="#E30000"/><circle cx="52" cy="95" r="3" fill="#B9BEBE"/><circle cx="64" cy="95" r="3" fill="#6B7272"/><path d="M120 35h48M120 65h48M120 95h48" stroke="#6B7272" stroke-width="2" stroke-dasharray="6 4"/></svg>'
     }
   ];
 
