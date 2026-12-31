@@ -2159,3 +2159,12 @@ body.edit-mode .tk-home-art:hover .slot-toolbar { display: inline-flex; }
 .product-card .product-links { margin-block-start: auto; }
 @media (max-width: 767px) { .product-cards { grid-template-columns: 1fr; gap: 18px; } }
 @media (prefers-reduced-motion: reduce) { .product-card .custom-slot-img { transition: none; } }
+
+/* An odd last system takes the full width instead of leaving an empty cell */
+.system-row:last-child:nth-child(odd) { grid-column: 1 / -1; border-inline-end: 0; }
+
+/* Saudi Tech mark on the product photo, in the language of the page. Official artwork: do not recolour. */
+.saudi-tech { position: absolute; inset-block-start: 20px; inset-inline-start: 24px; width: auto; height: 46px; }
+.product-card-img .custom-slot-img:has(~ .saudi-tech) { inset-block: 10% 0; }
+[lang="ar"] .saudi-tech-en, [lang="en"] .saudi-tech-ar { display: none; }
+@media (max-width: 767px) { .saudi-tech { inset-block-start: 14px; inset-inline-start: 16px; height: 36px; } }
