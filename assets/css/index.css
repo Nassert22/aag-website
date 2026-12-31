@@ -2165,8 +2165,10 @@ body.edit-mode .tk-home-art:hover .slot-toolbar { display: inline-flex; }
 
 /* Marks on the product photos (Saudi Tech in the language of the page, DJI Enterprise). Official artwork: do not recolour. */
 .card-mark { position: absolute; inset-block-start: 20px; inset-inline-start: 24px; width: auto; height: 46px; }
+.dji-mark { height: 60px; }
 .product-card-img .custom-slot-img:has(~ .card-mark) { inset-block: 10% 0; }
 [lang="ar"] .saudi-tech-en, [lang="en"] .saudi-tech-ar { display: none; }
 @media (max-width: 767px) {
   .card-mark { inset-block-start: 14px; inset-inline-start: 16px; height: 36px; }
+  .dji-mark { height: 42px; }
 }
