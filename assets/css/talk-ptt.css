@@ -2180,3 +2180,8 @@ dialog.aag-modal::backdrop {
   .sector-row { grid-template-columns: 38px minmax(0, 1fr) 24px; gap: 10px; }
   .sector-tag { display: none; }
 }
+
+/* Saudi Tech mark above the heading, in the language of the page. Official artwork: do not recolour. */
+.saudi-tech { display: block; width: auto; height: 60px; margin-block-end: 26px; }
+[lang="ar"] .saudi-tech-en, [lang="en"] .saudi-tech-ar { display: none; }
+@media (max-width: 767px) { .saudi-tech { height: 48px; margin-block-end: 20px; } }
