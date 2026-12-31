@@ -2025,8 +2025,8 @@ dialog.aag-modal::backdrop {
 }
 .service-row:nth-child(odd) { border-inline-end: 1px solid var(--gray150); }
 .service-row:hover, .service-row:focus-visible { background: var(--gray50); }
-.service-num { font: 600 12px/1 var(--mono); color: var(--red-dark); padding-top: 7px; }
-.service-text strong { display: block; font-size: 17px; line-height: 1.5; color: var(--ink); }
+.service-num { font: 600 12px/1 var(--mono); color: var(--red-dark); padding-top: 9px; }
+.service-text strong { display: block; font-size: clamp(17px, 1.9vw, 21px); line-height: 1.45; color: var(--ink); }
 .service-text small { display: block; margin-top: 4px; font-size: 13.5px; line-height: 1.6; color: var(--gray500); }
 .service-arrow { font-size: 15px; color: var(--red); text-align: end; padding-top: 2px; }
 
