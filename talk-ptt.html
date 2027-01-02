@@ -12,7 +12,7 @@
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=IBM+Plex+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
 
   <link rel="icon" href="assets/images/brand/favicon.svg" type="image/svg+xml" />
-  <link rel="stylesheet" href="assets/css/talk-ptt.css?v=3" />
+  <link rel="stylesheet" href="assets/css/talk-ptt.css?v=4" />
   <link rel="stylesheet" href="assets/css/site.css?v=7" />
 </head>
 <body class="preview-mode clean-exported" id="top">
@@ -56,143 +56,42 @@
   <!-- ========================================================================
        3. BREADCRUMB BAR
        ======================================================================== -->
-  <div class="breadcrumb-bar">
-    <div class="wrap breadcrumb-inner">
-      <nav class="crumbs" aria-label="مسار الصفحة">
-        <a href="index.html" data-ar="الرئيسية" data-en="Home">الرئيسية</a>
-        <span aria-hidden="true">›</span>
-        <a href="index.html#solutions" data-ar="المنتجات" data-en="Products">المنتجات</a>
-        <span aria-hidden="true">›</span>
-        <strong data-ar="أجهزة Talk PTT" data-en="Talk PTT Devices">أجهزة Talk PTT</strong>
-      </nav>
-      <span class="crumb-badge" data-ar="منظومة الاتصال الفوري للأعمال" data-en="Enterprise PoC Ecosystem">منظومة الاتصال الفوري للأعمال</span>
-    </div>
-  </div>
-
   <main id="main-content">
     <!-- ======================================================================
          4. HERO SECTION
          ====================================================================== -->
-    <section class="hero">
-      <div class="wrap hero-grid">
-        <div class="hero-content reveal">
-          <img class="saudi-tech saudi-tech-ar" src="assets/images/brand/saudi-tech-ar.webp" alt="تقنية سعودية" />
-          <img class="saudi-tech saudi-tech-en" src="assets/images/brand/saudi-tech-en.webp" alt="Saudi Tech" />
-          <div class="eyebrow" data-ar="منظومة الاتصال الفوري للأعمال" data-en="Enterprise Push-to-Talk Ecosystem">منظومة الاتصال الفوري للأعمال</div>
-          <h1 data-html-ar="أجهزة <span>Talk PTT</span> للاتصال الميداني الفوري." data-html-en="<span>Talk PTT</span> Devices for Instant Field Operations.">أجهزة <span>Talk PTT</span> للاتصال الميداني الفوري.</h1>
-          <p class="hero-copy" data-ar="اتصال صوتي ومرئي فوري بضغطة زر عبر شبكات 4G/5G وWi-Fi، بتصميم صناعي متين وإدارة مركزية تربط الفرق الميدانية بغرف العمليات على مدار الساعة." data-en="Instant one-touch voice and multimedia communication over 4G/5G and Wi-Fi networks, engineered with rugged durability and centralized dispatch to connect field teams with control rooms 24/7.">اتصال صوتي ومرئي فوري بضغطة زر عبر شبكات 4G/5G وWi-Fi، بتصميم صناعي متين وإدارة مركزية تربط الفرق الميدانية بغرف العمليات على مدار الساعة.</p>
-
-          <div class="hero-actions">
-            <a href="#devices" class="button-red" data-ar="استعرض مجموعة الأجهزة" data-en="Explore Device Lineup">استعرض مجموعة الأجهزة</a>
-            <a href="#specs" class="text-link">
-              <span data-ar="مقارنة المواصفات الفنية" data-en="Compare Technical Specs">مقارنة المواصفات الفنية</span>
-              <span aria-hidden="true">↗</span>
-            </a>
+    <section class="tp-hero">
+      <div class="wrap">
+        <div class="tp-hero-grid">
+          <div class="reveal">
+            <nav class="tp-crumbs" aria-label="مسار الصفحة"><a href="index.html" data-ar="الرئيسية" data-en="Home">الرئيسية</a><span aria-hidden="true">/</span><a href="index.html#solutions" data-ar="المنتجات" data-en="Products">المنتجات</a><span aria-hidden="true">/</span><b>Talk PTT</b></nav>
+            <img class="saudi-tech saudi-tech-ar" src="assets/images/brand/saudi-tech-ar.webp" alt="تقنية سعودية" />
+            <img class="saudi-tech saudi-tech-en" src="assets/images/brand/saudi-tech-en.webp" alt="Saudi Tech" />
+            <h1 data-html-ar="ضغطة واحدة، وفريقك كله <span>يسمعك.</span>" data-html-en="One press, and your whole team <span>hears you.</span>">ضغطة واحدة، وفريقك كله <span>يسمعك.</span></h1>
+            <p data-ar="أجهزة Talk PTT للاتصال الفوري تعمل على شبكات الجوال وWi-Fi، وتربط فرقك في الميدان بغرفة العمليات أينما كانوا." data-en="Talk PTT push-to-talk devices run on mobile networks and Wi-Fi, and connect your field teams to the operations room wherever they are.">أجهزة Talk PTT للاتصال الفوري تعمل على شبكات الجوال وWi-Fi، وتربط فرقك في الميدان بغرفة العمليات أينما كانوا.</p>
+            <div class="tp-hero-actions">
+              <button type="button" class="button-red" data-quote-item="" data-ar="اطلب عرض سعر" data-en="Request a quote">اطلب عرض سعر</button>
+              <a href="#devices" data-ar="استعرض الأجهزة" data-en="View the devices">استعرض الأجهزة</a>
+            </div>
           </div>
 
-          <div class="hero-meta">
-            <div>
-              <b>01</b>
-              <span data-ar="تغطية 4G/5G وWi-Fi" data-en="4G/5G & Wi-Fi Coverage">تغطية 4G/5G وWi-Fi</span>
+          <!-- Hero photo: hero-ptt (1500 × 1130 px, transparent background) -->
+          <div class="tp-hero-art reveal" data-slot-id="hero-ptt" tabindex="-1">
+            <img class="tp-hero-default" src="assets/images/talk-ptt/lineup.webp" alt="خمسة أجهزة اتصال فوري جنب بعض" width="1500" height="1133" />
+            <img class="slot-custom-img" id="custom-hero-ptt" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="أجهزة Talk PTT" />
+            <div class="slot-toolbar" data-editor-ui>
+              <button type="button" class="slot-btn" data-action="upload" data-ar="تغيير" data-en="Replace">تغيير</button>
+              <button type="button" class="slot-btn" data-action="reset" data-ar="استعادة الأصل" data-en="Restore">استعادة الأصل</button>
             </div>
-            <div>
-              <b>02</b>
-              <span data-ar="متانة صناعية IP68" data-en="Industrial IP68 Ruggedness">متانة صناعية IP68</span>
-            </div>
-            <div>
-              <b>03</b>
-              <span data-ar="تتبع GPS وإدارة قنوات" data-en="Live GPS & Channel Control">تتبع GPS وإدارة قنوات</span>
-            </div>
+            <span class="slot-size-pill" data-editor-ui>1500 × 1130 px</span>
           </div>
         </div>
 
-        <!-- Hero Visual Image Slot: hero-ptt (1280 × 1120 px · 8:7) -->
-        <div class="hero-visual reveal" data-slot-id="hero-ptt" tabindex="0">
-          <span class="fig-counter" data-ar="منظومة Talk PTT / 01" data-en="TALK PTT SYSTEM / 01">منظومة Talk PTT / 01</span>
-          <span class="slot-upload-cue" data-editor-ui data-ar="+ رفع صورة الواجهة" data-en="+ Upload Hero Image">+ رفع صورة الواجهة</span>
-
-          <img class="slot-custom-img" id="custom-hero-ptt" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="أجهزة Talk PTT" />
-
-          <!-- Default Architectural Vector Schematic -->
-          <svg class="diagram" viewBox="0 0 640 560" role="img" aria-label="مخطط منظومة أجهزة Talk PTT">
-            <defs>
-              <pattern id="ptt-grid" width="24" height="24" patternUnits="userSpaceOnUse">
-                <path d="M24 0H0V24" fill="none" stroke="#B9BEBE" stroke-width=".6" opacity=".55"/>
-              </pattern>
-            </defs>
-            <rect x="52" y="42" width="536" height="476" fill="url(#ptt-grid)"/>
-            <circle cx="320" cy="285" r="180" fill="none" stroke="#B9BEBE" stroke-dasharray="5 5"/>
-            <circle cx="320" cy="285" r="132" fill="none" stroke="#E30000" stroke-dasharray="3 4" opacity=".6"/>
-
-            <!-- Signal Links -->
-            <g stroke="#E30000" stroke-width="1.5" fill="none">
-              <path d="M250 225 L138 148 H112"/>
-              <path d="M390 225 L502 148 H528"/>
-              <path d="M250 356 L138 424 H112"/>
-              <path d="M390 356 L502 424 H528"/>
-            </g>
-
-            <!-- 4 Network Nodes -->
-            <g fill="#FFFFFF" stroke="#3C4444" stroke-width="1.4">
-              <rect x="56" y="124" width="68" height="46"/>
-              <rect x="516" y="124" width="68" height="46"/>
-              <rect x="56" y="400" width="68" height="46"/>
-              <rect x="516" y="400" width="68" height="46"/>
-            </g>
-            <g font-family="IBM Plex Sans, monospace" font-size="11" font-weight="700" fill="#1E2323" text-anchor="middle">
-              <text x="90" y="151">4G / 5G</text>
-              <text x="550" y="151">WI-FI</text>
-              <text x="90" y="427">GPS</text>
-              <text x="550" y="427">SOS</text>
-            </g>
-
-            <!-- Rugged Talk PTT Radio Terminal -->
-            <g>
-              <rect x="274" y="86" width="22" height="76" rx="4" fill="#1E2323" stroke="#3C4444" stroke-width="1.5"/>
-              <rect x="298" y="152" width="12" height="10" fill="#E30000"/>
-              <rect x="316" y="142" width="18" height="20" fill="#3C4444"/>
-              <rect x="344" y="136" width="22" height="26" fill="#1E2323"/>
-              <rect x="242" y="212" width="10" height="68" rx="2" fill="#E30000"/>
-              <path d="M252 162 H388 L398 174 V422 L384 438 H256 L248 422 V174 Z" fill="#1E2323" stroke="#3C4444" stroke-width="2"/>
-              <rect x="272" y="186" width="96" height="86" fill="#272F2F" stroke="#6B7272" stroke-width="1.3"/>
-              <rect x="278" y="192" width="84" height="14" fill="#E30000"/>
-              <text x="320" y="203" font-family="IBM Plex Sans, monospace" font-size="8.5" font-weight="700" fill="#FFFFFF" text-anchor="middle">TALK PTT · CH-01</text>
-              <g stroke="#E4E7E7" stroke-width="2.2">
-                <line x1="292" y1="236" x2="292" y2="224"/>
-                <line x1="302" y1="243" x2="302" y2="217"/>
-                <line x1="312" y1="246" x2="312" y2="214" stroke="#E30000"/>
-                <line x1="322" y1="239" x2="322" y2="221" stroke="#E30000"/>
-                <line x1="332" y1="245" x2="332" y2="215" stroke="#E30000"/>
-                <line x1="342" y1="238" x2="342" y2="222"/>
-              </g>
-              <text x="320" y="263" font-family="IBM Plex Sans, monospace" font-size="7.5" fill="#B9BEBE" text-anchor="middle">4G LTE · GPS ACTIVE</text>
-              <rect x="272" y="282" width="28" height="15" fill="#3C4444"/>
-              <rect x="306" y="282" width="28" height="15" fill="#E30000"/>
-              <rect x="340" y="282" width="28" height="15" fill="#3C4444"/>
-              <g stroke="#6B7272" stroke-width="2.2" stroke-linecap="round">
-                <line x1="278" y1="318" x2="362" y2="318"/>
-                <line x1="274" y1="331" x2="366" y2="331"/>
-                <line x1="274" y1="344" x2="366" y2="344"/>
-                <line x1="274" y1="357" x2="366" y2="357"/>
-                <line x1="278" y1="370" x2="362" y2="370"/>
-              </g>
-              <rect x="294" y="396" width="52" height="15" fill="#2A3131" stroke="#6B7272" stroke-width=".8"/>
-              <text x="320" y="407" font-family="IBM Plex Sans, monospace" font-size="8" font-weight="700" fill="#FFFFFF" text-anchor="middle">AAG · PTT</text>
-            </g>
-          </svg>
-
-          <div class="figure-note">
-            <b data-ar="منظومة الاتصال الفوري Talk PTT" data-en="Talk PTT Instant Comms System">منظومة الاتصال الفوري Talk PTT</b>
-            <span>1280 × 1120 px (8:7)</span>
-          </div>
-
-          <div class="slot-toolbar" data-editor-ui>
-            <button type="button" class="slot-btn" data-action="upload" data-ar="تغيير" data-en="Replace">تغيير</button>
-            <button type="button" class="slot-btn" data-action="fit" data-ar="احتواء / ملء" data-en="Fit">احتواء / ملء</button>
-            <button type="button" class="slot-btn" data-action="reset" data-ar="حذف" data-en="Remove">حذف</button>
-          </div>
-          <span class="slot-size-pill" data-editor-ui>1280 × 1120 px</span>
-        </div>
+        <ul class="tp-hero-facts reveal">
+          <li><b data-ar="نداء فردي وجماعي" data-en="Private and group calls">نداء فردي وجماعي</b><span data-ar="قناة لكل فريق أو موقع" data-en="A channel for each team or site">قناة لكل فريق أو موقع</span></li>
+          <li><b data-ar="المواقع على الخريطة" data-en="Live map positions">المواقع على الخريطة</b><span data-ar="تعرف مكان كل فرد لحظياً" data-en="See where everyone is in real time">تعرف مكان كل فرد لحظياً</span></li>
+          <li><b data-ar="زر طوارئ SOS" data-en="SOS button">زر طوارئ SOS</b><span data-ar="تنبيه فوري لغرفة العمليات" data-en="Instant alert to the operations room">تنبيه فوري لغرفة العمليات</span></li>
+        </ul>
       </div>
     </section>
 
@@ -697,6 +596,6 @@
        ======================================================================== -->
   <script src="assets/content.js"></script>
   <script src="assets/js/site.js"></script>
-  <script src="assets/js/talk-ptt.js?v=2"></script>
+  <script src="assets/js/talk-ptt.js?v=3"></script>
 </body>
 </html>

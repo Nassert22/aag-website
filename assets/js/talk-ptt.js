@@ -247,7 +247,7 @@
     const list = [
       { id: "logo-header", groupAr: "الشعارات والواجهة", groupEn: "Logos & Hero", nameAr: "شعار الهيدر العلوي", nameEn: "Header Logo", dims: "480 × 100 px", defaultFit: "contain", selector: ".header" },
       { id: "logo-footer", groupAr: "الشعارات والواجهة", groupEn: "Logos & Hero", nameAr: "شعار الفوتر الأبيض", nameEn: "Footer White Logo", dims: "480 × 100 px", defaultFit: "contain", selector: ".footer" },
-      { id: "hero-ptt", groupAr: "الشعارات والواجهة", groupEn: "Logos & Hero", nameAr: "صورة واجهة أجهزة Talk PTT", nameEn: "Talk PTT Hero Visual", dims: "1280 × 1120 px", defaultFit: "cover", selector: ".hero" }
+      { id: "hero-ptt", groupAr: "الشعارات والواجهة", groupEn: "Logos & Hero", nameAr: "صورة واجهة أجهزة Talk PTT", nameEn: "Talk PTT Hero Visual", dims: "1500 × 1130 px", defaultFit: "contain", selector: ".hero" }
     ];
 
     devicesCatalog.forEach(function (d) {
@@ -570,7 +570,7 @@
       document.querySelector('[data-slot-id="hero-ptt"]'),
       document.getElementById("custom-hero-ptt"),
       appState.images["hero-ptt"],
-      "cover"
+      "contain"
     );
 
     renderMarquee();

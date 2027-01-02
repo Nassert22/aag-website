@@ -15,7 +15,7 @@
 |---|---|---|---|
 | الرئيسية `index.html` | [`home.md`](home.md) | معتمد | تصميم المجموعة نفسه |
 | ذكائي IoT `thakai-iot.html` | [`thakai-iot.md`](thakai-iot.md) | منفّذ | [Amaterasu](https://uxkin.com/web?pack=w_6lFO2eif1jXo) |
-| أجهزة Talk PTT `talk-ptt.html` | — | لم يُختر | — |
+| أجهزة Talk PTT `talk-ptt.html` | [`talk-ptt.md`](talk-ptt.md) | قيد الإنجاز | خاص بالمجموعة |
 | جهاز TP-X1 Pro `talk-ptt-tp-x1-pro.html` | — | لم يُختر | — |
 | الكاميرات `cctv.html` | — | لم يُختر | — |
 | إنذار الحريق `fire-alarm.html` | — | لم يُختر | — |
