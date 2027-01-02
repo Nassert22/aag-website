@@ -2026,7 +2026,7 @@ dialog.aag-modal::backdrop {
 
 /* Hero: light, with the real devices in front of a red disc */
 .tp-hero { background: linear-gradient(180deg, var(--white), var(--gray50) 70%); overflow: clip; }
-.tp-hero > .wrap { padding-block-start: clamp(28px, 3vw, 44px); }
+.tp-hero > .wrap { padding-block-start: clamp(36px, 4.6vw, 84px); }
 .tp-hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.18fr); gap: clamp(20px, 3vw, 52px); align-items: center; }
 .tp-crumbs { display: flex; flex-wrap: wrap; gap: 8px; margin-block-end: 26px; font-size: 13.5px; color: var(--gray500); }
 .tp-crumbs b { font-weight: 600; color: var(--ink); }
