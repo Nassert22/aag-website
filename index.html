@@ -12,7 +12,7 @@
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=IBM+Plex+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
 
   <link rel="icon" href="assets/images/brand/favicon.svg" type="image/svg+xml" />
-  <link rel="stylesheet" href="assets/css/index.css?v=29" />
+  <link rel="stylesheet" href="assets/css/index.css?v=30" />
   <link rel="stylesheet" href="assets/css/site.css?v=6" />
 </head>
 <body class="preview-mode clean-exported">
@@ -24,7 +24,7 @@
        2. STICKY HEADER
        ======================================================================== -->
   <header class="header">
-    <nav class="wrap nav" aria-label="Primary Navigation">
+    <nav class="wrap nav nav-long" aria-label="Primary Navigation">
       <!-- Header Official AAG Horizontal Logo Slot (480 × 100 px) -->
       <div class="brand-slot" data-slot-id="logo-header" tabindex="0">
         <a href="index.html" class="brand-link" aria-label="مجموعة عبدالرحمن الشريف التجارية">
@@ -42,11 +42,78 @@
 
       <!-- Navigation Links -->
       <ul class="navlinks" id="primary-nav">
-        <li><a href="#history" data-ar="المجموعة" data-en="The Group">المجموعة</a></li>
-        <li><a href="#sectors" data-ar="القطاعات" data-en="Industries">القطاعات</a></li>
-        <li><a href="#solutions" data-ar="المنتجات" data-en="Products">المنتجات</a></li>
-        <li><a href="#projects" data-ar="المشاريع" data-en="Projects">المشاريع</a></li>
+        <li class="has-sub">
+          <a href="#sectors" data-ar="القطاعات" data-en="Industries">القطاعات</a>
+          <button type="button" class="sub-toggle" aria-expanded="false" aria-label="القطاعات"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button>
+          <ul class="sub sub-wide">
+            <li><a href="#sectors-01" data-ar="الجهات الحكومية" data-en="Government Entities">الجهات الحكومية</a></li>
+            <li><a href="#sectors-02" data-ar="النفط والغاز والبتروكيماويات" data-en="Oil, Gas & Petrochemicals">النفط والغاز والبتروكيماويات</a></li>
+            <li><a href="#sectors-03" data-ar="الطاقة والمياه والتحلية" data-en="Power, Water & Desalination">الطاقة والمياه والتحلية</a></li>
+            <li><a href="#sectors-04" data-ar="المطارات والموانئ" data-en="Airports & Seaports">المطارات والموانئ</a></li>
+            <li><a href="#sectors-05" data-ar="المصانع والمدن الصناعية" data-en="Factories & Industrial Cities">المصانع والمدن الصناعية</a></li>
+            <li><a href="#sectors-06" data-ar="الصحة والتعليم" data-en="Healthcare & Education">الصحة والتعليم</a></li>
+            <li><a href="#sectors-07" data-ar="الضيافة والمرافق التجارية" data-en="Hospitality & Commercial Facilities">الضيافة والمرافق التجارية</a></li>
+          </ul>
+        </li>
+        <li class="has-sub">
+          <a href="#control-security" data-ar="الحلول" data-en="Solutions">الحلول</a>
+          <button type="button" class="sub-toggle" aria-expanded="false" aria-label="الحلول"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button>
+          <ul class="sub">
+            <li><a href="thakai-iot.html" data-ar="منصة ذكائي" data-en="Thakai platform">منصة ذكائي</a></li>
+            <li><a href="thakai-iot.html#solutions" data-ar="حلول ذكائي" data-en="Thakai solutions">حلول ذكائي</a></li>
+            <li><a href="thakai-iot.html#devices" data-ar="الأجهزة والمستشعرات" data-en="Devices and sensors">الأجهزة والمستشعرات</a></li>
+          </ul>
+        </li>
+        <li class="has-sub">
+          <a href="#systems" data-ar="الأنظمة" data-en="Systems">الأنظمة</a>
+          <button type="button" class="sub-toggle" aria-expanded="false" aria-label="الأنظمة"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button>
+          <ul class="sub sub-wide">
+            <li><a href="cctv.html" data-ar="أنظمة المراقبة بالكاميرات" data-en="CCTV Surveillance Systems">أنظمة المراقبة بالكاميرات</a></li>
+            <li><a href="#systems-02" data-ar="أنظمة التحكم بالوصول" data-en="Access Control Systems">أنظمة التحكم بالوصول</a></li>
+            <li><a href="fire-alarm.html" data-ar="أنظمة الإنذار من الحريق" data-en="Fire Alarm Systems">أنظمة الإنذار من الحريق</a></li>
+            <li><a href="#systems-04" data-ar="أنظمة المواقف الذكية" data-en="Smart Parking Systems">أنظمة المواقف الذكية</a></li>
+            <li><a href="#systems-05" data-ar="نظام الساعة المركزية" data-en="Central Clock System">نظام الساعة المركزية</a></li>
+            <li><a href="#systems-06" data-ar="نظام البث التلفزيوني عبر الإنترنت" data-en="IPTV System">نظام البث التلفزيوني عبر الإنترنت</a></li>
+            <li><a href="#systems-07" data-ar="نظام استدعاء الممرضة" data-en="Nurse Call System">نظام استدعاء الممرضة</a></li>
+            <li><a href="#systems-08" data-ar="أنظمة الهاتف عبر بروتوكول الإنترنت" data-en="IP Telephony Systems">أنظمة الهاتف عبر بروتوكول الإنترنت</a></li>
+          </ul>
+        </li>
+        <li class="has-sub">
+          <a href="#solutions" data-ar="المنتجات" data-en="Products">المنتجات</a>
+          <button type="button" class="sub-toggle" aria-expanded="false" aria-label="المنتجات"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button>
+          <ul class="sub">
+            <li><a href="talk-ptt.html" data-ar="أجهزة Talk PTT" data-en="Talk PTT devices">أجهزة Talk PTT</a></li>
+            <li><a href="talk-ptt-tp-x1-pro.html" data-ar="جهاز TP-X1 Pro" data-en="TP-X1 Pro device">جهاز TP-X1 Pro</a></li>
+            <li><a href="#product-02" data-ar="طائرات DJI Enterprise" data-en="DJI Enterprise drones">طائرات DJI Enterprise</a></li>
+          </ul>
+        </li>
+        <li class="has-sub">
+          <a href="#services" data-ar="الخدمات" data-en="Services">الخدمات</a>
+          <button type="button" class="sub-toggle" aria-expanded="false" aria-label="الخدمات"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button>
+          <ul class="sub sub-wide">
+            <li><a href="#services-01" data-ar="المقاولات العامة" data-en="General Contracting">المقاولات العامة</a></li>
+            <li><a href="#services-02" data-ar="الأعمال الكهروميكانيكية" data-en="Electromechanical Works">الأعمال الكهروميكانيكية</a></li>
+            <li><a href="#services-03" data-ar="أنظمة الأرضيات والتركيب" data-en="Flooring Systems & Installation">أنظمة الأرضيات والتركيب</a></li>
+            <li><a href="#services-04" data-ar="السياج الأمني وحماية المحيط" data-en="Security Fencing & Perimeter Protection">السياج الأمني وحماية المحيط</a></li>
+            <li><a href="#services-05" data-ar="خدمات السلامة والتقارير الفنية" data-en="Safety Services & Technical Reports">خدمات السلامة والتقارير الفنية</a></li>
+            <li><a href="#services-06" data-ar="السفر والخدمات اللوجستية" data-en="Travel & Logistics">السفر والخدمات اللوجستية</a></li>
+            <li><a href="#services-07" data-ar="التشغيل والصيانة" data-en="Operation & Maintenance">التشغيل والصيانة</a></li>
+            <li><a href="#services-08" data-ar="الوساطة البحرية" data-en="Marine Brokerage">الوساطة البحرية</a></li>
+          </ul>
+        </li>
+        <li class="has-sub">
+          <a href="#projects" data-ar="المشاريع" data-en="Projects">المشاريع</a>
+          <button type="button" class="sub-toggle" aria-expanded="false" aria-label="المشاريع"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button>
+          <ul class="sub">
+            <li><a href="#projects-01" data-ar="مشروع قطار الحرمين" data-en="Haramain Train Project">مشروع قطار الحرمين</a></li>
+            <li><a href="#projects-02" data-ar="وزارة الحج والعمرة" data-en="Ministry of Hajj and Umrah">وزارة الحج والعمرة</a></li>
+            <li><a href="#projects-03" data-ar="أمانة جدة" data-en="Jeddah Municipality">أمانة جدة</a></li>
+            <li><a href="#projects-04" data-ar="مشروع جامعة الملك عبدالعزيز" data-en="King Abdulaziz University Project">مشروع جامعة الملك عبدالعزيز</a></li>
+            <li><a href="#projects-05" data-ar="مستشفى قوى الأمن" data-en="Security Forces Hospital">مستشفى قوى الأمن</a></li>
+          </ul>
+        </li>
         <li><a href="#partners" data-ar="الشركاء" data-en="Partners">الشركاء</a></li>
+        <li><a href="#history" data-ar="المجموعة" data-en="About">المجموعة</a></li>
       </ul>
 
       <!-- Language & CTA -->
@@ -168,43 +235,43 @@
         </div>
 
         <div class="sector-list reveal">
-          <a href="#contact" class="sector-row" data-industry="gov">
+          <a id="sectors-01" href="#contact" class="sector-row" data-industry="gov">
             <span class="sector-num">01</span>
             <span class="sector-name" data-ar="الجهات الحكومية" data-en="Government Entities">الجهات الحكومية</span>
             <small class="sector-tag" data-ar="الوزارات والهيئات والبلديات" data-en="MINISTRIES · AUTHORITIES">الوزارات والهيئات والبلديات</small>
             <span class="sector-arrow" aria-hidden="true">↗</span>
           </a>
-          <a href="#contact" class="sector-row" data-industry="oil-gas">
+          <a id="sectors-02" href="#contact" class="sector-row" data-industry="oil-gas">
             <span class="sector-num">02</span>
             <span class="sector-name" data-ar="النفط والغاز والبتروكيماويات" data-en="Oil, Gas & Petrochemicals">النفط والغاز والبتروكيماويات</span>
             <small class="sector-tag" data-ar="المنشآت والمواقع الميدانية" data-en="PLANTS · FIELD SITES">المنشآت والمواقع الميدانية</small>
             <span class="sector-arrow" aria-hidden="true">↗</span>
           </a>
-          <a href="#contact" class="sector-row" data-industry="utilities">
+          <a id="sectors-03" href="#contact" class="sector-row" data-industry="utilities">
             <span class="sector-num">03</span>
             <span class="sector-name" data-ar="الطاقة والمياه والتحلية" data-en="Power, Water & Desalination">الطاقة والمياه والتحلية</span>
             <small class="sector-tag" data-ar="المحطات وشبكات الخدمات" data-en="STATIONS · NETWORKS">المحطات وشبكات الخدمات</small>
             <span class="sector-arrow" aria-hidden="true">↗</span>
           </a>
-          <a href="#contact" class="sector-row" data-industry="transport">
+          <a id="sectors-04" href="#contact" class="sector-row" data-industry="transport">
             <span class="sector-num">04</span>
             <span class="sector-name" data-ar="المطارات والموانئ" data-en="Airports & Seaports">المطارات والموانئ</span>
             <small class="sector-tag" data-ar="منشآت النقل والتشغيل" data-en="TRANSPORT FACILITIES">منشآت النقل والتشغيل</small>
             <span class="sector-arrow" aria-hidden="true">↗</span>
           </a>
-          <a href="#contact" class="sector-row" data-industry="industrial">
+          <a id="sectors-05" href="#contact" class="sector-row" data-industry="industrial">
             <span class="sector-num">05</span>
             <span class="sector-name" data-ar="المصانع والمدن الصناعية" data-en="Factories & Industrial Cities">المصانع والمدن الصناعية</span>
             <small class="sector-tag" data-ar="خطوط الإنتاج والمستودعات" data-en="PRODUCTION · WAREHOUSES">خطوط الإنتاج والمستودعات</small>
             <span class="sector-arrow" aria-hidden="true">↗</span>
           </a>
-          <a href="#contact" class="sector-row" data-industry="health-edu">
+          <a id="sectors-06" href="#contact" class="sector-row" data-industry="health-edu">
             <span class="sector-num">06</span>
             <span class="sector-name" data-ar="الصحة والتعليم" data-en="Healthcare & Education">الصحة والتعليم</span>
             <small class="sector-tag" data-ar="المستشفيات والجامعات والمدارس" data-en="HOSPITALS · CAMPUSES">المستشفيات والجامعات والمدارس</small>
             <span class="sector-arrow" aria-hidden="true">↗</span>
           </a>
-          <a href="#contact" class="sector-row" data-industry="hospitality">
+          <a id="sectors-07" href="#contact" class="sector-row" data-industry="hospitality">
             <span class="sector-num">07</span>
             <span class="sector-name" data-ar="الضيافة والمرافق التجارية" data-en="Hospitality & Commercial Facilities">الضيافة والمرافق التجارية</span>
             <small class="sector-tag" data-ar="الفنادق والمجمعات والأبراج" data-en="HOTELS · MALLS · TOWERS">الفنادق والمجمعات والأبراج</small>
@@ -260,42 +327,42 @@
         </div>
 
         <div class="systems-matrix reveal">
-          <a href="cctv.html" class="system-row">
+          <a id="systems-01" href="cctv.html" class="system-row">
             <span class="system-num">01</span>
             <span class="system-name" data-ar="أنظمة المراقبة بالكاميرات" data-en="CCTV Surveillance Systems">أنظمة المراقبة بالكاميرات</span>
             <span class="system-arrow" aria-hidden="true">↗</span>
           </a>
-          <a href="#contact" class="system-row" data-service="security">
+          <a id="systems-02" href="#contact" class="system-row" data-service="security">
             <span class="system-num">02</span>
             <span class="system-name" data-ar="أنظمة التحكم بالوصول" data-en="Access Control Systems">أنظمة التحكم بالوصول</span>
             <span class="system-arrow" aria-hidden="true">↗</span>
           </a>
-          <a href="fire-alarm.html" class="system-row">
+          <a id="systems-03" href="fire-alarm.html" class="system-row">
             <span class="system-num">03</span>
             <span class="system-name" data-ar="أنظمة الإنذار من الحريق" data-en="Fire Alarm Systems">أنظمة الإنذار من الحريق</span>
             <span class="system-arrow" aria-hidden="true">↗</span>
           </a>
-          <a href="#contact" class="system-row" data-service="ict-elv">
+          <a id="systems-04" href="#contact" class="system-row" data-service="ict-elv">
             <span class="system-num">04</span>
             <span class="system-name" data-ar="أنظمة المواقف الذكية" data-en="Smart Parking Systems">أنظمة المواقف الذكية</span>
             <span class="system-arrow" aria-hidden="true">↗</span>
           </a>
-          <a href="#contact" class="system-row" data-service="ict-elv">
+          <a id="systems-05" href="#contact" class="system-row" data-service="ict-elv">
             <span class="system-num">05</span>
             <span class="system-name" data-ar="نظام الساعة المركزية" data-en="Central Clock System">نظام الساعة المركزية</span>
             <span class="system-arrow" aria-hidden="true">↗</span>
           </a>
-          <a href="#contact" class="system-row" data-service="ict-elv">
+          <a id="systems-06" href="#contact" class="system-row" data-service="ict-elv">
             <span class="system-num">06</span>
             <span class="system-name" data-ar="نظام البث التلفزيوني عبر الإنترنت" data-en="IPTV System">نظام البث التلفزيوني عبر الإنترنت</span>
             <span class="system-arrow" aria-hidden="true">↗</span>
           </a>
-          <a href="#contact" class="system-row" data-service="ict-elv">
+          <a id="systems-07" href="#contact" class="system-row" data-service="ict-elv">
             <span class="system-num">07</span>
             <span class="system-name" data-ar="نظام استدعاء الممرضة" data-en="Nurse Call System">نظام استدعاء الممرضة</span>
             <span class="system-arrow" aria-hidden="true">↗</span>
           </a>
-          <a href="#contact" class="system-row" data-service="ict-elv">
+          <a id="systems-08" href="#contact" class="system-row" data-service="ict-elv">
             <span class="system-num">08</span>
             <span class="system-name" data-ar="أنظمة الهاتف عبر بروتوكول الإنترنت" data-en="IP Telephony Systems">أنظمة الهاتف عبر بروتوكول الإنترنت</span>
             <span class="system-arrow" aria-hidden="true">↗</span>
@@ -317,7 +384,7 @@
 
         <!-- Two product cards. Image places: solution-01, solution-03 -->
         <div class="product-cards reveal">
-          <article class="product-card">
+          <article class="product-card" id="product-01">
             <div class="product-card-img show-prompt-empty" data-slot-id="solution-01" tabindex="-1">
               <img class="custom-slot-img" id="custom-solution-01" alt="Talk PTT" />
               <img class="card-mark saudi-tech saudi-tech-ar" src="assets/images/brand/saudi-tech-ar.webp" alt="تقنية سعودية" loading="lazy" />
@@ -344,7 +411,7 @@
               </div>
             </div>
           </article>
-          <article class="product-card">
+          <article class="product-card" id="product-02">
             <div class="product-card-img show-prompt-empty" data-slot-id="solution-03" tabindex="-1">
               <img class="custom-slot-img" id="custom-solution-03" alt="DJI Enterprise" />
               <img class="card-mark dji-mark" src="assets/images/brand/dji-enterprise-stacked.webp?v=2" alt="DJI Enterprise" loading="lazy" />
@@ -385,7 +452,7 @@
         </div>
 
         <div class="services-matrix reveal">
-          <a href="#contact" class="service-row" data-service="contracting">
+          <a id="services-01" href="#contact" class="service-row" data-service="contracting">
             <span class="service-num">01</span>
             <span class="service-text">
               <strong data-ar="المقاولات العامة" data-en="General Contracting">المقاولات العامة</strong>
@@ -393,7 +460,7 @@
             </span>
             <span class="service-arrow" aria-hidden="true">↗</span>
           </a>
-          <a href="#contact" class="service-row" data-service="contracting">
+          <a id="services-02" href="#contact" class="service-row" data-service="contracting">
             <span class="service-num">02</span>
             <span class="service-text">
               <strong data-ar="الأعمال الكهروميكانيكية" data-en="Electromechanical Works">الأعمال الكهروميكانيكية</strong>
@@ -401,7 +468,7 @@
             </span>
             <span class="service-arrow" aria-hidden="true">↗</span>
           </a>
-          <a href="#contact" class="service-row" data-service="flooring">
+          <a id="services-03" href="#contact" class="service-row" data-service="flooring">
             <span class="service-num">03</span>
             <span class="service-text">
               <strong data-ar="أنظمة الأرضيات والتركيب" data-en="Flooring Systems & Installation">أنظمة الأرضيات والتركيب</strong>
@@ -409,7 +476,7 @@
             </span>
             <span class="service-arrow" aria-hidden="true">↗</span>
           </a>
-          <a href="#contact" class="service-row" data-service="security">
+          <a id="services-04" href="#contact" class="service-row" data-service="security">
             <span class="service-num">04</span>
             <span class="service-text">
               <strong data-ar="السياج الأمني وحماية المحيط" data-en="Security Fencing & Perimeter Protection">السياج الأمني وحماية المحيط</strong>
@@ -417,7 +484,7 @@
             </span>
             <span class="service-arrow" aria-hidden="true">↗</span>
           </a>
-          <a href="#contact" class="service-row" data-service="security">
+          <a id="services-05" href="#contact" class="service-row" data-service="security">
             <span class="service-num">05</span>
             <span class="service-text">
               <strong data-ar="خدمات السلامة والتقارير الفنية" data-en="Safety Services & Technical Reports">خدمات السلامة والتقارير الفنية</strong>
@@ -425,7 +492,7 @@
             </span>
             <span class="service-arrow" aria-hidden="true">↗</span>
           </a>
-          <a href="#contact" class="service-row" data-service="travel">
+          <a id="services-06" href="#contact" class="service-row" data-service="travel">
             <span class="service-num">06</span>
             <span class="service-text">
               <strong data-ar="السفر والخدمات اللوجستية" data-en="Travel & Logistics">السفر والخدمات اللوجستية</strong>
@@ -433,7 +500,7 @@
             </span>
             <span class="service-arrow" aria-hidden="true">↗</span>
           </a>
-          <a href="#contact" class="service-row" data-service="om">
+          <a id="services-07" href="#contact" class="service-row" data-service="om">
             <span class="service-num">07</span>
             <span class="service-text">
               <strong data-ar="التشغيل والصيانة" data-en="Operation & Maintenance">التشغيل والصيانة</strong>
@@ -441,7 +508,7 @@
             </span>
             <span class="service-arrow" aria-hidden="true">↗</span>
           </a>
-          <a href="#contact" class="service-row" data-service="marine">
+          <a id="services-08" href="#contact" class="service-row" data-service="marine">
             <span class="service-num">08</span>
             <span class="service-text">
               <strong data-ar="الوساطة البحرية" data-en="Marine Brokerage">الوساطة البحرية</strong>
@@ -465,7 +532,7 @@
 
         <!-- Five projects. Image places: work-01 .. work-05 (1040 × 1200 px) -->
         <div class="works reveal">
-          <figure class="work">
+          <figure class="work" id="projects-01">
             <div class="work-photo" data-slot-id="work-01" tabindex="-1">
               <img class="work-default" src="assets/images/projects/haramain-train.webp" alt="مشروع قطار الحرمين" width="521" height="600" loading="lazy" />
               <img class="custom-slot-img" id="custom-work-01" alt="مشروع قطار الحرمين" />
@@ -478,7 +545,7 @@
             </div>
             <figcaption data-ar="مشروع قطار الحرمين" data-en="Haramain Train Project">مشروع قطار الحرمين</figcaption>
           </figure>
-          <figure class="work">
+          <figure class="work" id="projects-02">
             <div class="work-photo" data-slot-id="work-02" tabindex="-1">
               <img class="work-default" src="assets/images/projects/hajj-ministry.webp" alt="وزارة الحج والعمرة" width="521" height="600" loading="lazy" />
               <img class="custom-slot-img" id="custom-work-02" alt="وزارة الحج والعمرة" />
@@ -491,7 +558,7 @@
             </div>
             <figcaption data-ar="وزارة الحج والعمرة" data-en="Ministry of Hajj and Umrah">وزارة الحج والعمرة</figcaption>
           </figure>
-          <figure class="work">
+          <figure class="work" id="projects-03">
             <div class="work-photo" data-slot-id="work-03" tabindex="-1">
               <img class="work-default" src="assets/images/projects/jeddah-municipality.webp" alt="أمانة جدة" width="521" height="600" loading="lazy" />
               <img class="custom-slot-img" id="custom-work-03" alt="أمانة جدة" />
@@ -504,7 +571,7 @@
             </div>
             <figcaption data-ar="أمانة جدة" data-en="Jeddah Municipality">أمانة جدة</figcaption>
           </figure>
-          <figure class="work">
+          <figure class="work" id="projects-04">
             <div class="work-photo" data-slot-id="work-04" tabindex="-1">
               <img class="work-default" src="assets/images/projects/kau.webp" alt="مشروع جامعة الملك عبدالعزيز" width="521" height="600" loading="lazy" />
               <img class="custom-slot-img" id="custom-work-04" alt="مشروع جامعة الملك عبدالعزيز" />
@@ -517,7 +584,7 @@
             </div>
             <figcaption data-ar="مشروع جامعة الملك عبدالعزيز" data-en="King Abdulaziz University Project">مشروع جامعة الملك عبدالعزيز</figcaption>
           </figure>
-          <figure class="work">
+          <figure class="work" id="projects-05">
             <div class="work-photo" data-slot-id="work-05" tabindex="-1">
               <img class="work-default" src="assets/images/projects/security-forces-hospital.webp" alt="مستشفى قوى الأمن" width="521" height="600" loading="lazy" />
               <img class="custom-slot-img" id="custom-work-05" alt="مستشفى قوى الأمن" />
@@ -813,6 +880,6 @@
        ======================================================================== -->
   <script src="assets/content.js"></script>
   <script src="assets/js/site.js"></script>
-  <script src="assets/js/index.js?v=15"></script>
+  <script src="assets/js/index.js?v=16"></script>
 </body>
 </html>

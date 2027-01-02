@@ -612,6 +612,35 @@
         menuBtn.textContent = "☰";
       });
     });
+
+    // Branches: hover opens them on wide screens (CSS); the arrow opens them by tap or keyboard
+    const subItems = primaryNav.querySelectorAll(".has-sub");
+    const closeSubs = function (except) {
+      subItems.forEach(function (li) {
+        if (li === except) return;
+        li.classList.remove("open");
+        li.querySelector(".sub-toggle").setAttribute("aria-expanded", "false");
+      });
+    };
+    subItems.forEach(function (li) {
+      li.querySelector(".sub-toggle").addEventListener("click", function () {
+        closeSubs(li);
+        this.setAttribute("aria-expanded", li.classList.toggle("open") ? "true" : "false");
+      });
+      li.querySelectorAll("a").forEach(function (a) {
+        a.addEventListener("click", function () {
+          closeSubs();
+          li.classList.add("shut"); // hide the hovered list after a choice, until the pointer leaves
+        });
+      });
+      li.addEventListener("mouseleave", function () { li.classList.remove("shut"); });
+    });
+    document.addEventListener("click", function (e) { if (!e.target.closest(".has-sub")) closeSubs(); });
+    document.addEventListener("keydown", function (e) { 
+      if (e.key !== "Escape") return;
+      closeSubs();
+      subItems.forEach(function (li) { if (li.matches(":hover")) li.classList.add("shut"); });
+    });
   }
 
   const contactDialog = document.getElementById("contact-dialog");
