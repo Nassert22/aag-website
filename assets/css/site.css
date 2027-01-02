@@ -91,3 +91,6 @@ body:not(.edit-mode) .project-option .opt-dot { display: none; }
 @media (max-width: 389px) {
   .nav-long .brand-slot { width: 172px; }
 }
+
+/* The moving strip runs left to right, so mixed phrases such as "أنظمة ICT وELV" need their own direction */
+[dir="rtl"] .marquee-group > span { direction: rtl; unicode-bidi: isolate; }
