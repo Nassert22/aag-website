@@ -821,72 +821,6 @@ body.clean-exported .partner-add-wrap {
   border-block-end: 0;
 }
 
-.history-layout {
-  display: grid;
-  grid-template-columns: 0.78fr 1.22fr;
-  gap: clamp(28px, 5vw, 64px);
-  align-items: start;
-}
-
-.history-title {
-  font-size: clamp(20px, 2.2vw, 28px);
-  font-weight: 500;
-  line-height: 1.5;
-  margin: 0;
-  color: var(--ink);
-}
-
-.history-title span {
-  color: var(--red);
-}
-
-.timeline {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 24px;
-  border-block-start: 1px solid var(--gray300);
-  padding-block-start: 24px;
-  margin-block-start: 10px;
-}
-
-.timepoint {
-  position: relative;
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-}
-
-.timepoint::before {
-  content: "";
-  position: absolute;
-  inset-block-start: -28px;
-  inset-inline-start: 0;
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: var(--red);
-}
-
-.timepoint b {
-  font-size: 12.5px;
-  font-weight: 700;
-  color: var(--red-dark);
-}
-
-html[lang="en"] .timepoint b {
-  font-family: var(--mono);
-  font-size: 10.5px;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
-.timepoint span {
-  font-size: 14.5px;
-  font-weight: 500;
-  color: var(--ink);
-  line-height: 1.6;
-}
-
 /* ==========================================================================
    12. RED CONTACT CTA BAND & CORPORATE FOOTER
    ========================================================================== */
@@ -1722,9 +1656,6 @@ dialog.aag-modal::backdrop {
   .hero-grid { grid-template-columns: 1fr; gap: 40px; }
   .section-head, .section-head.no-sub { grid-template-columns: 1fr; gap: 10px; margin-bottom: 32px; }
   .section-head .index { padding-top: 0; }
-  .history-layout {
-    grid-template-columns: 1fr;
-  }
   .contact-inner { flex-direction: column; align-items: flex-start; }
   .footer-main { grid-template-columns: 1fr 1fr; }
 }
@@ -1756,9 +1687,6 @@ dialog.aag-modal::backdrop {
   .figure-note { position: static; margin-block-start: 12px; max-width: none; }
   .sector-row, .sector-row:nth-child(3n+1) { grid-template-columns: 38px minmax(0, 1fr) 24px; gap: 10px; }
   .sector-tag { display: none; }
-  .timeline { grid-template-columns: 1fr; border-block-start: 0; padding-block-start: 0; gap: 20px; }
-  .timepoint { border-inline-start: 1px solid var(--gray300); padding-inline-start: 16px; }
-  .timepoint::before { inset-block-start: 4px; inset-inline-start: -4px; }
   .form-grid, .footer-main { grid-template-columns: 1fr; }
 }
 
@@ -2007,3 +1935,21 @@ body.edit-mode .tk-home-art:hover .slot-toolbar, body.edit-mode .work-photo:hove
   .work:first-child figcaption { font-size: 20px; }
 }
 @media (prefers-reduced-motion: reduce) { .work-photo img { transition: none; } }
+
+/* 08 History: the founding year at full size, and three short stops */
+.history-layout { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: clamp(32px, 6vw, 88px); align-items: end; }
+.history-year { font-size: clamp(120px, 16.6vw, 244px); font-weight: 600; line-height: .78; letter-spacing: -.045em; direction: ltr; text-align: right; color: var(--ink); }
+[dir="ltr"] .history-year { text-align: left; }
+.history-year b { font-weight: 600; color: var(--red); }
+.history-note { margin: 26px 0 0; font-size: 17px; line-height: 1.7; color: var(--gray700); }
+.history-steps { margin: 0; padding: 0; list-style: none; border-block-end: 1px solid var(--gray300); }
+.history-steps li { display: grid; grid-template-columns: 96px 1fr; gap: 18px; padding-block: 22px; border-block-start: 1px solid var(--gray300); }
+.history-steps span, .history-steps strong { font-size: 19px; font-weight: 600; line-height: 1.5; color: var(--ink); }
+.history-steps span { color: var(--red-dark); }
+.history-steps small { display: block; margin-block-start: 4px; font-size: 15px; line-height: 1.75; color: var(--gray700); }
+@media (max-width: 767px) {
+  .history-layout { grid-template-columns: 1fr; gap: 36px; }
+  .history-year { font-size: 36vw; }
+  .history-steps li { grid-template-columns: 70px 1fr; gap: 12px; }
+  .history-steps span, .history-steps strong { font-size: 17px; }
+}
