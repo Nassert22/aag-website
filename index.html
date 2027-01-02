@@ -12,7 +12,7 @@
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=IBM+Plex+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
 
   <link rel="icon" href="assets/images/brand/favicon.svg" type="image/svg+xml" />
-  <link rel="stylesheet" href="assets/css/index.css?v=25" />
+  <link rel="stylesheet" href="assets/css/index.css?v=26" />
   <link rel="stylesheet" href="assets/css/site.css?v=6" />
 </head>
 <body class="preview-mode clean-exported">
@@ -463,65 +463,73 @@
           <h2 data-ar="ننفّذ مشاريعك من البداية إلى التسليم." data-en="We deliver your projects from start to handover.">ننفّذ مشاريعك من البداية إلى التسليم.</h2>
         </div>
 
-        <div class="project-layout reveal">
-          <figure class="project-image">
-            <div class="asset-label">
-              <span id="proj-asset-title">البنية التحتية والأنظمة المتكاملة</span>
-              <span id="proj-asset-code">مشروع / 01</span>
-            </div>
-
-            <!-- Dynamic Project Image Slot (project-01 .. project-03, 1840 × 1000 px) -->
-            <div class="blueprint-stage show-prompt-empty" id="project-stage-slot" data-slot-id="project-01" tabindex="0">
-              <img class="custom-slot-img" id="custom-project-img" alt="صورة المشروع" />
-
-              <div class="blueprint-holder" id="proj-blueprint-holder"></div>
-
-              <div class="slot-empty-prompt" data-editor-ui>
-                <span class="prompt-badge" data-ar="+ اضغط أو اسحب الصورة هنا" data-en="+ Click or Drag Image Here">+ اضغط أو اسحب الصورة هنا</span>
-                <strong class="prompt-title" id="proj-prompt-title">صورة المشروع 01: البنية التحتية والأنظمة المتكاملة</strong>
-                <span class="prompt-dims">1840 × 1000 px</span>
-              </div>
-
+        <!-- Five projects. Image places: work-01 .. work-05 (1040 × 1200 px) -->
+        <div class="works reveal">
+          <figure class="work">
+            <div class="work-photo" data-slot-id="work-01" tabindex="-1">
+              <img class="work-default" src="assets/images/projects/haramain-train.webp" alt="مشروع قطار الحرمين" width="521" height="600" loading="lazy" />
+              <img class="custom-slot-img" id="custom-work-01" alt="مشروع قطار الحرمين" />
               <div class="slot-toolbar" data-editor-ui>
                 <button type="button" class="slot-btn" data-action="upload" data-ar="تغيير" data-en="Replace">تغيير</button>
-                <button type="button" class="slot-btn" data-action="fit" data-ar="ملء / احتواء" data-en="Fit">ملء / احتواء</button>
                 <button type="button" class="slot-btn" data-action="pos" data-ar="الموضع" data-en="Align">الموضع</button>
-                <button type="button" class="slot-btn" data-action="reset" data-ar="حذف" data-en="Remove">حذف</button>
+                <button type="button" class="slot-btn" data-action="reset" data-ar="استعادة الأصل" data-en="Restore">استعادة الأصل</button>
               </div>
-              <span class="slot-size-pill" data-editor-ui>1840 × 1000 px</span>
+              <span class="slot-size-pill" data-editor-ui>1040 × 1200 px</span>
             </div>
+            <figcaption data-ar="مشروع قطار الحرمين" data-en="Haramain Train Project">مشروع قطار الحرمين</figcaption>
           </figure>
-
-          <div class="project-info">
-            <div>
-              <h3 id="proj-title">البنية التحتية والأنظمة المتكاملة</h3>
-              <p id="proj-desc">تنفيذ وتكامل شبكات البيانات وأنظمة التيار المنخفض والأمن والسلامة للمنشآت والمرافق المؤسسية وفق أعلى المعايير الهندسية.</p>
+          <figure class="work">
+            <div class="work-photo" data-slot-id="work-02" tabindex="-1">
+              <img class="work-default" src="assets/images/projects/hajj-ministry.webp" alt="وزارة الحج والعمرة" width="521" height="600" loading="lazy" />
+              <img class="custom-slot-img" id="custom-work-02" alt="وزارة الحج والعمرة" />
+              <div class="slot-toolbar" data-editor-ui>
+                <button type="button" class="slot-btn" data-action="upload" data-ar="تغيير" data-en="Replace">تغيير</button>
+                <button type="button" class="slot-btn" data-action="pos" data-ar="الموضع" data-en="Align">الموضع</button>
+                <button type="button" class="slot-btn" data-action="reset" data-ar="استعادة الأصل" data-en="Restore">استعادة الأصل</button>
+              </div>
+              <span class="slot-size-pill" data-editor-ui>1040 × 1200 px</span>
             </div>
-
-            <div class="project-index" role="group" aria-label="نطاقات المشاريع">
-              <button type="button" class="project-option" aria-pressed="true" data-proj="0">
-                <span class="opt-title">
-                  <span class="opt-dot"></span>
-                  <span data-ar="البنية التحتية والأنظمة المتكاملة" data-en="Integrated Infrastructure & ELV Systems">البنية التحتية والأنظمة المتكاملة</span>
-                </span>
-                <span class="opt-code">01 ↗</span>
-              </button>
-              <button type="button" class="project-option" aria-pressed="false" data-proj="1">
-                <span class="opt-title">
-                  <span class="opt-dot"></span>
-                  <span data-ar="شبكات الاتصالات ومراكز التحكم" data-en="Telecom Networks & Command Centers">شبكات الاتصالات ومراكز التحكم</span>
-                </span>
-                <span class="opt-code">02 ↗</span>
-              </button>
-              <button type="button" class="project-option" aria-pressed="false" data-proj="2">
-                <span class="opt-title">
-                  <span class="opt-dot"></span>
-                  <span data-ar="المشاريع الهندسية والتشغيل الميداني" data-en="Engineering Contracting & Field Operations">المشاريع الهندسية والتشغيل الميداني</span>
-                </span>
-                <span class="opt-code">03 ↗</span>
-              </button>
+            <figcaption data-ar="وزارة الحج والعمرة" data-en="Ministry of Hajj and Umrah">وزارة الحج والعمرة</figcaption>
+          </figure>
+          <figure class="work">
+            <div class="work-photo" data-slot-id="work-03" tabindex="-1">
+              <img class="work-default" src="assets/images/projects/jeddah-municipality.webp" alt="أمانة جدة" width="521" height="600" loading="lazy" />
+              <img class="custom-slot-img" id="custom-work-03" alt="أمانة جدة" />
+              <div class="slot-toolbar" data-editor-ui>
+                <button type="button" class="slot-btn" data-action="upload" data-ar="تغيير" data-en="Replace">تغيير</button>
+                <button type="button" class="slot-btn" data-action="pos" data-ar="الموضع" data-en="Align">الموضع</button>
+                <button type="button" class="slot-btn" data-action="reset" data-ar="استعادة الأصل" data-en="Restore">استعادة الأصل</button>
+              </div>
+              <span class="slot-size-pill" data-editor-ui>1040 × 1200 px</span>
             </div>
-          </div>
+            <figcaption data-ar="أمانة جدة" data-en="Jeddah Municipality">أمانة جدة</figcaption>
+          </figure>
+          <figure class="work">
+            <div class="work-photo" data-slot-id="work-04" tabindex="-1">
+              <img class="work-default" src="assets/images/projects/kau.webp" alt="مشروع جامعة الملك عبدالعزيز" width="521" height="600" loading="lazy" />
+              <img class="custom-slot-img" id="custom-work-04" alt="مشروع جامعة الملك عبدالعزيز" />
+              <div class="slot-toolbar" data-editor-ui>
+                <button type="button" class="slot-btn" data-action="upload" data-ar="تغيير" data-en="Replace">تغيير</button>
+                <button type="button" class="slot-btn" data-action="pos" data-ar="الموضع" data-en="Align">الموضع</button>
+                <button type="button" class="slot-btn" data-action="reset" data-ar="استعادة الأصل" data-en="Restore">استعادة الأصل</button>
+              </div>
+              <span class="slot-size-pill" data-editor-ui>1040 × 1200 px</span>
+            </div>
+            <figcaption data-ar="مشروع جامعة الملك عبدالعزيز" data-en="King Abdulaziz University Project">مشروع جامعة الملك عبدالعزيز</figcaption>
+          </figure>
+          <figure class="work">
+            <div class="work-photo" data-slot-id="work-05" tabindex="-1">
+              <img class="work-default" src="assets/images/projects/security-forces-hospital.webp" alt="مستشفى قوى الأمن" width="521" height="600" loading="lazy" />
+              <img class="custom-slot-img" id="custom-work-05" alt="مستشفى قوى الأمن" />
+              <div class="slot-toolbar" data-editor-ui>
+                <button type="button" class="slot-btn" data-action="upload" data-ar="تغيير" data-en="Replace">تغيير</button>
+                <button type="button" class="slot-btn" data-action="pos" data-ar="الموضع" data-en="Align">الموضع</button>
+                <button type="button" class="slot-btn" data-action="reset" data-ar="استعادة الأصل" data-en="Restore">استعادة الأصل</button>
+              </div>
+              <span class="slot-size-pill" data-editor-ui>1040 × 1200 px</span>
+            </div>
+            <figcaption data-ar="مستشفى قوى الأمن" data-en="Security Forces Hospital">مستشفى قوى الأمن</figcaption>
+          </figure>
         </div>
       </div>
     </section>
@@ -667,7 +675,7 @@
       <div class="studio-actions">
         <button type="button" class="studio-btn" id="btn-open-drawer">
           <span data-ar="أماكن الصور" data-en="Image Slots">أماكن الصور</span>
-          <span class="studio-count-pill" id="studio-progress-pill">0 / 14</span>
+          <span class="studio-count-pill" id="studio-progress-pill">0 / 16</span>
         </button>
         <button type="button" class="studio-btn primary" id="btn-export-html" data-ar="⬆ نشر الصور على الموقع" data-en="⬆ Publish Images">⬆ نشر الصور على الموقع</button>
         <button type="button" class="studio-btn" id="btn-reset-all" data-ar="إعادة ضبط" data-en="Reset All">إعادة ضبط</button>
@@ -775,6 +783,6 @@
        ======================================================================== -->
   <script src="assets/content.js"></script>
   <script src="assets/js/site.js"></script>
-  <script src="assets/js/index.js?v=13"></script>
+  <script src="assets/js/index.js?v=14"></script>
 </body>
 </html>

@@ -766,163 +766,6 @@ html[lang="en"] .control-links a {
 /* ==========================================================================
    10. SECTION 06: المشاريع والشركاء (#projects & #partners)
    ========================================================================== */
-.projects {
-  background: var(--white);
-}
-
-.project-layout {
-  display: grid;
-  grid-template-columns: 1.5fr 0.7fr;
-  gap: clamp(24px, 4vw, 44px);
-  align-items: stretch;
-}
-
-.project-image {
-  margin: 0;
-  border: 1px solid var(--gray300);
-  background: var(--gray50);
-  display: flex;
-  flex-direction: column;
-}
-
-.asset-label {
-  padding: 11px 16px;
-  border-block-end: var(--line);
-  background: var(--white);
-  font-size: 12px;
-  font-weight: 700;
-  color: var(--red-dark);
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-}
-
-html[lang="en"] .asset-label {
-  font-family: var(--mono);
-  font-size: 10.5px;
-  letter-spacing: 0.09em;
-  text-transform: uppercase;
-}
-
-.blueprint-stage {
-  position: relative;
-  aspect-ratio: 1.84;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  overflow: hidden;
-  background:
-    linear-gradient(to right, rgba(228, 231, 231, 0.45) 1px, transparent 1px) 0 0 / 24px 24px,
-    linear-gradient(to bottom, rgba(228, 231, 231, 0.45) 1px, transparent 1px) 0 0 / 24px 24px,
-    var(--gray50);
-}
-
-.blueprint-holder {
-  width: 100%;
-  padding: 20px;
-  display: flex;
-  justify-content: center;
-}
-
-.blueprint-holder svg {
-  width: 100%;
-  height: auto;
-  max-height: 310px;
-}
-
-.blueprint-stage.has-image .blueprint-holder {
-  display: none !important;
-}
-
-.project-info {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  gap: 24px;
-  border-inline-start: var(--line);
-  padding-inline-start: clamp(18px, 2.5vw, 28px);
-}
-
-.project-info h3 {
-  font-size: clamp(21px, 2.3vw, 27px);
-  font-weight: 700;
-  line-height: 1.3;
-  margin: 0 0 12px;
-  color: var(--ink);
-}
-
-.project-info p {
-  margin: 0;
-  font-size: 14.5px;
-  color: var(--gray700);
-  line-height: 1.72;
-}
-
-.project-index {
-  display: flex;
-  flex-direction: column;
-  border-block-start: 1px solid var(--ink);
-}
-
-.project-option {
-  background: transparent;
-  border: 0;
-  border-block-end: var(--line);
-  padding: 14px 10px;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 12px;
-  text-align: start;
-  cursor: pointer;
-  color: var(--gray700);
-  transition: background-color 0.2s ease, color 0.2s ease, padding-inline 0.2s ease;
-}
-
-.project-option .opt-title {
-  font-size: 14px;
-  font-weight: 600;
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-}
-
-.project-option .opt-dot {
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: #16a34a;
-  display: none;
-  flex-shrink: 0;
-}
-
-.project-option.slot-filled .opt-dot {
-  display: inline-block;
-}
-
-.project-option .opt-code {
-  font: 600 11.5px/1 var(--mono);
-  color: var(--gray500);
-  flex-shrink: 0;
-  direction: ltr;
-}
-
-.project-option:hover {
-  background: var(--gray50);
-  color: var(--ink);
-}
-
-.project-option[aria-pressed="true"] {
-  background: var(--red-tint);
-  color: var(--ink);
-  padding-inline: 14px;
-  border-inline-start: 2px solid var(--red);
-}
-
-.project-option[aria-pressed="true"] .opt-code {
-  color: var(--red-dark);
-}
-
 /* Partners Section */
 .partner-default-mark {
   height: 48px;
@@ -1879,10 +1722,9 @@ dialog.aag-modal::backdrop {
   .hero-grid { grid-template-columns: 1fr; gap: 40px; }
   .section-head, .section-head.no-sub { grid-template-columns: 1fr; gap: 10px; margin-bottom: 32px; }
   .section-head .index { padding-top: 0; }
-  .project-layout, .history-layout {
+  .history-layout {
     grid-template-columns: 1fr;
   }
-  .project-info { border-inline-start: 0; padding-inline-start: 0; border-block-start: var(--line); padding-block-start: 22px; }
   .contact-inner { flex-direction: column; align-items: flex-start; }
   .footer-main { grid-template-columns: 1fr 1fr; }
 }
@@ -2086,7 +1928,7 @@ main .button-red, main .button-light { border-radius: 8px; }
 .tk-home-art .hero-orbits { top: 50%; left: 50%; width: 108%; opacity: 1; }
 .tk-home-art.has-image .tk-home-building { visibility: hidden; }
 .tk-home-art:not(.has-image) .custom-slot-img, .tk-home-art:not(.has-image) [data-action="reset"] { display: none; }
-body.edit-mode .tk-home-art:hover .slot-toolbar { display: inline-flex; }
+body.edit-mode .tk-home-art:hover .slot-toolbar, body.edit-mode .work-photo:hover .slot-toolbar { display: inline-flex; }
 
 @media (max-width: 1023px) {
   .tk-home-grid { grid-template-columns: 1fr; }
@@ -2145,3 +1987,23 @@ body.edit-mode .tk-home-art:hover .slot-toolbar { display: inline-flex; }
 .edit-mode .partner-clone { display: none; }
 @media (max-width: 767px) { .partners { --card: 150px; --gap: 12px; } .partner-slot { border-radius: 20px; } }
 @media (prefers-reduced-motion: reduce) { .partner-strip { overflow-x: auto; } .partner-row { animation: none; } .partner-clone { display: none; } }
+
+/* 06 Projects: one large photo and four around it */
+.works { display: grid; grid-template-columns: 2.31fr 1fr 1fr; gap: 26px 24px; }
+.work { display: flex; flex-direction: column; margin: 0; }
+.work:first-child { grid-row: span 2; }
+.work-photo { position: relative; aspect-ratio: 521 / 600; border-radius: 12px; overflow: clip; background: var(--gray150); }
+.work:first-child .work-photo { flex: 1; aspect-ratio: auto; }
+.work-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: saturate(.82); transition: scale .7s cubic-bezier(.22, 1, .36, 1); }
+.work:hover .work-photo img { scale: 1.03; }
+.work-photo.has-image .work-default, .work-photo:not(.has-image) [data-action="reset"] { display: none; }
+.work figcaption { padding-block-start: 12px; font-size: 17px; font-weight: 600; line-height: 1.45; color: var(--ink); }
+.work:first-child figcaption { font-size: 24px; }
+@media (max-width: 767px) {
+  .works { grid-template-columns: 1fr 1fr; gap: 20px 12px; }
+  .work:first-child { grid-column: 1 / -1; grid-row: auto; }
+  .work:first-child .work-photo { flex: none; aspect-ratio: 1.1; }
+  .work figcaption { font-size: 15px; }
+  .work:first-child figcaption { font-size: 20px; }
+}
+@media (prefers-reduced-motion: reduce) { .work-photo img { transition: none; } }

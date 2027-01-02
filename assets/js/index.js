@@ -31,49 +31,18 @@
     ]
   };
 
-  /* 3. Product image places (04) & Projects (06) data */
+  /* 3. Product image places (04) & Projects (06) */
   const productSlots = [
     { id: "solution-01", ar: "Talk PTT", en: "Talk PTT" },
     { id: "solution-03", ar: "DJI Enterprise", en: "DJI Enterprise" }
   ];
 
-  const projectsData = [
-    {
-      slotId: "project-01",
-      codeAr: "مشروع / 01",
-      codeEn: "PROJECT / 01",
-      promptAr: "صورة المشروع 01: البنية التحتية والأنظمة المتكاملة",
-      promptEn: "Project 01 Photo: Integrated Infrastructure & ELV Systems",
-      titleAr: "البنية التحتية والأنظمة المتكاملة",
-      titleEn: "Integrated Infrastructure & ELV Systems",
-      descAr: "تنفيذ وتكامل شبكات البيانات وأنظمة التيار المنخفض والأمن والسلامة للمنشآت والمرافق المؤسسية وفق أعلى المعايير الهندسية.",
-      descEn: "Turnkey delivery of structured data networks, extra-low-voltage systems, and integrated safety infrastructure for enterprise facilities.",
-      svg: '<svg viewBox="0 0 680 340"><rect x="24" y="24" width="632" height="292" fill="none" stroke="#B9BEBE" stroke-width="1"/><g stroke="#3C4444" stroke-width="1.4" fill="#FFFFFF"><rect x="70" y="70" width="140" height="86"/><rect x="270" y="70" width="140" height="86"/><rect x="470" y="70" width="140" height="86"/><rect x="190" y="210" width="300" height="68" fill="#1E2323"/></g><g stroke="#E30000" stroke-width="1.6" fill="none"><path d="M140 156v28h200v26"/><path d="M340 156v54"/><path d="M540 156v28H340"/></g><circle cx="140" cy="156" r="4" fill="#E30000"/><circle cx="340" cy="156" r="4" fill="#E30000"/><circle cx="540" cy="156" r="4" fill="#E30000"/></svg>'
-    },
-    {
-      slotId: "project-02",
-      codeAr: "مشروع / 02",
-      codeEn: "PROJECT / 02",
-      promptAr: "صورة المشروع 02: شبكات الاتصالات ومراكز التحكم",
-      promptEn: "Project 02 Photo: Telecom Networks & Command Centers",
-      titleAr: "شبكات الاتصالات ومراكز التحكم",
-      titleEn: "Telecom Networks & Command Centers",
-      descAr: "تجهيز غرف العمليات ومراكز المراقبة والتحكم وربطها بشبكات الاتصال اللاسلكي الحرجة لضمان استمرارية الأعمال والاستجابة الفورية.",
-      descEn: "Equipping command rooms and security operations centers linked with mission-critical wireless networks for continuous situational awareness.",
-      svg: '<svg viewBox="0 0 680 340"><rect x="24" y="24" width="632" height="292" fill="none" stroke="#B9BEBE" stroke-width="1"/><circle cx="340" cy="170" r="108" fill="none" stroke="#B9BEBE" stroke-dasharray="5 5"/><circle cx="340" cy="170" r="68" fill="#FFFFFF" stroke="#3C4444" stroke-width="1.5"/><rect x="288" y="146" width="104" height="48" fill="#1E2323"/><g stroke="#E30000" stroke-width="1.5"><line x1="150" y1="85" x2="276" y2="152"/><line x1="530" y1="85" x2="404" y2="152"/><line x1="150" y1="255" x2="276" y2="188"/><line x1="530" y1="255" x2="404" y2="188"/></g><g fill="#FFFFFF" stroke="#3C4444" stroke-width="1.3"><rect x="68" y="64" width="110" height="40"/><rect x="502" y="64" width="110" height="40"/><rect x="68" y="236" width="110" height="40"/><rect x="502" y="236" width="110" height="40"/></g></svg>'
-    },
-    {
-      slotId: "project-03",
-      codeAr: "مشروع / 03",
-      codeEn: "PROJECT / 03",
-      promptAr: "صورة المشروع 03: المشاريع الهندسية والتشغيل الميداني",
-      promptEn: "Project 03 Photo: Engineering Contracting & Field Operations",
-      titleAr: "المشاريع الهندسية والتشغيل الميداني",
-      titleEn: "Engineering Contracting & Field Operations",
-      descAr: "أعمال المقاولات العامة وأنظمة الأرضيات الصناعية المتخصصة وإدارة عقود التشغيل والصيانة للمرافق والمواقع الميدانية.",
-      descEn: "General contracting works, specialized industrial flooring systems, and comprehensive facility operation and maintenance services.",
-      svg: '<svg viewBox="0 0 680 340"><rect x="24" y="24" width="632" height="292" fill="none" stroke="#B9BEBE" stroke-width="1"/><path d="M80 256H600" stroke="#1E2323" stroke-width="2"/><g fill="#FFFFFF" stroke="#3C4444" stroke-width="1.4"><polygon points="110,256 110,136 220,96 220,256"/><rect x="255" y="120" width="165" height="136"/><polygon points="455,256 455,152 570,152 570,256"/></g><g stroke="#E30000" stroke-width="1.5" stroke-dasharray="4 4" fill="none"><path d="M110 74H570"/><line x1="165" y1="74" x2="165" y2="112"/><line x1="338" y1="74" x2="338" y2="120"/><line x1="512" y1="74" x2="512" y2="152"/></g></svg>'
-    }
+  const workSlots = [
+    { id: "work-01", ar: "مشروع قطار الحرمين", en: "Haramain Train Project" },
+    { id: "work-02", ar: "وزارة الحج والعمرة", en: "Ministry of Hajj and Umrah" },
+    { id: "work-03", ar: "أمانة جدة", en: "Jeddah Municipality" },
+    { id: "work-04", ar: "مشروع جامعة الملك عبدالعزيز", en: "King Abdulaziz University Project" },
+    { id: "work-05", ar: "مستشفى قوى الأمن", en: "Security Forces Hospital" }
   ];
 
   function buildDefaultPartnerMark(idx) {
@@ -91,7 +60,6 @@
 
   let currentLang = "ar";
   let isEditMode = AAG.editor;
-  let activeProjectIdx = 0;
   let pendingSlotId = null;
 
   let appState = {
@@ -135,17 +103,10 @@
       });
     });
 
-    projectsData.forEach(function (pr, idx) {
+    workSlots.forEach(function (w) {
       list.push({
-        id: pr.slotId,
-        groupAr: "صور المشاريع الثلاثة (06)",
-        groupEn: "3 Project Slots (06)",
-        nameAr: pr.promptAr,
-        nameEn: pr.promptEn,
-        dims: "1840 × 1000 px",
-        defaultFit: "cover",
-        selector: "#projects",
-        projectIndex: idx
+        id: w.id, groupAr: "صور المشاريع (06)", groupEn: "Project Photos (06)", nameAr: w.ar, nameEn: w.en,
+        dims: "1040 × 1200 px", defaultFit: "cover", selector: "#projects"
       });
     });
 
@@ -166,7 +127,7 @@
     return list;
   }
 
-  /* 7. Render Marquee, Partners, Active Product, Active Project & Static Slots */
+  /* 7. Render Marquee, Partners, Products, Projects & Static Slots */
   function renderMarquee() {
     const track = document.getElementById("marquee-track");
     if (!track) return;
@@ -277,27 +238,10 @@
     });
   }
 
-  function renderActiveProject() {
-    const pr = projectsData[activeProjectIdx];
-    if (!pr) return;
-
-    const titleTxt = currentLang === "ar" ? pr.titleAr : pr.titleEn;
-    document.getElementById("proj-asset-title").textContent = titleTxt;
-    document.getElementById("proj-asset-code").textContent = currentLang === "ar" ? pr.codeAr : pr.codeEn;
-    document.getElementById("proj-title").textContent = titleTxt;
-    document.getElementById("proj-desc").textContent = currentLang === "ar" ? pr.descAr : pr.descEn;
-    document.getElementById("proj-prompt-title").textContent = currentLang === "ar" ? pr.promptAr : pr.promptEn;
-    document.getElementById("proj-blueprint-holder").innerHTML = pr.svg;
-
-    document.querySelectorAll(".project-option").forEach(function (btn, idx) {
-      btn.setAttribute("aria-pressed", idx === activeProjectIdx ? "true" : "false");
-      btn.classList.toggle("slot-filled", Boolean(appState.images[projectsData[idx].slotId]));
+  function renderWorks() {
+    workSlots.forEach(function (w) {
+      applyImageToSlotElement(document.querySelector('[data-slot-id="' + w.id + '"]'), document.getElementById("custom-" + w.id), appState.images[w.id], "cover");
     });
-
-    const stageSlot = document.getElementById("project-stage-slot");
-    const imgEl = document.getElementById("custom-project-img");
-    stageSlot.setAttribute("data-slot-id", pr.slotId);
-    applyImageToSlotElement(stageSlot, imgEl, appState.images[pr.slotId], "cover");
   }
 
   function renderDrawerAndProgress() {
@@ -319,14 +263,14 @@
         '<div class="drawer-dims-row"><span>صورة الواجهة الرئيسية (Hero)</span><code>1280 × 1120 px</code></div>' +
         '<div class="drawer-dims-row"><span>صورة المجموعة (01) + مركز العمليات (03)</span><code>1920 × 1000 px</code></div>' +
         '<div class="drawer-dims-row"><span>صور المنتجات (04)</span><code>1420 × 1000 px</code></div>' +
-        '<div class="drawer-dims-row"><span>صور المشاريع الثلاثة (06)</span><code>1840 × 1000 px</code></div>' +
+        '<div class="drawer-dims-row"><span>صور المشاريع (06)</span><code>1040 × 1200 px</code></div>' +
         '<div class="drawer-dims-row"><span>شعارات الشركاء (PNG/SVG شفاف)</span><code>400 × 160 px</code></div>'
       : '<strong>Exact Image Dimensions Guide:</strong>' +
         '<div class="drawer-dims-row"><span>Header & Footer Logos (PNG/SVG)</span><code>480 × 100 px</code></div>' +
         '<div class="drawer-dims-row"><span>Hero Main Visual</span><code>1280 × 1120 px</code></div>' +
         '<div class="drawer-dims-row"><span>Group (01) & Control Room (03)</span><code>1920 × 1000 px</code></div>' +
         '<div class="drawer-dims-row"><span>2 Product Visuals (04)</span><code>1420 × 1000 px</code></div>' +
-        '<div class="drawer-dims-row"><span>3 Project Photos (06)</span><code>1840 × 1000 px</code></div>' +
+        '<div class="drawer-dims-row"><span>Project Photos (06)</span><code>1040 × 1200 px</code></div>' +
         '<div class="drawer-dims-row"><span>Partner Logos (PNG/SVG)</span><code>400 × 160 px</code></div>';
     container.appendChild(guide);
 
@@ -409,7 +353,7 @@
     renderMarquee();
     renderPartners();
     renderProducts();
-    renderActiveProject();
+    renderWorks();
     renderDrawerAndProgress();
   }
 
@@ -475,10 +419,6 @@
       closeDrawer();
       const def = getSlotRegistry().find(function (d) { return d.id === slotId; });
       if (def) {
-        if (typeof def.projectIndex === "number") {
-          activeProjectIdx = def.projectIndex;
-          renderActiveProject();
-        }
         const target = document.querySelector('[data-slot-id="' + slotId + '"]') || document.querySelector(def.selector);
         if (target) target.scrollIntoView({ behavior: "smooth", block: "center" });
       }
@@ -622,14 +562,6 @@
 
   const btnExport = document.getElementById("btn-export-html");
   if (btnExport) btnExport.addEventListener("click", function () { AAG.publish(); });
-
-  /* 10. Project Switcher */
-  document.querySelectorAll(".project-option").forEach(function (btn) {
-    btn.addEventListener("click", function () {
-      activeProjectIdx = Number(btn.getAttribute("data-proj")) || 0;
-      renderActiveProject();
-    });
-  });
 
   /* 11. Bilingual AR / EN Switcher */
   function setLanguage(lang) {
