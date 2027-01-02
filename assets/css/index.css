@@ -1886,20 +1886,24 @@ body.edit-mode .tk-home-art:hover .slot-toolbar, body.edit-mode .work-photo:hove
 @media (prefers-reduced-motion: reduce) { .partner-strip { overflow-x: auto; } .partner-row { animation: none; } .partner-clone { display: none; } }
 
 /* 06 Projects: one large photo and four around it */
-.works { display: grid; grid-template-columns: 2.31fr 1fr 1fr; gap: 26px 24px; }
+.works { display: grid; grid-template-columns: 1.7fr 1fr 1fr; gap: 22px 24px; }
 .work { display: flex; flex-direction: column; margin: 0; }
 .work:first-child { grid-row: span 2; }
-.work-photo { position: relative; aspect-ratio: 521 / 600; border-radius: 12px; overflow: clip; background: var(--gray150); }
+.work-photo { position: relative; aspect-ratio: 1.38; border-radius: 12px; overflow: clip; background: var(--gray150); }
 .work:first-child .work-photo { flex: 1; aspect-ratio: auto; }
 .work-photo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; filter: saturate(.82); transition: scale .7s cubic-bezier(.22, 1, .36, 1); }
 .work:hover .work-photo img { scale: 1.03; }
 .work-photo.has-image .work-default, .work-photo:not(.has-image) [data-action="reset"] { display: none; }
 .work figcaption { padding-block-start: 12px; font-size: 17px; font-weight: 600; line-height: 1.45; color: var(--ink); }
-.work:first-child figcaption { font-size: 24px; }
+.work:first-child figcaption { font-size: 21px; }
+.work-default { object-position: 50% 62%; }
+.work:nth-child(3) .work-default { object-position: 50% 12%; }
+.work:nth-child(4) .work-default { object-position: 50% 78%; }
 @media (max-width: 767px) {
   .works { grid-template-columns: 1fr 1fr; gap: 20px 12px; }
   .work:first-child { grid-column: 1 / -1; grid-row: auto; }
   .work:first-child .work-photo { flex: none; aspect-ratio: 1.1; }
+  .work-photo { aspect-ratio: 1.1; }
   .work figcaption { font-size: 15px; }
   .work:first-child figcaption { font-size: 20px; }
 }
