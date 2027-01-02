@@ -247,6 +247,24 @@
       grid.appendChild(slot);
     }
 
+    // Repeat the cards so the moving strip has no gap on wide screens (236 = card + gap)
+    const cards = Array.from(grid.children);
+    grid.style.setProperty("--n", cards.length);
+    if (!isEditMode) {
+      for (let set = Math.ceil(4000 / (cards.length * 236)); set > 0; set--) {
+        cards.forEach(function (card) {
+          const clone = card.cloneNode(true);
+          clone.classList.add("partner-clone");
+          clone.setAttribute("aria-hidden", "true");
+          clone.removeAttribute("data-slot-id");
+          clone.removeAttribute("tabindex");
+          clone.querySelectorAll("[data-editor-ui]").forEach(function (el) { el.remove(); });
+          clone.querySelector("img").alt = "";
+          grid.appendChild(clone);
+        });
+      }
+    }
+
     const addBtn = document.getElementById("add-partner-btn");
     if (addBtn) {
       addBtn.style.display = appState.partnerCount >= 10 ? "none" : "inline-block";
