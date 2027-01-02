@@ -934,7 +934,7 @@
     document.documentElement.setAttribute("dir", currentLang === "ar" ? "rtl" : "ltr");
     document.title = currentLang === "ar"
       ? "AAG | أنظمة المراقبة بالكاميرات — مجموعة عبدالرحمن الشريف التجارية"
-      : "AAG | CCTV & Video Surveillance Systems — Abdulrahman Al-Sharif Group";
+      : "AAG | CCTV & Video Surveillance Systems — Abdulrahman Al-Shareef Group";
 
     document.querySelectorAll("[data-ar]").forEach(function (el) {
       if (!el.hasAttribute("data-editable-key")) {

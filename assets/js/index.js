@@ -569,7 +569,7 @@
     const html = document.documentElement;
     html.setAttribute("lang", currentLang);
     html.setAttribute("dir", currentLang === "ar" ? "rtl" : "ltr");
-    document.title = currentLang === "ar" ? "AAG | مجموعة عبدالرحمن الشريف التجارية" : "AAG | Abdulrahman Al-Sharif Group";
+    document.title = currentLang === "ar" ? "AAG | مجموعة عبدالرحمن الشريف التجارية" : "AAG | Abdulrahman Al-Shareef Group";
 
     document.querySelectorAll("[data-ar]").forEach(function (el) {
       const val = el.getAttribute(currentLang === "ar" ? "data-ar" : "data-en");
@@ -664,7 +664,7 @@
         "تم استلام استفساركم",
         "سيتواصل معكم الفريق المختص في مجموعة عبدالرحمن الشريف التجارية قريباً.",
         "Inquiry Received",
-        "Our team at Abdulrahman Al-Sharif Group will contact you shortly."
+        "Our team at Abdulrahman Al-Shareef Group will contact you shortly."
       );
     });
   }

@@ -939,7 +939,7 @@
       "تم استلام طلبكم",
       "سيتواصل معكم فريق حلول Talk PTT في مجموعة عبدالرحمن الشريف التجارية قريباً.",
       "Request Received",
-      "Our Talk PTT specialists at Abdulrahman Al-Sharif Group will contact you shortly."
+      "Our Talk PTT specialists at Abdulrahman Al-Shareef Group will contact you shortly."
     );
   });
 

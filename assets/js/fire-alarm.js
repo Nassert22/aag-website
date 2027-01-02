@@ -848,7 +848,7 @@
     document.documentElement.setAttribute("dir", currentLang === "ar" ? "rtl" : "ltr");
     document.title = currentLang === "ar"
       ? "AAG | أنظمة الإنذار من الحريق — مجموعة عبدالرحمن الشريف التجارية"
-      : "AAG | Fire Alarm & Life Safety Systems — Abdulrahman Al-Sharif Group";
+      : "AAG | Fire Alarm & Life Safety Systems — Abdulrahman Al-Shareef Group";
 
     document.querySelectorAll("[data-ar]").forEach(function (el) {
       el.textContent = el.getAttribute(currentLang === "ar" ? "data-ar" : "data-en");

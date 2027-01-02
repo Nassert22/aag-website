@@ -825,25 +825,12 @@ body.clean-exported .partner-add-wrap {
    12. RED CONTACT CTA BAND & CORPORATE FOOTER
    ========================================================================== */
 .contact {
-  background: var(--red);
+  background: radial-gradient(60% 120% at 20% 10%, rgba(227, 0, 0, .24), transparent 62%), var(--ink);
   color: var(--white);
-  padding-block: clamp(56px, 7vw, 88px);
-  position: relative;
-  overflow: hidden;
+  padding-block: clamp(72px, 8vw, 112px) 0;
+  overflow: clip;
 }
-
-.contact::after {
-  content: "AAG";
-  position: absolute;
-  inset-block-end: -34px;
-  inset-inline-end: 2%;
-  font: 700 clamp(140px, 22vw, 270px)/0.82 var(--mono);
-  letter-spacing: -0.04em;
-  color: rgba(255, 255, 255, 0.05);
-  pointer-events: none;
-  user-select: none;
-  direction: ltr;
-}
+[dir="ltr"] .contact { background: radial-gradient(60% 120% at 80% 10%, rgba(227, 0, 0, .24), transparent 62%), var(--ink); }
 
 .contact-inner {
   position: relative;
@@ -877,25 +864,6 @@ body.clean-exported .partner-add-wrap {
   line-height: 1.65;
 }
 
-.button-light {
-  background: var(--white);
-  color: var(--ink);
-  min-height: 50px;
-  padding: 0 22px;
-  border: 0;
-  font-weight: 700;
-  font-size: 13.5px;
-  cursor: pointer;
-  white-space: nowrap;
-  flex-shrink: 0;
-  transition: background-color 0.2s ease, color 0.2s ease;
-}
-
-.button-light:hover {
-  background: var(--ink);
-  color: var(--white);
-}
-
 .footer {
   background: var(--ink);
   color: var(--white);
@@ -904,7 +872,7 @@ body.clean-exported .partner-add-wrap {
 
 .footer-main {
   display: grid;
-  grid-template-columns: 1.4fr repeat(3, 1fr);
+  grid-template-columns: 1.2fr 1fr 1fr;
   gap: clamp(28px, 4vw, 48px);
   padding-block-end: 44px;
   border-block-end: 1px solid rgba(255, 255, 255, 0.1);
@@ -1657,7 +1625,7 @@ dialog.aag-modal::backdrop {
   .section-head, .section-head.no-sub { grid-template-columns: 1fr; gap: 10px; margin-bottom: 32px; }
   .section-head .index { padding-top: 0; }
   .contact-inner { flex-direction: column; align-items: flex-start; }
-  .footer-main { grid-template-columns: 1fr 1fr; }
+  .footer-main { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 767px) {
@@ -1821,7 +1789,8 @@ html[lang="en"] main .hero-dark .hero-content h1 { font-size: clamp(34px, 4.4vw,
 .hero-dark .hero-visual :is(.diagram, .figure-note, .fig-counter) { display: none; }
 /* The editor needs the whole photo and its buttons visible */
 body.edit-mode .hero-dark .hero-visual { -webkit-mask-image: none; mask-image: none; }
-main .button-red, main .button-light { border-radius: 8px; }
+main .button-red { border-radius: 8px; }
+
 @media (max-width: 1023px) {
   main .hero-dark .hero-content h1 { font-size: clamp(28px, 9vw, 54px); }
   .hero-dark { min-height: 0; padding-block: 0 48px; }
@@ -1952,4 +1921,34 @@ body.edit-mode .tk-home-art:hover .slot-toolbar, body.edit-mode .work-photo:hove
   .history-year { font-size: 36vw; }
   .history-steps li { grid-template-columns: 70px 1fr; gap: 12px; }
   .history-steps span, .history-steps strong { font-size: 17px; }
+}
+
+/* Contact and footer are one dark block, like the hero and Thakai */
+.contact-copy h2 { font-size: clamp(32px, 4.2vw, 58px); }
+.contact-copy p { font-size: 17px; color: var(--gray150); }
+.contact .button-red { flex: none; }
+.contact-info { display: grid; grid-template-columns: 1fr 1fr 1.5fr 1.15fr; margin-block-start: clamp(44px, 5vw, 72px); border-block: 1px solid rgba(255, 255, 255, .16); }
+.contact-info > div { padding: 26px 24px 28px; border-inline-start: 1px solid rgba(255, 255, 255, .16); }
+.contact-info > div:first-child { padding-inline-start: 0; border-inline-start: 0; }
+.contact-info svg { display: block; width: 30px; height: 30px; margin-block-end: 14px; color: #FF5A5A; }
+.contact-info small { display: block; font-size: 13.5px; color: var(--gray300); }
+.contact-info a, .contact-info b { display: block; width: fit-content; margin-block-start: 4px; font-size: 17px; font-weight: 600; line-height: 1.6; color: var(--white); }
+.contact-info a:hover { text-decoration: underline; text-underline-offset: 5px; }
+.footer-social { display: flex; gap: 10px; margin-block-start: 22px; }
+.footer-social a { display: grid; place-items: center; width: 40px; height: 40px; border: 1px solid rgba(255, 255, 255, .2); border-radius: 8px; color: var(--white); transition: background-color .2s, border-color .2s; }
+.footer-social a:hover { background: var(--red); border-color: var(--red); }
+.footer-social svg { width: 20px; height: 20px; }
+.footer-col ul { display: grid; grid-template-columns: auto auto; justify-content: start; column-gap: 44px; }
+@media (max-width: 1023px) {
+  .contact-info { grid-template-columns: 1fr 1fr; }
+  .contact-info > div:nth-child(odd) { padding-inline-start: 0; border-inline-start: 0; }
+  .contact-info > div:nth-child(n+3) { border-block-start: 1px solid rgba(255, 255, 255, .16); }
+}
+@media (max-width: 767px) {
+  .contact-info { grid-template-columns: 1fr; }
+  .contact-info > div { display: grid; grid-template-columns: 28px 1fr; column-gap: 16px; padding: 18px 0; border-inline-start: 0; }
+  .contact-info > div + div { border-block-start: 1px solid rgba(255, 255, 255, .16); }
+  .contact-info svg { grid-row: span 2; width: 28px; height: 28px; margin: 4px 0 0; }
+  .contact-info a, .contact-info b { margin: 0; }
+  .footer-col ul { grid-template-columns: 1fr 1fr; justify-content: stretch; column-gap: 16px; }
 }

@@ -24,7 +24,7 @@
     lang = next;
     root.lang = lang;
     root.dir = lang === "ar" ? "rtl" : "ltr";
-    document.title = lang === "ar" ? "AAG | ذكائي IoT — مجموعة عبدالرحمن الشريف التجارية" : "AAG | Thakai IoT — Abdulrahman Al-Sharif Group";
+    document.title = lang === "ar" ? "AAG | ذكائي IoT — مجموعة عبدالرحمن الشريف التجارية" : "AAG | Thakai IoT — Abdulrahman Al-Shareef Group";
     $$("[data-ar]").forEach(function (el) {
       if (el.hasAttribute("data-words")) return;
       const own = el.dataset.editableKey && state.texts[lang + "_" + el.dataset.editableKey];
